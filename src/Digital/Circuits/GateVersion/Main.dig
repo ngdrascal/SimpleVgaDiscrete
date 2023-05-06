@@ -19,7 +19,7 @@
           <int>2147483647</int>
         </entry>
       </elementAttributes>
-      <pos x="-420" y="-200"/>
+      <pos x="-720" y="-140"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -29,7 +29,7 @@
           <string>Clk</string>
         </entry>
       </elementAttributes>
-      <pos x="-380" y="-200"/>
+      <pos x="-680" y="-140"/>
     </visualElement>
     <visualElement>
       <elementName>VGA</elementName>
@@ -148,11 +148,6 @@
       <pos x="-40" y="-180"/>
     </visualElement>
     <visualElement>
-      <elementName>PatternGen.dig</elementName>
-      <elementAttributes/>
-      <pos x="-200" y="40"/>
-    </visualElement>
-    <visualElement>
       <elementName>Tunnel</elementName>
       <elementAttributes>
         <entry>
@@ -164,7 +159,7 @@
           <string>HBeamPos</string>
         </entry>
       </elementAttributes>
-      <pos x="-240" y="40"/>
+      <pos x="-220" y="40"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -178,7 +173,32 @@
           <string>VBeamPos</string>
         </entry>
       </elementAttributes>
-      <pos x="-240" y="60"/>
+      <pos x="-220" y="60"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Button</elementName>
+      <elementAttributes>
+        <entry>
+          <string>activeLow</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="-720" y="-80"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>~Reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-680" y="-80"/>
+    </visualElement>
+    <visualElement>
+      <elementName>PixelGenerator.dig</elementName>
+      <elementAttributes/>
+      <pos x="-180" y="40"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -189,20 +209,34 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~Blank</string>
+          <string>Clk</string>
         </entry>
       </elementAttributes>
-      <pos x="-240" y="80"/>
+      <pos x="-220" y="80"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~Reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-220" y="100"/>
     </visualElement>
   </visualElements>
   <wires>
     <wire>
-      <p1 x="-240" y="80"/>
-      <p2 x="-200" y="80"/>
-    </wire>
-    <wire>
       <p1 x="-60" y="80"/>
       <p2 x="80" y="80"/>
+    </wire>
+    <wire>
+      <p1 x="-220" y="80"/>
+      <p2 x="-180" y="80"/>
     </wire>
     <wire>
       <p1 x="-80" y="-180"/>
@@ -213,12 +247,12 @@
       <p2 x="80" y="100"/>
     </wire>
     <wire>
-      <p1 x="-260" y="-200"/>
-      <p2 x="-220" y="-200"/>
+      <p1 x="-220" y="100"/>
+      <p2 x="-180" y="100"/>
     </wire>
     <wire>
-      <p1 x="-420" y="-200"/>
-      <p2 x="-380" y="-200"/>
+      <p1 x="-260" y="-200"/>
+      <p2 x="-220" y="-200"/>
     </wire>
     <wire>
       <p1 x="-80" y="-200"/>
@@ -229,16 +263,20 @@
       <p2 x="-40" y="-120"/>
     </wire>
     <wire>
-      <p1 x="40" y="120"/>
-      <p2 x="80" y="120"/>
-    </wire>
-    <wire>
-      <p1 x="-240" y="40"/>
-      <p2 x="-200" y="40"/>
+      <p1 x="-220" y="40"/>
+      <p2 x="-180" y="40"/>
     </wire>
     <wire>
       <p1 x="-60" y="40"/>
       <p2 x="80" y="40"/>
+    </wire>
+    <wire>
+      <p1 x="40" y="120"/>
+      <p2 x="80" y="120"/>
+    </wire>
+    <wire>
+      <p1 x="-720" y="-140"/>
+      <p2 x="-680" y="-140"/>
     </wire>
     <wire>
       <p1 x="-80" y="-140"/>
@@ -249,12 +287,16 @@
       <p2 x="80" y="140"/>
     </wire>
     <wire>
-      <p1 x="-240" y="60"/>
-      <p2 x="-200" y="60"/>
+      <p1 x="-220" y="60"/>
+      <p2 x="-180" y="60"/>
     </wire>
     <wire>
       <p1 x="-60" y="60"/>
       <p2 x="80" y="60"/>
+    </wire>
+    <wire>
+      <p1 x="-720" y="-80"/>
+      <p2 x="-680" y="-80"/>
     </wire>
     <wire>
       <p1 x="-80" y="-160"/>

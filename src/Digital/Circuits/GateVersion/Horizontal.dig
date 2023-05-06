@@ -91,11 +91,6 @@
     <visualElement>
       <elementName>VDD</elementName>
       <elementAttributes/>
-      <pos x="480" y="200"/>
-    </visualElement>
-    <visualElement>
-      <elementName>VDD</elementName>
-      <elementAttributes/>
       <pos x="-200" y="200"/>
     </visualElement>
     <visualElement>
@@ -499,8 +494,8 @@ c 0 1 1 0
       <p2 x="480" y="60"/>
     </wire>
     <wire>
-      <p1 x="520" y="220"/>
-      <p2 x="560" y="220"/>
+      <p1 x="480" y="220"/>
+      <p2 x="520" y="220"/>
     </wire>
     <wire>
       <p1 x="160" y="220"/>
@@ -509,6 +504,10 @@ c 0 1 1 0
     <wire>
       <p1 x="-200" y="220"/>
       <p2 x="-160" y="220"/>
+    </wire>
+    <wire>
+      <p1 x="520" y="220"/>
+      <p2 x="560" y="220"/>
     </wire>
     <wire>
       <p1 x="480" y="380"/>
@@ -715,12 +714,12 @@ c 0 1 1 0
       <p2 x="160" y="240"/>
     </wire>
     <wire>
-      <p1 x="480" y="200"/>
-      <p2 x="480" y="240"/>
-    </wire>
-    <wire>
       <p1 x="480" y="360"/>
       <p2 x="480" y="380"/>
+    </wire>
+    <wire>
+      <p1 x="480" y="220"/>
+      <p2 x="480" y="240"/>
     </wire>
     <wire>
       <p1 x="-40" y="360"/>
