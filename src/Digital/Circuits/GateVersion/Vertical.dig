@@ -251,7 +251,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>VBeamPos</string>
+          <string>BeamY</string>
         </entry>
         <entry>
           <string>Bits</string>
@@ -299,7 +299,7 @@
 # vsync:	490 491 (2)
 # bporch:	492 524 (33)
 
-Clk VBeamPos ~VSync ~VBlank
+Clk BeamY ~VSync ~VBlank
 
 0 0 1 1
 

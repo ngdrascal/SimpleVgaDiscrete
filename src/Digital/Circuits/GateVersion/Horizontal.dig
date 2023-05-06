@@ -236,7 +236,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>HBeamPos</string>
+          <string>BeamX</string>
         </entry>
         <entry>
           <string>Bits</string>
@@ -294,7 +294,7 @@
 # hsync:	656 751 (96)
 # bporch:	752 799 (48)
 
-Clk HBeamPos ~HSync ~HBlank VClk
+Clk BeamX ~HSync ~HBlank VClk
 
 0 0 1 1 0
 
