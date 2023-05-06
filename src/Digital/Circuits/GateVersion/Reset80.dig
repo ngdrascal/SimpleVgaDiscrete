@@ -39,7 +39,7 @@
           <int>1</int>
         </entry>
       </elementAttributes>
-      <pos x="60" y="40"/>
+      <pos x="220" y="180"/>
     </visualElement>
     <visualElement>
       <elementName>Testcase</elementName>
@@ -213,11 +213,55 @@ end loop</dataString>
       </elementAttributes>
       <pos x="-120" y="-100"/>
     </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>~Reset</string>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
+      </elementAttributes>
+      <pos x="-640" y="200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="160"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
       <p1 x="-440" y="0"/>
       <p2 x="-80" y="0"/>
+    </wire>
+    <wire>
+      <p1 x="60" y="160"/>
+      <p2 x="100" y="160"/>
+    </wire>
+    <wire>
+      <p1 x="-200" y="100"/>
+      <p2 x="-80" y="100"/>
+    </wire>
+    <wire>
+      <p1 x="-560" y="-40"/>
+      <p2 x="-80" y="-40"/>
+    </wire>
+    <wire>
+      <p1 x="20" y="40"/>
+      <p2 x="60" y="40"/>
+    </wire>
+    <wire>
+      <p1 x="-640" y="200"/>
+      <p2 x="100" y="200"/>
     </wire>
     <wire>
       <p1 x="-240" y="80"/>
@@ -232,12 +276,8 @@ end loop</dataString>
       <p2 x="-80" y="20"/>
     </wire>
     <wire>
-      <p1 x="-200" y="100"/>
-      <p2 x="-80" y="100"/>
-    </wire>
-    <wire>
-      <p1 x="-560" y="-40"/>
-      <p2 x="-80" y="-40"/>
+      <p1 x="180" y="180"/>
+      <p2 x="220" y="180"/>
     </wire>
     <wire>
       <p1 x="-320" y="-120"/>
@@ -254,10 +294,6 @@ end loop</dataString>
     <wire>
       <p1 x="-120" y="120"/>
       <p2 x="-80" y="120"/>
-    </wire>
-    <wire>
-      <p1 x="20" y="40"/>
-      <p2 x="60" y="40"/>
     </wire>
     <wire>
       <p1 x="-300" y="60"/>
@@ -334,6 +370,10 @@ end loop</dataString>
     <wire>
       <p1 x="-140" y="-120"/>
       <p2 x="-140" y="140"/>
+    </wire>
+    <wire>
+      <p1 x="60" y="40"/>
+      <p2 x="60" y="160"/>
     </wire>
     <wire>
       <p1 x="-560" y="-140"/>
