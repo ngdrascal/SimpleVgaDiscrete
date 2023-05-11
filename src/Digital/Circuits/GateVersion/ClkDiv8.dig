@@ -33,7 +33,7 @@
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>Clk CntEq7
+            <dataString>Clk ~ClkDiv8
 
 0   1
 loop(cnt, 8)
@@ -175,7 +175,7 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>CntEq7</string>
+          <string>~ClkDiv8</string>
         </entry>
       </elementAttributes>
       <pos x="1000" y="280"/>
