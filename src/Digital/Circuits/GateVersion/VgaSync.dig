@@ -70,8 +70,26 @@
           <string>Bits</string>
           <int>10</int>
         </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
       </elementAttributes>
       <pos x="720" y="340"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>small</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>~Blank</string>
+        </entry>
+      </elementAttributes>
+      <pos x="720" y="260"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
@@ -106,20 +124,6 @@
       <pos x="720" y="380"/>
     </visualElement>
     <visualElement>
-      <elementName>Out</elementName>
-      <elementAttributes>
-        <entry>
-          <string>small</string>
-          <boolean>true</boolean>
-        </entry>
-        <entry>
-          <string>Label</string>
-          <string>~Blank</string>
-        </entry>
-      </elementAttributes>
-      <pos x="720" y="260"/>
-    </visualElement>
-    <visualElement>
       <elementName>Clock</elementName>
       <elementAttributes>
         <entry>
@@ -132,7 +136,7 @@
         </entry>
         <entry>
           <string>Frequency</string>
-          <int>800</int>
+          <int>16000</int>
         </entry>
       </elementAttributes>
       <pos x="260" y="160"/>
@@ -160,7 +164,7 @@ c 0 1 1 1 1</dataString>
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="880" y="180"/>
+      <pos x="880" y="160"/>
     </visualElement>
     <visualElement>
       <elementName>And</elementName>
@@ -171,6 +175,37 @@ c 0 1 1 1 1</dataString>
         </entry>
       </elementAttributes>
       <pos x="600" y="240"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>HSync</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString># visible:	  0 639 (640)
+# fporch:	640 655 (16)
+# hsync:	656 751 (96)
+# bporch:	752 799 (48)
+
+Clk BeamX ~HSync ~Blank
+0   0     1      1 
+
+loop(cnt, 799)
+#  Clk BeamX     ~HSync                                             ~Blank
+   c  (cnt + 1)  (ite(cnt + 1 &lt; 656, 1, ite(cnt + 1 &gt; 751, 1, 0)))  (ite(cnt + 1 &lt; 640, 1, 0))
+end loop
+
+#Clk BeamX ~HSync ~Blank
+ c   0     1      1
+</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="880" y="260"/>
     </visualElement>
   </visualElements>
   <wires>
