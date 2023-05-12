@@ -21,17 +21,15 @@ WHITE = 15
 screenSizeX = 128
 screenSizeY = 30
 
-textData = bytearray(screenSizeX * screenSizeY)
-colorData = bytearray(screenSizeX * screenSizeY)
+data = bytearray(screenSizeX * screenSizeY * 2)
 
 def printAt(text, x, y, fgColor, bgColor):
    for ch in text:
-      textData[y * screenSizeX + x] = ord(ch)
-      colorData[y * screenSizeX + x] = (bgColor << 4) | fgColor
+      addr = (y * screenSizeX + x) << 1
+      data[addr] = ord(ch)
+      addr += 1
+      data[addr] = (bgColor << 4) | fgColor
       x += 1
-
-for i in range(screenSizeX * screenSizeY):
-   colorData[i] = 0x0F
 
 printAt("Black text on white background", 0, 0, BLACK, WHITE)
 printAt("Red on black", 0, 1, RED, BLACK)
@@ -53,10 +51,10 @@ printAt("YELLOW" , 0, 15, YELLOW, BLACK)
 printAt("WHITE" , 0, 16, WHITE, BLACK)
 
 
-file = open("./src/digital/data/RAM_text.bin", "wb")
-file.write(textData)
+file = open("./src/digital/data/VRAM.bin", "wb")
+file.write(data)
 file.close()
 
-file = open("./src/digital/data/RAM_color.bin", "wb")
-file.write(colorData)
-file.close()
+# file = open("./src/digital/data/RAM_color.bin", "wb")
+# file.write(colorData)
+# file.close()
