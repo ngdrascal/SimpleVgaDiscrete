@@ -456,6 +456,20 @@ end loop</dataString>
       </elementAttributes>
       <pos x="-280" y="-1420"/>
     </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>VClk</string>
+        </entry>
+        <entry>
+          <string>Inputs</string>
+          <int>1</int>
+        </entry>
+      </elementAttributes>
+      <pos x="280" y="-540"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
@@ -571,6 +585,10 @@ end loop</dataString>
       <p2 x="-220" y="-540"/>
     </wire>
     <wire>
+      <p1 x="160" y="-540"/>
+      <p2 x="280" y="-540"/>
+    </wire>
+    <wire>
       <p1 x="-440" y="-1120"/>
       <p2 x="-220" y="-1120"/>
     </wire>
@@ -628,6 +646,10 @@ end loop</dataString>
     </wire>
     <wire>
       <p1 x="-140" y="-620"/>
+      <p2 x="160" y="-620"/>
+    </wire>
+    <wire>
+      <p1 x="160" y="-620"/>
       <p2 x="200" y="-620"/>
     </wire>
     <wire>
@@ -721,6 +743,10 @@ end loop</dataString>
     <wire>
       <p1 x="-580" y="-640"/>
       <p2 x="-220" y="-640"/>
+    </wire>
+    <wire>
+      <p1 x="160" y="-620"/>
+      <p2 x="160" y="-540"/>
     </wire>
     <wire>
       <p1 x="-100" y="-1220"/>
