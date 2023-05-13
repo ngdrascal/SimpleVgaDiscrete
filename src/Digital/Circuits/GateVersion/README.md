@@ -13,6 +13,7 @@ bporch:		492 524 (33)
 let hsync  = (cnt9 & !cnt8 & cnt7) & (( !cnt6 & !cnt5 & cnt4) | (!cnt6 & cnt5 & !cnt4) | (!cnt6 & cnt5 & cnt4) | (cnt6 & !cnt5 & !cnt4) | (cnt6 & !cnt5 & cnt4) | (cnt6 & cnt5 & !cnt4));
 let hreset = cnt9 &  cnt8 & !cnt7 & !cnt6 & !cnt5 &  cnt4 & cnt3 & cnt2 & cnt1 & cnt0;
 let hblank = (cnt9 & !cnt8 &  cnt7) | (cnt9 & cnt8)
+let vclk   = !hreset
 
 
 Pos.		987 654 3210
@@ -65,3 +66,14 @@ end loop
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 let Reset80 = !(!B3 & B2 & !B1 & !B0 & A3 & A2 & A1 & A0)
+
+00011101
+let Reset30 = !(!B3 & !B2 & !B1 & B0 & A3 & A2 & !A1 & A0)
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+4 bit color mapping
+4-bit: C8 = (C4 << 4) | C4
+
+red   := 2/3×(colorNumber & 4)/4 + 1/3×(colorNumber & 8)/8
+green := 2/3×(colorNumber & 2)/2 + 1/3×(colorNumber & 8)/8
+blue  := 2/3×(colorNumber & 1)/1 + 1/3×(colorNumber & 8)/8
