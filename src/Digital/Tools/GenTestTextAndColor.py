@@ -18,7 +18,7 @@ YELLOW = 14
 WHITE = 15
 
 
-screenSizeX = 128
+screenSizeX = 80
 screenSizeY = 30
 
 data = bytearray(screenSizeX * screenSizeY * 2)
