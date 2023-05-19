@@ -344,6 +344,10 @@
     [
       "f9100820-5986-4bf2-9bc9-cacd49bd0dd7",
       "Pixel Generator"
+    ],
+    [
+      "c8e35c73-db41-4b87-9a62-d42ad11bf2d9",
+      "Adder12Bit"
     ]
   ],
   "text_variables": {}

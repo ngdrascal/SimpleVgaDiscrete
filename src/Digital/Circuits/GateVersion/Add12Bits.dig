@@ -7,12 +7,6 @@
       <shapeType>LAYOUT</shapeType>
     </entry>
     <entry>
-      <string>romContent</string>
-      <romList>
-        <roms/>
-      </romList>
-    </entry>
-    <entry>
       <string>backgroundColor</string>
       <awt-color>
         <red>204</red>
@@ -22,16 +16,17 @@
       </awt-color>
     </entry>
     <entry>
+      <string>romContent</string>
+      <romList>
+        <roms/>
+      </romList>
+    </entry>
+    <entry>
       <string>Width</string>
       <int>6</int>
     </entry>
   </attributes>
   <visualElements>
-    <visualElement>
-      <elementName>7483-RD.dig</elementName>
-      <elementAttributes/>
-      <pos x="-80" y="-660"/>
-    </visualElement>
     <visualElement>
       <elementName>VDD</elementName>
       <elementAttributes/>
@@ -99,11 +94,6 @@
       <pos x="-260" y="-300"/>
     </visualElement>
     <visualElement>
-      <elementName>7483-RD.dig</elementName>
-      <elementAttributes/>
-      <pos x="-80" y="-380"/>
-    </visualElement>
-    <visualElement>
       <elementName>VDD</elementName>
       <elementAttributes/>
       <pos x="-20" y="-400"/>
@@ -140,11 +130,6 @@
         </entry>
       </elementAttributes>
       <pos x="-120" y="-360"/>
-    </visualElement>
-    <visualElement>
-      <elementName>7483-RD.dig</elementName>
-      <elementAttributes/>
-      <pos x="-80" y="-100"/>
     </visualElement>
     <visualElement>
       <elementName>VDD</elementName>
@@ -336,6 +321,36 @@ end loop</dataString>
         </entry>
       </elementAttributes>
       <pos x="-300" y="-300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>74283-RD.dig</elementName>
+      <elementAttributes>
+        <entry>
+          <string>shapeType</string>
+          <shapeType>LAYOUT</shapeType>
+        </entry>
+      </elementAttributes>
+      <pos x="-80" y="-660"/>
+    </visualElement>
+    <visualElement>
+      <elementName>74283-RD.dig</elementName>
+      <elementAttributes>
+        <entry>
+          <string>shapeType</string>
+          <shapeType>LAYOUT</shapeType>
+        </entry>
+      </elementAttributes>
+      <pos x="-80" y="-380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>74283-RD.dig</elementName>
+      <elementAttributes>
+        <entry>
+          <string>shapeType</string>
+          <shapeType>LAYOUT</shapeType>
+        </entry>
+      </elementAttributes>
+      <pos x="-80" y="-100"/>
     </visualElement>
   </visualElements>
   <wires>
