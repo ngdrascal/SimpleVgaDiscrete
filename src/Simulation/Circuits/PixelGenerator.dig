@@ -3,12 +3,6 @@
   <version>2</version>
   <attributes>
     <entry>
-      <string>romContent</string>
-      <romList>
-        <roms/>
-      </romList>
-    </entry>
-    <entry>
       <string>backgroundColor</string>
       <awt-color>
         <red>204</red>
@@ -16,6 +10,12 @@
         <blue>255</blue>
         <alpha>255</alpha>
       </awt-color>
+    </entry>
+    <entry>
+      <string>romContent</string>
+      <romList>
+        <roms/>
+      </romList>
     </entry>
     <entry>
       <string>Width</string>
@@ -833,11 +833,6 @@
       <pos x="-120" y="-840"/>
     </visualElement>
     <visualElement>
-      <elementName>CalcCharAddr.dig</elementName>
-      <elementAttributes/>
-      <pos x="-1420" y="-580"/>
-    </visualElement>
-    <visualElement>
       <elementName>Tunnel</elementName>
       <elementAttributes>
         <entry>
@@ -1026,6 +1021,11 @@
         </entry>
       </elementAttributes>
       <pos x="-1600" y="-460"/>
+    </visualElement>
+    <visualElement>
+      <elementName>CalcVRamAddr.dig</elementName>
+      <elementAttributes/>
+      <pos x="-1420" y="-580"/>
     </visualElement>
   </visualElements>
   <wires>
