@@ -243,20 +243,6 @@
       <pos x="540" y="140"/>
     </visualElement>
     <visualElement>
-      <elementName>RD28c256.dig</elementName>
-      <elementAttributes>
-        <entry>
-          <string>shapeType</string>
-          <shapeType>DIL</shapeType>
-        </entry>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="1"/>
-        </entry>
-      </elementAttributes>
-      <pos x="-300" y="-20"/>
-    </visualElement>
-    <visualElement>
       <elementName>Tunnel</elementName>
       <elementAttributes>
         <entry>
@@ -408,20 +394,20 @@
       <elementName>Splitter</elementName>
       <elementAttributes>
         <entry>
-          <string>Input Splitting</string>
-          <string>1*4</string>
-        </entry>
-        <entry>
           <string>splitterSpreading</string>
           <int>2</int>
         </entry>
         <entry>
-          <string>Output Splitting</string>
-          <string>4</string>
-        </entry>
-        <entry>
           <string>rotation</string>
           <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>Input Splitting</string>
+          <string>1*4</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>4</string>
         </entry>
       </elementAttributes>
       <pos x="760" y="600"/>
@@ -513,6 +499,16 @@
         </entry>
       </elementAttributes>
       <pos x="-60" y="-400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>28256.dig</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+      </elementAttributes>
+      <pos x="-300" y="-20"/>
     </visualElement>
   </visualElements>
   <wires>
