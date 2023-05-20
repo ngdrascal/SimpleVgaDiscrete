@@ -100,10 +100,14 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>~HSync</string>
+          <string>~LoadCh</string>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
         </entry>
       </elementAttributes>
-      <pos x="720" y="180"/>
+      <pos x="720" y="100"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
@@ -114,14 +118,10 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>~VSync</string>
-        </entry>
-        <entry>
-          <string>intFormat</string>
-          <intFormat>dec</intFormat>
+          <string>~HSync</string>
         </entry>
       </elementAttributes>
-      <pos x="720" y="380"/>
+      <pos x="720" y="180"/>
     </visualElement>
     <visualElement>
       <elementName>Clock</elementName>
@@ -216,14 +216,14 @@ end loop
         </entry>
         <entry>
           <string>Label</string>
-          <string>~LoadCh</string>
+          <string>~VSync</string>
         </entry>
         <entry>
           <string>intFormat</string>
           <intFormat>dec</intFormat>
         </entry>
       </elementAttributes>
-      <pos x="720" y="100"/>
+      <pos x="720" y="380"/>
     </visualElement>
   </visualElements>
   <wires>
