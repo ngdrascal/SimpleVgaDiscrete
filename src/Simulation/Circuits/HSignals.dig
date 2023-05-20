@@ -39,10 +39,10 @@
 # bporch:	752 799 (48)
 
 
-x9 x8 x7 x6 x5 x4 x3 x2 x1 x0 ~HSync ~HReset ~HBlank
+x9 x8 x7 x6 x5 x4 x3 x2 x1 x0 ~HSync ~HReset ~HBlank ~LoadCh
 
 loop(x, 800)
-   bits(10, x) (ite(x &lt; 656, 1, ite(x &gt; 751, 1, 0))) (ite(x &lt; 799, 1, 0)) (ite(x &lt; 640, 1, 0))
+   bits(10, x) (ite(x &lt; 656, 1, ite(x &gt; 751, 1, 0))) (ite(x &lt; 799, 1, 0)) (ite(x &lt; 640, 1, 0)) (ite(x%8=0, 0, 1))
 end loop</dataString>
           </testData>
         </entry>

@@ -38,7 +38,7 @@
 # vsync:	490 491 (2)
 # bporch:	492 524 (33)
 
-cnt9 cnt8 cnt7 cnt6 cnt5 cnt4 cnt3 cnt2 cnt1 cnt0 ~VSync ~VReset ~VBlank
+y9 y8 y7 y6 y5 y4 y3 y2 y1 y0 ~VSync ~VReset ~VBlank
 
 loop(v, 525)
    bits(10, v) (ite(v &lt; 490, 1, ite(v &gt; 491, 1, 0))) (ite(v &lt; 524, 1, 0)) (ite(v &lt; 480, 1, 0))
@@ -46,7 +46,7 @@ end loop</dataString>
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="80" y="-1640"/>
+      <pos x="420" y="-1620"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
@@ -212,7 +212,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>cnt0</string>
+          <string>y0</string>
         </entry>
       </elementAttributes>
       <pos x="-680" y="-1660"/>
@@ -236,7 +236,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>cnt1</string>
+          <string>y1</string>
         </entry>
       </elementAttributes>
       <pos x="-620" y="-1660"/>
@@ -260,7 +260,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>cnt2</string>
+          <string>y2</string>
         </entry>
       </elementAttributes>
       <pos x="-560" y="-1660"/>
@@ -284,7 +284,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>cnt3</string>
+          <string>y3</string>
         </entry>
       </elementAttributes>
       <pos x="-500" y="-1660"/>
@@ -308,7 +308,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>cnt4</string>
+          <string>y4</string>
         </entry>
       </elementAttributes>
       <pos x="-440" y="-1660"/>
@@ -332,7 +332,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>cnt5</string>
+          <string>y5</string>
         </entry>
       </elementAttributes>
       <pos x="-380" y="-1660"/>
@@ -356,7 +356,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>cnt6</string>
+          <string>y6</string>
         </entry>
       </elementAttributes>
       <pos x="-320" y="-1660"/>
@@ -380,7 +380,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>cnt7</string>
+          <string>y7</string>
         </entry>
       </elementAttributes>
       <pos x="-260" y="-1660"/>
@@ -404,7 +404,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>cnt8</string>
+          <string>y8</string>
         </entry>
       </elementAttributes>
       <pos x="-200" y="-1660"/>
@@ -428,7 +428,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>cnt9</string>
+          <string>y9</string>
         </entry>
       </elementAttributes>
       <pos x="-140" y="-1660"/>
