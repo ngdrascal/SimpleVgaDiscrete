@@ -114,8 +114,8 @@ Clk BeamY ~VSync ~VBlank
 
 0 0 1 1
 
-loop(cnt, 524)
-   c (cnt + 1) (ite(cnt + 1 &lt; 490, 1, ite(cnt + 1 &gt; 491, 1, 0))) (ite(cnt + 1 &lt; 480, 1, 0))
+loop(y, 524)
+   c (y + 1) (ite(y + 1 &lt; 490, 1, ite(y + 1 &gt; 491, 1, 0))) (ite(y + 1 &lt; 480, 1, 0))
 end loop
 
 c 0 1 1</dataString>

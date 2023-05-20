@@ -40,8 +40,8 @@
 
 y9 y8 y7 y6 y5 y4 y3 y2 y1 y0 ~VSync ~VReset ~VBlank
 
-loop(v, 525)
-   bits(10, v) (ite(v &lt; 490, 1, ite(v &gt; 491, 1, 0))) (ite(v &lt; 524, 1, 0)) (ite(v &lt; 480, 1, 0))
+loop(y, 525)
+   bits(10, y) (ite(y &lt; 490, 1, ite(y &gt; 491, 1, 0))) (ite(y &lt; 524, 1, 0)) (ite(y &lt; 480, 1, 0))
 end loop</dataString>
           </testData>
         </entry>
