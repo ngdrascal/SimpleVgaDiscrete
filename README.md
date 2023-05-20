@@ -1,7 +1,7 @@
 # SimpleVgaDiscrete
 A simple 640x480 pixel 80x30 text mode only VGA adapter implemented using discrete components.
 
-### [Simulator](src/Simulation/Circuits/GateVersion)
+### [Simulation](src/Simulation/Circuits)
 <img src="docs/images/SimulatorRunning.png" width="75%" height="75%">
 
 <br></br>
