@@ -716,7 +716,7 @@
   (symbol (lib_id "power:GND") (at 66.04 54.61 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 0478501a-38d8-45fb-8938-add239f57a45)
-    (property "Reference" "#PWR074" (at 66.04 60.96 0)
+    (property "Reference" "#PWR067" (at 66.04 60.96 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND" (at 66.04 58.7455 0)
@@ -732,7 +732,7 @@
     (instances
       (project "SimpleVga"
         (path "/64087f31-5630-480b-b3e3-aa57106cf880/f9100820-5986-4bf2-9bc9-cacd49bd0dd7/c8e35c73-db41-4b87-9a62-d42ad11bf2d9"
-          (reference "#PWR074") (unit 1)
+          (reference "#PWR067") (unit 1)
         )
       )
     )
@@ -741,7 +741,7 @@
   (symbol (lib_id "power:GND") (at 127 59.69 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 15069eca-5571-4e62-9ee4-b340f8c17b45)
-    (property "Reference" "#PWR075" (at 127 66.04 0)
+    (property "Reference" "#PWR068" (at 127 66.04 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND" (at 127 63.8255 0)
@@ -757,7 +757,7 @@
     (instances
       (project "SimpleVga"
         (path "/64087f31-5630-480b-b3e3-aa57106cf880/f9100820-5986-4bf2-9bc9-cacd49bd0dd7/c8e35c73-db41-4b87-9a62-d42ad11bf2d9"
-          (reference "#PWR075") (unit 1)
+          (reference "#PWR068") (unit 1)
         )
       )
     )
@@ -766,7 +766,7 @@
   (symbol (lib_id "74xx:74LS283") (at 86.36 67.31 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 1b57a529-c3af-4bd7-8009-699fe793dec7)
-    (property "Reference" "U9" (at 88.3159 49.0601 0)
+    (property "Reference" "U17" (at 88.3159 49.0601 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
     (property "Value" "74LS283" (at 88.3159 50.9811 0)
@@ -797,7 +797,7 @@
     (instances
       (project "SimpleVga"
         (path "/64087f31-5630-480b-b3e3-aa57106cf880/f9100820-5986-4bf2-9bc9-cacd49bd0dd7/c8e35c73-db41-4b87-9a62-d42ad11bf2d9"
-          (reference "U9") (unit 1)
+          (reference "U17") (unit 1)
         )
       )
     )
@@ -806,7 +806,7 @@
   (symbol (lib_id "power:+5V") (at 208.28 46.99 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 398bd961-8612-459b-9132-7d561b0773a8)
-    (property "Reference" "#PWR060" (at 208.28 50.8 0)
+    (property "Reference" "#PWR066" (at 208.28 50.8 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5V" (at 208.28 43.4881 0)
@@ -822,7 +822,7 @@
     (instances
       (project "SimpleVga"
         (path "/64087f31-5630-480b-b3e3-aa57106cf880/f9100820-5986-4bf2-9bc9-cacd49bd0dd7/c8e35c73-db41-4b87-9a62-d42ad11bf2d9"
-          (reference "#PWR060") (unit 1)
+          (reference "#PWR066") (unit 1)
         )
       )
     )
@@ -831,7 +831,7 @@
   (symbol (lib_id "power:+5V") (at 86.36 46.99 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 3bc2a339-5b27-4d05-8712-c9de3a0a8d5f)
-    (property "Reference" "#PWR056" (at 86.36 50.8 0)
+    (property "Reference" "#PWR064" (at 86.36 50.8 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5V" (at 86.36 43.4881 0)
@@ -847,7 +847,7 @@
     (instances
       (project "SimpleVga"
         (path "/64087f31-5630-480b-b3e3-aa57106cf880/f9100820-5986-4bf2-9bc9-cacd49bd0dd7/c8e35c73-db41-4b87-9a62-d42ad11bf2d9"
-          (reference "#PWR056") (unit 1)
+          (reference "#PWR064") (unit 1)
         )
       )
     )
@@ -896,7 +896,7 @@
   (symbol (lib_id "power:GND") (at 208.28 88.9 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid b54f60f6-0ca5-4ee7-b27c-69aeda35a1de)
-    (property "Reference" "#PWR070" (at 208.28 95.25 0)
+    (property "Reference" "#PWR071" (at 208.28 95.25 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND" (at 208.28 93.0355 0)
@@ -912,7 +912,7 @@
     (instances
       (project "SimpleVga"
         (path "/64087f31-5630-480b-b3e3-aa57106cf880/f9100820-5986-4bf2-9bc9-cacd49bd0dd7/c8e35c73-db41-4b87-9a62-d42ad11bf2d9"
-          (reference "#PWR070") (unit 1)
+          (reference "#PWR071") (unit 1)
         )
       )
     )
@@ -921,7 +921,7 @@
   (symbol (lib_id "power:GND") (at 86.36 87.63 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid ca0687af-4aee-4d3a-b1d8-8c6e6a65d19b)
-    (property "Reference" "#PWR058" (at 86.36 93.98 0)
+    (property "Reference" "#PWR069" (at 86.36 93.98 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND" (at 86.36 91.7655 0)
@@ -937,7 +937,7 @@
     (instances
       (project "SimpleVga"
         (path "/64087f31-5630-480b-b3e3-aa57106cf880/f9100820-5986-4bf2-9bc9-cacd49bd0dd7/c8e35c73-db41-4b87-9a62-d42ad11bf2d9"
-          (reference "#PWR058") (unit 1)
+          (reference "#PWR069") (unit 1)
         )
       )
     )
@@ -946,7 +946,7 @@
   (symbol (lib_id "power:+5V") (at 147.32 46.99 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid d07bf6ea-93d8-48e7-99e3-ad01370ac602)
-    (property "Reference" "#PWR071" (at 147.32 50.8 0)
+    (property "Reference" "#PWR065" (at 147.32 50.8 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5V" (at 147.32 43.4881 0)
@@ -962,7 +962,7 @@
     (instances
       (project "SimpleVga"
         (path "/64087f31-5630-480b-b3e3-aa57106cf880/f9100820-5986-4bf2-9bc9-cacd49bd0dd7/c8e35c73-db41-4b87-9a62-d42ad11bf2d9"
-          (reference "#PWR071") (unit 1)
+          (reference "#PWR065") (unit 1)
         )
       )
     )
@@ -1011,7 +1011,7 @@
   (symbol (lib_id "power:GND") (at 147.32 87.63 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid ecf9e484-70fb-4e13-9f69-26c2dc611a26)
-    (property "Reference" "#PWR069" (at 147.32 93.98 0)
+    (property "Reference" "#PWR070" (at 147.32 93.98 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GND" (at 147.32 91.7655 0)
@@ -1027,7 +1027,7 @@
     (instances
       (project "SimpleVga"
         (path "/64087f31-5630-480b-b3e3-aa57106cf880/f9100820-5986-4bf2-9bc9-cacd49bd0dd7/c8e35c73-db41-4b87-9a62-d42ad11bf2d9"
-          (reference "#PWR069") (unit 1)
+          (reference "#PWR070") (unit 1)
         )
       )
     )
