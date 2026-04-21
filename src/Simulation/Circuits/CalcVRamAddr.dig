@@ -234,12 +234,12 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>syX80</string>
+          <string>rowX80</string>
         </entry>
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>BeamX BeamY syX80 
+            <dataString>BeamX BeamY rowX80 
 
 loop(bY, 16)
    loop(bX, 800)
@@ -249,25 +249,21 @@ end loop</dataString>
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="520" y="-200"/>
+      <pos x="440" y="-260"/>
     </visualElement>
     <visualElement>
       <elementName>Probe</elementName>
       <elementAttributes>
         <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
           <string>Label</string>
-          <string>ScreenY</string>
+          <string>row</string>
         </entry>
         <entry>
           <string>intFormat</string>
           <intFormat>dec</intFormat>
         </entry>
       </elementAttributes>
-      <pos x="40" y="-80"/>
+      <pos x="0" y="-80"/>
     </visualElement>
     <visualElement>
       <elementName>Text</elementName>
@@ -292,14 +288,14 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>syX80</string>
+          <string>rowX80</string>
         </entry>
         <entry>
           <string>intFormat</string>
           <intFormat>dec</intFormat>
         </entry>
       </elementAttributes>
-      <pos x="540" y="-100"/>
+      <pos x="440" y="-100"/>
     </visualElement>
     <visualElement>
       <elementName>Splitter</elementName>
@@ -345,18 +341,19 @@ loop(bY, 480)
    loop(bX, 640)
       (bX) (bY) (((bY/16) * 80) + bX/8)
    end loop
-end loop</dataString>
+end loop
+</dataString>
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="1120" y="40"/>
+      <pos x="1060" y="-260"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Addr</string>
+          <string>ADDR</string>
         </entry>
         <entry>
           <string>Bits</string>
@@ -374,7 +371,7 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>SceernX</string>
+          <string>column</string>
         </entry>
         <entry>
           <string>intFormat</string>
@@ -410,14 +407,14 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Description</string>
-          <string>ScrnY MUL 80</string>
+          <string>row*80</string>
         </entry>
         <entry>
           <string>snapToGrid</string>
           <boolean>false</boolean>
         </entry>
       </elementAttributes>
-      <pos x="613" y="-51"/>
+      <pos x="640" y="-43"/>
     </visualElement>
     <visualElement>
       <elementName>Splitter</elementName>
@@ -462,22 +459,52 @@ end loop</dataString>
       <pos x="380" y="-40"/>
     </visualElement>
     <visualElement>
+      <elementName>Rectangle</elementName>
+      <elementAttributes>
+        <entry>
+          <string>textFontSize</string>
+          <int>20</int>
+        </entry>
+        <entry>
+          <string>RectHeight</string>
+          <int>16</int>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>row*80 = row*64  +  row*16</string>
+        </entry>
+        <entry>
+          <string>RectWidth</string>
+          <int>24</int>
+        </entry>
+      </elementAttributes>
+      <pos x="60" y="-140"/>
+    </visualElement>
+    <visualElement>
       <elementName>Text</elementName>
       <elementAttributes>
         <entry>
           <string>textFontSize</string>
-          <int>36</int>
+          <int>20</int>
         </entry>
         <entry>
           <string>Description</string>
-          <string>Addr = (ScreenY * 80) + ScreenX</string>
-        </entry>
-        <entry>
-          <string>snapToGrid</string>
-          <boolean>false</boolean>
+          <string>Addressing the visible area of the CRT screen:
+- BeamX: CRT beam X (0..799)
+- BeamY: CRT beam Y (0..479)
+
+Addressing a 80 column by 30 row matrix of character cells
+- row: row of the character cell (0..29)
+-- row = BeamY / 16
+- column: column of the character cell (0..79)
+-- column = BeamX / 8
+
+Addressing the RAM holding the ASCII characters to display (0..2399)
+- addr: the address of the character in RAM memory
+-- addr = (row * 80) + column</string>
         </entry>
       </elementAttributes>
-      <pos x="302" y="-287"/>
+      <pos x="-320" y="-540"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -491,7 +518,7 @@ end loop</dataString>
     </wire>
     <wire>
       <p1 x="500" y="-20"/>
-      <p2 x="540" y="-20"/>
+      <p2 x="520" y="-20"/>
     </wire>
     <wire>
       <p1 x="320" y="-20"/>
@@ -506,8 +533,12 @@ end loop</dataString>
       <p2 x="-240" y="-20"/>
     </wire>
     <wire>
-      <p1 x="540" y="-20"/>
+      <p1 x="520" y="-20"/>
       <p2 x="900" y="-20"/>
+    </wire>
+    <wire>
+      <p1 x="440" y="-100"/>
+      <p2 x="520" y="-100"/>
     </wire>
     <wire>
       <p1 x="620" y="100"/>
@@ -574,6 +605,10 @@ end loop</dataString>
       <p2 x="260" y="-80"/>
     </wire>
     <wire>
+      <p1 x="0" y="-80"/>
+      <p2 x="40" y="-80"/>
+    </wire>
+    <wire>
       <p1 x="320" y="0"/>
       <p2 x="320" y="60"/>
     </wire>
@@ -594,16 +629,16 @@ end loop</dataString>
       <p2 x="820" y="60"/>
     </wire>
     <wire>
+      <p1 x="520" y="-100"/>
+      <p2 x="520" y="-20"/>
+    </wire>
+    <wire>
       <p1 x="40" y="-80"/>
       <p2 x="40" y="20"/>
     </wire>
     <wire>
       <p1 x="780" y="60"/>
       <p2 x="780" y="140"/>
-    </wire>
-    <wire>
-      <p1 x="540" y="-100"/>
-      <p2 x="540" y="-20"/>
     </wire>
   </wires>
   <measurementOrdering/>

@@ -273,7 +273,7 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Result</string>
+          <string>S</string>
         </entry>
         <entry>
           <string>Bits</string>

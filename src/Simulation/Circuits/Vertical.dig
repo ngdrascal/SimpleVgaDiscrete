@@ -42,7 +42,7 @@
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>~VReset</string>
+          <string>~VRESET</string>
         </entry>
       </elementAttributes>
       <pos x="640" y="-60"/>
@@ -52,7 +52,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~VBlank</string>
+          <string>~VBLANK</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="-40"/>
@@ -80,7 +80,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~VSync</string>
+          <string>~VSYNC</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="-80"/>
@@ -110,7 +110,7 @@
 # vsync:	490 491 (2)
 # bporch:	492 524 (33)
 
-Clk BeamY ~VSync ~VBlank
+CLK BeamY ~VSYNC ~VBLANK
 
 0 0 1 1
 
@@ -134,10 +134,10 @@ c 0 1 1</dataString>
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>Clk</string>
+          <string>CLK</string>
         </entry>
       </elementAttributes>
-      <pos x="-460" y="-60"/>
+      <pos x="-460" y="-100"/>
     </visualElement>
     <visualElement>
       <elementName>Clock</elementName>
@@ -148,10 +148,10 @@ c 0 1 1</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>Clk</string>
+          <string>CLK</string>
         </entry>
       </elementAttributes>
-      <pos x="-500" y="-60"/>
+      <pos x="-500" y="-100"/>
     </visualElement>
     <visualElement>
       <elementName>74163-RD.dig</elementName>
@@ -205,7 +205,7 @@ c 0 1 1</dataString>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~VReset</string>
+          <string>~VRESET</string>
         </entry>
       </elementAttributes>
       <pos x="-520" y="160"/>
@@ -219,7 +219,7 @@ c 0 1 1</dataString>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>Clk</string>
+          <string>CLK</string>
         </entry>
       </elementAttributes>
       <pos x="-520" y="140"/>
@@ -319,7 +319,7 @@ c 0 1 1</dataString>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~VReset</string>
+          <string>~VRESET</string>
         </entry>
       </elementAttributes>
       <pos x="-200" y="160"/>
@@ -333,7 +333,7 @@ c 0 1 1</dataString>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>Clk</string>
+          <string>CLK</string>
         </entry>
       </elementAttributes>
       <pos x="-200" y="140"/>
@@ -347,7 +347,7 @@ c 0 1 1</dataString>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~VReset</string>
+          <string>~VRESET</string>
         </entry>
       </elementAttributes>
       <pos x="120" y="160"/>
@@ -361,7 +361,7 @@ c 0 1 1</dataString>
         </entry>
         <entry>
           <string>NetName</string>
-          <string>Clk</string>
+          <string>CLK</string>
         </entry>
       </elementAttributes>
       <pos x="120" y="140"/>
@@ -383,6 +383,10 @@ c 0 1 1</dataString>
     <wire>
       <p1 x="120" y="160"/>
       <p2 x="180" y="160"/>
+    </wire>
+    <wire>
+      <p1 x="-500" y="-100"/>
+      <p2 x="-460" y="-100"/>
     </wire>
     <wire>
       <p1 x="460" y="100"/>
@@ -551,10 +555,6 @@ c 0 1 1</dataString>
     <wire>
       <p1 x="160" y="120"/>
       <p2 x="180" y="120"/>
-    </wire>
-    <wire>
-      <p1 x="-500" y="-60"/>
-      <p2 x="-460" y="-60"/>
     </wire>
     <wire>
       <p1 x="460" y="-60"/>

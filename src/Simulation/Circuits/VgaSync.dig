@@ -86,7 +86,7 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>~Blank</string>
+          <string>~BLANK</string>
         </entry>
       </elementAttributes>
       <pos x="720" y="260"/>
@@ -100,7 +100,7 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>~LoadCh</string>
+          <string>~LOADCH</string>
         </entry>
         <entry>
           <string>intFormat</string>
@@ -118,7 +118,7 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>~HSync</string>
+          <string>~HSYNC</string>
         </entry>
       </elementAttributes>
       <pos x="720" y="180"/>
@@ -132,11 +132,11 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>Clk</string>
+          <string>CLK</string>
         </entry>
         <entry>
           <string>Frequency</string>
-          <int>16000</int>
+          <int>2147483647</int>
         </entry>
       </elementAttributes>
       <pos x="260" y="140"/>
@@ -152,7 +152,7 @@
 # hsync:	656 751 (96)
 # bporch:	752 799 (48)
 
-Clk BeamX ~HSync ~Blank BeamY ~VSync
+CLK BeamX ~HSYNC ~BLANK BeamY ~VSYNC
 
 0 0 1 1 0 1
 
@@ -191,15 +191,15 @@ c 0 1 1 1 1</dataString>
 # hsync:	656 751 (96)
 # bporch:	752 799 (48)
 
-Clk BeamX ~HSync ~Blank
+CLK BeamX ~HSYNC ~BLANK
 0   0     1      1 
 
 loop(cnt, 799)
-#  Clk BeamX     ~HSync                                             ~Blank
+#  CLK BeamX     ~HSYNC                                             ~Blank
    c  (cnt + 1)  (ite(cnt + 1 &lt; 656, 1, ite(cnt + 1 &gt; 751, 1, 0)))  (ite(cnt + 1 &lt; 640, 1, 0))
 end loop
 
-#Clk BeamX ~HSync ~Blank
+#CLK BeamX ~HSYNC ~BANK
  c   0     1      1
 </dataString>
           </testData>
@@ -216,7 +216,7 @@ end loop
         </entry>
         <entry>
           <string>Label</string>
-          <string>~VSync</string>
+          <string>~VSYNC</string>
         </entry>
         <entry>
           <string>intFormat</string>

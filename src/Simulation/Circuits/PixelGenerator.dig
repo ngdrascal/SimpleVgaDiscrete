@@ -328,7 +328,7 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>Clk</string>
+          <string>CLK</string>
         </entry>
       </elementAttributes>
       <pos x="-80" y="-640"/>
@@ -561,7 +561,7 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~Blank</string>
+          <string>~BLANK</string>
         </entry>
       </elementAttributes>
       <pos x="180" y="-300"/>
@@ -575,7 +575,7 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~Blank</string>
+          <string>~BLANK</string>
         </entry>
       </elementAttributes>
       <pos x="180" y="40"/>
@@ -827,7 +827,7 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~LoadCh</string>
+          <string>~LOADCH</string>
         </entry>
       </elementAttributes>
       <pos x="-120" y="-840"/>
@@ -897,7 +897,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>BramY</string>
+          <string>BeamY</string>
         </entry>
         <entry>
           <string>Bits</string>
@@ -963,7 +963,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~Blank</string>
+          <string>~BLANK</string>
         </entry>
       </elementAttributes>
       <pos x="-1640" y="-280"/>
@@ -973,7 +973,7 @@
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>~Blank</string>
+          <string>~BLANK</string>
         </entry>
       </elementAttributes>
       <pos x="-1600" y="-280"/>
@@ -983,7 +983,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~LoadCh</string>
+          <string>~LOADCH</string>
         </entry>
       </elementAttributes>
       <pos x="-1640" y="-220"/>
@@ -993,7 +993,7 @@
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>~LoadCh</string>
+          <string>~LOADCH</string>
         </entry>
       </elementAttributes>
       <pos x="-1600" y="-220"/>
@@ -1007,7 +1007,11 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>Clk</string>
+          <string>CLK</string>
+        </entry>
+        <entry>
+          <string>Frequency</string>
+          <int>10</int>
         </entry>
       </elementAttributes>
       <pos x="-1640" y="-460"/>
@@ -1017,7 +1021,7 @@
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>Clk</string>
+          <string>CLK</string>
         </entry>
       </elementAttributes>
       <pos x="-1600" y="-460"/>

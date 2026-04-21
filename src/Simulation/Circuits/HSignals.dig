@@ -39,7 +39,7 @@
 # bporch:	752 799 (48)
 
 
-x9 x8 x7 x6 x5 x4 x3 x2 x1 x0 ~HSync ~HReset ~HBlank ~LoadCh
+I_9 I_8 I_7 I_6 I_5 I_4 I_3 I_2 I_1 I_0 ~HSYNC ~HRESET ~HBLANK ~LOADCH
 
 loop(x, 800)
    bits(10, x) (ite(x &lt; 656, 1, ite(x &gt; 751, 1, 0))) (ite(x &lt; 799, 1, 0)) (ite(x &lt; 640, 1, 0)) (ite(x%8=0, 0, 1))
@@ -54,7 +54,7 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~HSync</string>
+          <string>~HSYNC</string>
         </entry>
         <entry>
           <string>Inputs</string>
@@ -68,7 +68,7 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~HReset</string>
+          <string>~HRESET</string>
         </entry>
         <entry>
           <string>Inputs</string>
@@ -82,7 +82,7 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~HBlank</string>
+          <string>~HBLANK</string>
         </entry>
         <entry>
           <string>Inputs</string>
@@ -111,7 +111,7 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>VClk</string>
+          <string>VCLK</string>
         </entry>
         <entry>
           <string>Inputs</string>
@@ -303,7 +303,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>x0</string>
+          <string>I_0</string>
         </entry>
       </elementAttributes>
       <pos x="-840" y="-1420"/>
@@ -327,7 +327,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>x1</string>
+          <string>I_1</string>
         </entry>
       </elementAttributes>
       <pos x="-780" y="-1420"/>
@@ -351,7 +351,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>x2</string>
+          <string>I_2</string>
         </entry>
       </elementAttributes>
       <pos x="-720" y="-1420"/>
@@ -375,7 +375,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>x3</string>
+          <string>I_3</string>
         </entry>
       </elementAttributes>
       <pos x="-660" y="-1420"/>
@@ -389,7 +389,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>x4</string>
+          <string>I_4</string>
         </entry>
       </elementAttributes>
       <pos x="-600" y="-1420"/>
@@ -413,7 +413,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>x5</string>
+          <string>I_5</string>
         </entry>
       </elementAttributes>
       <pos x="-540" y="-1420"/>
@@ -437,7 +437,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>x6</string>
+          <string>I_6</string>
         </entry>
       </elementAttributes>
       <pos x="-480" y="-1420"/>
@@ -461,7 +461,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>x7</string>
+          <string>I_7</string>
         </entry>
       </elementAttributes>
       <pos x="-420" y="-1420"/>
@@ -485,7 +485,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>x8</string>
+          <string>I_8</string>
         </entry>
       </elementAttributes>
       <pos x="-360" y="-1420"/>
@@ -509,7 +509,7 @@ end loop</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>x9</string>
+          <string>I_9</string>
         </entry>
       </elementAttributes>
       <pos x="-300" y="-1420"/>
@@ -519,7 +519,7 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~LoadCh</string>
+          <string>~LOADCH</string>
         </entry>
         <entry>
           <string>Inputs</string>
@@ -532,6 +532,16 @@ end loop</dataString>
       <elementName>Not</elementName>
       <elementAttributes/>
       <pos x="200" y="-300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+      </elementAttributes>
+      <pos x="-640" y="-1380"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -796,6 +806,10 @@ end loop</dataString>
       <p2 x="-340" y="-1400"/>
     </wire>
     <wire>
+      <p1 x="-660" y="-1400"/>
+      <p2 x="-640" y="-1400"/>
+    </wire>
+    <wire>
       <p1 x="-580" y="-1080"/>
       <p2 x="-240" y="-1080"/>
     </wire>
@@ -1053,6 +1067,10 @@ end loop</dataString>
     </wire>
     <wire>
       <p1 x="-660" y="-1420"/>
+      <p2 x="-660" y="-1400"/>
+    </wire>
+    <wire>
+      <p1 x="-660" y="-1400"/>
       <p2 x="-660" y="-660"/>
     </wire>
     <wire>
@@ -1174,6 +1192,14 @@ end loop</dataString>
     <wire>
       <p1 x="-480" y="-960"/>
       <p2 x="-480" y="-880"/>
+    </wire>
+    <wire>
+      <p1 x="-640" y="-1400"/>
+      <p2 x="-640" y="-1380"/>
+    </wire>
+    <wire>
+      <p1 x="-640" y="-1340"/>
+      <p2 x="-640" y="-260"/>
     </wire>
   </wires>
   <measurementOrdering/>
