@@ -1,817 +1,2301 @@
-(kicad_sch (version 20230121) (generator eeschema)
-
-  (uuid 64087f31-5630-480b-b3e3-aa57106cf880)
-
-  (paper "USLegal")
-
-  (title_block
-    (title "Simple Text based (80x30) VGA (640x480) Driver")
-    (date "2023-05-14")
-    (rev "0")
-    (company "Richard R. Dodd")
-  )
-
-  (lib_symbols
-    (symbol "Connector:DE15_Receptacle_HighDensity" (pin_names (offset 1.016) hide) (in_bom yes) (on_board yes)
-      (property "Reference" "J" (at 0 21.59 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Value" "DE15_Receptacle_HighDensity" (at 0 19.05 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "" (at -24.13 10.16 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "Datasheet" " ~" (at -24.13 10.16 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "ki_keywords" "connector  receptacle de15 VGA female D-SUB" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "ki_description" "15-pin female receptacle socket D-SUB connector, High density (3 columns), Triple Row, Generic, VGA-connector" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "ki_fp_filters" "DSUB*Female*" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (symbol "DE15_Receptacle_HighDensity_0_1"
-        (circle (center -1.905 -10.16) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center -1.905 -5.08) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center -1.905 0) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center -1.905 5.08) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center -1.905 10.16) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center 0 -7.62) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center 0 -2.54) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (polyline
-          (pts
-            (xy -3.175 7.62)
-            (xy -0.635 7.62)
-          )
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (polyline
-          (pts
-            (xy -0.635 -7.62)
-            (xy -3.175 -7.62)
-          )
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (polyline
-          (pts
-            (xy -0.635 -2.54)
-            (xy -3.175 -2.54)
-          )
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (polyline
-          (pts
-            (xy -0.635 2.54)
-            (xy -3.175 2.54)
-          )
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (polyline
-          (pts
-            (xy -0.635 12.7)
-            (xy -3.175 12.7)
-          )
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (polyline
-          (pts
-            (xy -3.81 17.78)
-            (xy -3.81 -15.24)
-            (xy 3.81 -12.7)
-            (xy 3.81 15.24)
-            (xy -3.81 17.78)
-          )
-          (stroke (width 0.254) (type default))
-          (fill (type background))
-        )
-        (circle (center 0 2.54) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center 0 7.62) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center 0 12.7) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center 1.905 -10.16) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center 1.905 -5.08) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center 1.905 0) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center 1.905 5.08) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (circle (center 1.905 10.16) (radius 0.635)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-      )
-      (symbol "DE15_Receptacle_HighDensity_1_1"
-        (pin passive line (at -7.62 10.16 0) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -7.62 -7.62 0) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "10" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at 7.62 10.16 180) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "11" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at 7.62 5.08 180) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "12" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at 7.62 0 180) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "13" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at 7.62 -5.08 180) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "14" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at 7.62 -10.16 180) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "15" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -7.62 5.08 0) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "2" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -7.62 0 0) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "3" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -7.62 -5.08 0) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "4" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -7.62 -10.16 0) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "5" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -7.62 12.7 0) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "6" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -7.62 7.62 0) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "7" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -7.62 2.54 0) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "8" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -7.62 -2.54 0) (length 5.08)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "9" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "SimpleVga:ECS-100A-251.7_Oscillator" (in_bom yes) (on_board yes)
-      (property "Reference" "OSC" (at 6.35 6.35 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Value" "25.175Mhz" (at 6.35 -6.35 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/ECS%20PDFs/ECS-100_Series.pdf" (at 0 -10.16 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (symbol "ECS-100A-251.7_Oscillator_0_1"
-        (rectangle (start -8.89 5.08) (end 8.89 -5.08)
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-      )
-      (symbol "ECS-100A-251.7_Oscillator_1_1"
-        (pin no_connect line (at -11.43 0 0) (length 2.54) hide
-          (name "NC" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-        (pin power_in line (at 0 7.62 270) (length 2.54)
-          (name "VDD" (effects (font (size 1.27 1.27))))
-          (number "14" (effects (font (size 1.27 1.27))))
-        )
-        (pin power_in line (at 0 -7.62 90) (length 2.54)
-          (name "GND" (effects (font (size 1.27 1.27))))
-          (number "7" (effects (font (size 1.27 1.27))))
-        )
-        (pin output line (at 11.43 0 180) (length 2.54)
-          (name "OUTPUT" (effects (font (size 1.27 1.27))))
-          (number "8" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "power:+5V" (power) (pin_names (offset 0)) (in_bom yes) (on_board yes)
-      (property "Reference" "#PWR" (at 0 -3.81 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "Value" "+5V" (at 0 3.556 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "Datasheet" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "ki_keywords" "global power" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "ki_description" "Power symbol creates a global label with name \"+5V\"" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (symbol "+5V_0_1"
-        (polyline
-          (pts
-            (xy -0.762 1.27)
-            (xy 0 2.54)
-          )
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (polyline
-          (pts
-            (xy 0 0)
-            (xy 0 2.54)
-          )
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-        (polyline
-          (pts
-            (xy 0 2.54)
-            (xy 0.762 1.27)
-          )
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-      )
-      (symbol "+5V_1_1"
-        (pin power_in line (at 0 0 90) (length 0) hide
-          (name "+5V" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "power:GND" (power) (pin_names (offset 0)) (in_bom yes) (on_board yes)
-      (property "Reference" "#PWR" (at 0 -6.35 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "Value" "GND" (at 0 -3.81 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "Datasheet" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "ki_keywords" "global power" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (symbol "GND_0_1"
-        (polyline
-          (pts
-            (xy 0 0)
-            (xy 0 -1.27)
-            (xy 1.27 -1.27)
-            (xy 0 -2.54)
-            (xy -1.27 -1.27)
-            (xy 0 -1.27)
-          )
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-      )
-      (symbol "GND_1_1"
-        (pin power_in line (at 0 0 270) (length 0) hide
-          (name "GND" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "power:PWR_FLAG" (power) (pin_numbers hide) (pin_names (offset 0) hide) (in_bom yes) (on_board yes)
-      (property "Reference" "#FLG" (at 0 1.905 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "Value" "PWR_FLAG" (at 0 3.81 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "Datasheet" "~" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "ki_keywords" "flag power" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (property "ki_description" "Special symbol for telling ERC where power comes from" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) hide)
-      )
-      (symbol "PWR_FLAG_0_0"
-        (pin power_out line (at 0 0 90) (length 0)
-          (name "pwr" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-      )
-      (symbol "PWR_FLAG_0_1"
-        (polyline
-          (pts
-            (xy 0 0)
-            (xy 0 1.27)
-            (xy -1.016 1.905)
-            (xy 0 2.54)
-            (xy 1.016 1.905)
-            (xy 0 1.27)
-          )
-          (stroke (width 0) (type default))
-          (fill (type none))
-        )
-      )
-    )
-  )
-
-  (junction (at 91.44 91.44) (diameter 0) (color 0 0 0 0)
-    (uuid b804f468-d28c-49c4-9339-27d71e8ba3fd)
-  )
-
-  (no_connect (at 172.72 96.52) (uuid 05cb5b98-fc21-41fa-b8c5-45822f5b5e82))
-  (no_connect (at 172.72 81.28) (uuid 0733b743-db25-4f60-973f-49f8253c7800))
-  (no_connect (at 187.96 83.82) (uuid 17b37166-97d2-4821-88e3-1d9e1d6eacca))
-  (no_connect (at 172.72 86.36) (uuid 3027aef4-f399-4457-9c4f-d093cf4d5ba9))
-  (no_connect (at 172.72 101.6) (uuid 562cdc83-01eb-4a5f-9409-e616bbdd0679))
-  (no_connect (at 187.96 104.14) (uuid 65c599fa-9422-41d4-ac0b-7cc112a32827))
-  (no_connect (at 172.72 99.06) (uuid 6a5642de-9d61-4b69-9eb8-7f0216b33ecd))
-  (no_connect (at 172.72 104.14) (uuid 8868b4f1-1224-4569-9bd0-baeb039c560c))
-  (no_connect (at 187.96 88.9) (uuid 907d8b9f-f49c-4bb6-a0b5-e3a69f86eb49))
-  (no_connect (at 172.72 91.44) (uuid d82528ad-cfb7-45ed-a103-3a115afcac61))
-
-  (wire (pts (xy 193.04 93.98) (xy 193.04 116.84))
-    (stroke (width 0) (type default))
-    (uuid 0422c142-1767-4ad3-9d37-b51d29cf52f5)
-  )
-  (wire (pts (xy 121.92 102.87) (xy 127 102.87))
-    (stroke (width 0) (type default))
-    (uuid 0970186d-5556-40fc-984f-663d8472783e)
-  )
-  (wire (pts (xy 154.94 83.82) (xy 172.72 83.82))
-    (stroke (width 0) (type default))
-    (uuid 16204358-d220-445a-9bbd-88c2b6228dfd)
-  )
-  (wire (pts (xy 127 116.84) (xy 127 102.87))
-    (stroke (width 0) (type default))
-    (uuid 1bf1b75f-fd70-481b-8c18-4369b768b285)
-  )
-  (wire (pts (xy 154.94 88.9) (xy 172.72 88.9))
-    (stroke (width 0) (type default))
-    (uuid 1d37458e-ad20-4ec2-af9e-c70b55ec82d8)
-  )
-  (wire (pts (xy 132.08 99.06) (xy 132.08 109.22))
-    (stroke (width 0) (type default))
-    (uuid 30887693-2fc4-4813-8e1d-93e43a866878)
-  )
-  (wire (pts (xy 190.5 114.3) (xy 190.5 99.06))
-    (stroke (width 0) (type default))
-    (uuid 3374af02-40fa-44a5-9b9a-202cba76b507)
-  )
-  (wire (pts (xy 134.62 99.06) (xy 132.08 99.06))
-    (stroke (width 0) (type default))
-    (uuid 400015e8-fd49-4ad0-be09-7c59d82d197d)
-  )
-  (bus (pts (xy 121.92 83.82) (xy 134.62 83.82))
-    (stroke (width 0) (type default))
-    (uuid 5531d3ea-e97d-4b8d-9cb2-398de0d67d13)
-  )
-
-  (wire (pts (xy 190.5 99.06) (xy 187.96 99.06))
-    (stroke (width 0) (type default))
-    (uuid 5d0d15f2-d80b-4054-ad5d-cef092080022)
-  )
-  (wire (pts (xy 193.04 116.84) (xy 127 116.84))
-    (stroke (width 0) (type default))
-    (uuid 611fbe41-ad71-40cf-86bc-7d2f645ab620)
-  )
-  (wire (pts (xy 121.92 91.44) (xy 134.62 91.44))
-    (stroke (width 0) (type default))
-    (uuid 6382cdb9-e5b7-4bac-bed8-962c1d67be57)
-  )
-  (wire (pts (xy 121.92 99.06) (xy 129.54 99.06))
-    (stroke (width 0) (type default))
-    (uuid 72efabd1-294a-480c-a61d-12262469c451)
-  )
-  (bus (pts (xy 121.92 87.63) (xy 134.62 87.63))
-    (stroke (width 0) (type default))
-    (uuid 738bff74-71b0-44f4-b533-531d35922861)
-  )
-
-  (wire (pts (xy 154.94 93.98) (xy 172.72 93.98))
-    (stroke (width 0) (type default))
-    (uuid 74ebd680-0a97-49dc-acea-12afa9d94683)
-  )
-  (wire (pts (xy 121.92 95.25) (xy 134.62 95.25))
-    (stroke (width 0) (type default))
-    (uuid 782e7cc9-061e-425d-8fa6-428a4321bb64)
-  )
-  (wire (pts (xy 187.96 93.98) (xy 193.04 93.98))
-    (stroke (width 0) (type default))
-    (uuid 82b642b8-d9c2-4e18-9e9f-570f0baeb277)
-  )
-  (wire (pts (xy 129.54 99.06) (xy 129.54 114.3))
-    (stroke (width 0) (type default))
-    (uuid 946dc58e-aa5d-43a2-830e-d15538b8f078)
-  )
-  (wire (pts (xy 86.36 121.92) (xy 86.36 124.46))
-    (stroke (width 0) (type default))
-    (uuid 99a4821c-3f49-4762-b2a6-a45a98db63d6)
-  )
-  (wire (pts (xy 129.54 114.3) (xy 190.5 114.3))
-    (stroke (width 0) (type default))
-    (uuid a2909bd7-5f73-4fab-a224-acc18c792f8a)
-  )
-  (wire (pts (xy 83.82 91.44) (xy 91.44 91.44))
-    (stroke (width 0) (type default))
-    (uuid b2467a34-8feb-4b16-8414-6673d6535bcb)
-  )
-  (wire (pts (xy 91.44 109.22) (xy 91.44 91.44))
-    (stroke (width 0) (type default))
-    (uuid c3f74008-ebda-4a37-bc48-a939ad90de0d)
-  )
-  (wire (pts (xy 76.2 121.92) (xy 76.2 124.46))
-    (stroke (width 0) (type default))
-    (uuid e06ef17c-f85e-4330-97d5-37f21f459dd6)
-  )
-  (wire (pts (xy 132.08 109.22) (xy 91.44 109.22))
-    (stroke (width 0) (type default))
-    (uuid f4135110-0b42-49e5-89d1-50a48c9931f3)
-  )
-  (wire (pts (xy 91.44 91.44) (xy 104.14 91.44))
-    (stroke (width 0) (type default))
-    (uuid f81ed772-fb9a-4be3-9f10-73acab962024)
-  )
-
-  (symbol (lib_id "Connector:DE15_Receptacle_HighDensity") (at 180.34 93.98 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid 1c48829c-920d-439f-a800-c45e9c0a8b8a)
-    (property "Reference" "J1" (at 180.34 75.1111 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Value" "DE15_Receptacle_HighDensity" (at 180.34 75.1111 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Footprint" "" (at 156.21 83.82 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" " ~" (at 156.21 83.82 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid 09a5691d-0b13-4d24-be39-58e8b78a073f))
-    (pin "10" (uuid 2ee05d64-8d85-430b-809f-6939aa5ce97b))
-    (pin "11" (uuid 87bf1503-dfd7-47cc-87cf-e82819cd1a3a))
-    (pin "12" (uuid ef09ad6a-afb7-4929-ac66-a484a9509309))
-    (pin "13" (uuid 53d6bb00-b821-4891-96f0-1fc48b462a85))
-    (pin "14" (uuid 9175e289-2b64-432e-b5a5-77b8ef03879a))
-    (pin "15" (uuid caa77433-17a9-4181-8f7f-8fa238c23960))
-    (pin "2" (uuid 589889d7-1ca4-4d8b-93bf-d4ebccfa90e8))
-    (pin "3" (uuid 9d401ee1-5349-42bc-be78-eba53a47fc38))
-    (pin "4" (uuid dbb6e5e5-b729-44a8-91b7-b3889149bc72))
-    (pin "5" (uuid 12ac3b74-5897-480b-805a-9936ebc4e436))
-    (pin "6" (uuid e75f59f8-149e-4d0a-8455-e6779d280a03))
-    (pin "7" (uuid 6dff918d-a590-455a-8763-f09cdc4089e4))
-    (pin "8" (uuid ef2c7b0a-cc53-4daf-820c-5a6f38f92227))
-    (pin "9" (uuid 86eb4fff-effa-4bb5-9452-22b4017e9ca4))
-    (instances
-      (project "SimpleVga"
-        (path "/64087f31-5630-480b-b3e3-aa57106cf880"
-          (reference "J1") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_id "power:GND") (at 76.2 124.46 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid 2be5f546-bc2d-48ee-b06f-2803baaa18ed)
-    (property "Reference" "#PWR04" (at 76.2 130.81 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Value" "GND" (at 76.2 128.5955 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at 76.2 124.46 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "" (at 76.2 124.46 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid fd8a16b4-b93d-4bcb-a58b-0d9cdfb9efb6))
-    (instances
-      (project "SimpleVga"
-        (path "/64087f31-5630-480b-b3e3-aa57106cf880"
-          (reference "#PWR04") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_id "power:+5V") (at 86.36 121.92 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid 37a92b8d-b832-4e0f-9888-62616815e4d4)
-    (property "Reference" "#PWR03" (at 86.36 125.73 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Value" "+5V" (at 86.36 118.4181 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at 86.36 121.92 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "" (at 86.36 121.92 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid dd4c036c-1f46-4fce-898c-1f6bff9220af))
-    (instances
-      (project "SimpleVga"
-        (path "/64087f31-5630-480b-b3e3-aa57106cf880"
-          (reference "#PWR03") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_id "power:+5V") (at 72.39 83.82 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid 4d32d9b3-0f6f-4490-a8a5-a67be4c12e95)
-    (property "Reference" "#PWR01" (at 72.39 87.63 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Value" "+5V" (at 72.39 80.3181 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at 72.39 83.82 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "" (at 72.39 83.82 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid 206bef35-e629-4a0a-8441-004094f03aeb))
-    (instances
-      (project "SimpleVga"
-        (path "/64087f31-5630-480b-b3e3-aa57106cf880"
-          (reference "#PWR01") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_id "power:GND") (at 72.39 99.06 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid 69752cd4-2130-40f3-ba7b-9190fe4b5f5a)
-    (property "Reference" "#PWR02" (at 72.39 105.41 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Value" "GND" (at 72.39 103.1955 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at 72.39 99.06 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "" (at 72.39 99.06 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid 002e8275-6bd4-4ae2-84e8-6bc5400ca2a5))
-    (instances
-      (project "SimpleVga"
-        (path "/64087f31-5630-480b-b3e3-aa57106cf880"
-          (reference "#PWR02") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_id "power:PWR_FLAG") (at 86.36 124.46 180) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid bfd6c231-7cd2-472b-86af-a93e66f57326)
-    (property "Reference" "#FLG02" (at 86.36 126.365 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Value" "PWR_FLAG" (at 86.36 128.5955 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at 86.36 124.46 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (at 86.36 124.46 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid 95fa9095-3134-4588-9155-6eb597682c9b))
-    (instances
-      (project "SimpleVga"
-        (path "/64087f31-5630-480b-b3e3-aa57106cf880"
-          (reference "#FLG02") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_id "SimpleVga:ECS-100A-251.7_Oscillator") (at 72.39 91.44 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid e987fc7e-0932-4999-b9ed-f6eede79d694)
-    (property "Reference" "OSC1" (at 81.28 85.09 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Value" "25.175Mhz" (at 83.82 97.79 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Footprint" "" (at 72.39 91.44 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/ECS%20PDFs/ECS-100_Series.pdf" (at 72.39 91.44 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid 9c58b8c0-70e1-4f5a-85f4-bda6e30b620f))
-    (pin "14" (uuid 1427e4b5-3ada-4d7c-86cf-fedc08ada930))
-    (pin "7" (uuid 55680d91-a0a0-42d5-8ad6-e184f2a0d81d))
-    (pin "8" (uuid d7499e51-c6f6-4ee2-a4f9-e223f24bd60b))
-    (instances
-      (project "SimpleVga"
-        (path "/64087f31-5630-480b-b3e3-aa57106cf880"
-          (reference "OSC1") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_id "power:PWR_FLAG") (at 76.2 121.92 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid ec59cdaa-1dbb-4ccf-86f5-1cc3621df1be)
-    (property "Reference" "#FLG01" (at 76.2 120.015 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Value" "PWR_FLAG" (at 76.2 118.4181 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at 76.2 121.92 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (at 76.2 121.92 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid b5c109e4-9915-4b69-bae8-4eb604d33d5f))
-    (instances
-      (project "SimpleVga"
-        (path "/64087f31-5630-480b-b3e3-aa57106cf880"
-          (reference "#FLG01") (unit 1)
-        )
-      )
-    )
-  )
-
-  (sheet (at 104.14 81.28) (size 17.78 22.86)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid a67d621a-8768-4c40-80f4-7ff9fcdf494c)
-    (property "Sheetname" "VGASync" (at 104.14 80.5684 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "VGASync.kicad_sch" (at 104.14 105.41 0)
-      (effects (font (size 1.27 1.27)) (justify left top) hide)
-    )
-    (pin "Clk" input (at 104.14 91.44 180)
-      (effects (font (size 1.27 1.27)) (justify left))
-      (uuid f90a5e5a-7e50-4c4d-bbc2-448d55754ad0)
-    )
-    (pin "~{HSync}" output (at 121.92 102.87 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-      (uuid e1ecafae-0baf-44fc-a18c-e00133785b27)
-    )
-    (pin "~{VSync}" output (at 121.92 99.06 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-      (uuid fb47f0d7-0b40-4a48-a9f8-5e35e9d3aa43)
-    )
-    (pin "~{Blank}" output (at 121.92 91.44 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-      (uuid a0aa9838-6ea2-4d3d-a72b-41af90af0aad)
-    )
-    (pin "Y[9..0]" output (at 121.92 87.63 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-      (uuid c14d64f7-e745-4ab5-8d63-1cb4b9e92366)
-    )
-    (pin "X[9..0]" output (at 121.92 83.82 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-      (uuid 008cb7e6-3992-4482-906f-7a5d9f9affc4)
-    )
-    (pin "~{LoadCh}" output (at 121.92 95.25 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-      (uuid 2321eb55-a068-4296-af4f-d2d0aad3e41f)
-    )
-    (instances
-      (project "SimpleVga"
-        (path "/64087f31-5630-480b-b3e3-aa57106cf880" (page "2"))
-      )
-    )
-  )
-
-  (sheet (at 134.62 81.28) (size 20.32 22.86)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid f9100820-5986-4bf2-9bc9-cacd49bd0dd7)
-    (property "Sheetname" "Pixel Generator" (at 134.62 80.5684 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "PixelGenerator.kicad_sch" (at 134.62 105.41 0)
-      (effects (font (size 1.27 1.27)) (justify left top) hide)
-    )
-    (pin "~{Blank}" input (at 134.62 91.44 180)
-      (effects (font (size 1.27 1.27)) (justify left))
-      (uuid 1f49aa56-5794-4066-9971-510d098b8fe1)
-    )
-    (pin "Clk" input (at 134.62 99.06 180)
-      (effects (font (size 1.27 1.27)) (justify left))
-      (uuid 341a412e-320a-4465-858a-1c076e28f6aa)
-    )
-    (pin "R" output (at 154.94 83.82 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-      (uuid 1485f162-051e-4b5b-8604-2d96fd67445a)
-    )
-    (pin "G" output (at 154.94 88.9 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-      (uuid 447d6981-bae6-4eb8-83b2-8284a44bb09b)
-    )
-    (pin "B" output (at 154.94 93.98 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-      (uuid 63d8c4e5-54d1-4049-aba2-2fa1e11f29db)
-    )
-    (pin "X[9..0]" input (at 134.62 83.82 180)
-      (effects (font (size 1.27 1.27)) (justify left))
-      (uuid ef5c6417-de3a-4e91-8da1-00ca3eb553e2)
-    )
-    (pin "Y[9..0]" input (at 134.62 87.63 180)
-      (effects (font (size 1.27 1.27)) (justify left))
-      (uuid 29f0a670-5b6f-4860-a65d-9cbc7d687377)
-    )
-    (pin "~{LoadCh}" input (at 134.62 95.25 180)
-      (effects (font (size 1.27 1.27)) (justify left))
-      (uuid 233eca79-2405-4540-97df-9926e021c036)
-    )
-    (instances
-      (project "SimpleVga"
-        (path "/64087f31-5630-480b-b3e3-aa57106cf880" (page "3"))
-      )
-    )
-  )
-
-  (sheet_instances
-    (path "/" (page "1"))
-  )
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "64087f31-5630-480b-b3e3-aa57106cf880")
+	(paper "USLegal")
+	(title_block
+		(title "Simple Text based (80x30) VGA (640x480) Driver")
+		(date "2023-05-14")
+		(rev "0")
+		(company "Richard R. Dodd")
+	)
+	(lib_symbols
+		(symbol "+5V_1"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_1_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:DE15_Socket_HighDensity"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 21.59 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DE15_Socket_HighDensity"
+				(at 0 19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -24.13 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at -24.13 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "15-pin D-SUB connector, socket (female), High density (3 columns), Triple Row, Generic, VGA-connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "DSUB VGA"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "DSUB*Socket*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "DE15_Socket_HighDensity_0_1"
+				(polyline
+					(pts
+						(xy -3.81 17.78) (xy -3.81 -15.24) (xy 3.81 -12.7) (xy 3.81 15.24) (xy -3.81 17.78)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 7.62) (xy -0.635 7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.905 10.16)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.905 5.08)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.905 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.905 -5.08)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.905 -10.16)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 12.7) (xy -3.175 12.7)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 2.54) (xy -3.175 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -2.54) (xy -3.175 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -7.62) (xy -3.175 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 12.7)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 7.62)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -7.62)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.905 10.16)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.905 5.08)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.905 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.905 -5.08)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.905 -10.16)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DE15_Socket_HighDensity_1_1"
+				(pin passive line
+					(at -7.62 12.7 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 10.16 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 7.62 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 5.08 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -5.08 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -7.62 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -10.16 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 10.16 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -10.16 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GND_1"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_1_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SimpleVga:ECS-100A-251.7_Oscillator"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "OSC"
+				(at 6.35 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "25.175Mhz"
+				(at 6.35 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/ECS%20PDFs/ECS-100_Series.pdf"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "ECS-100A-251.7_Oscillator_0_1"
+				(rectangle
+					(start -8.89 5.08)
+					(end 8.89 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type color)
+						(color 255 255 194 1)
+					)
+				)
+			)
+			(symbol "ECS-100A-251.7_Oscillator_1_1"
+				(pin no_connect line
+					(at -11.43 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 11.43 0 180)
+					(length 2.54)
+					(name "OUTPUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "pwr"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 91.44 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b804f468-d28c-49c4-9339-27d71e8ba3fd")
+	)
+	(no_connect
+		(at 172.72 96.52)
+		(uuid "05cb5b98-fc21-41fa-b8c5-45822f5b5e82")
+	)
+	(no_connect
+		(at 172.72 81.28)
+		(uuid "0733b743-db25-4f60-973f-49f8253c7800")
+	)
+	(no_connect
+		(at 187.96 83.82)
+		(uuid "17b37166-97d2-4821-88e3-1d9e1d6eacca")
+	)
+	(no_connect
+		(at 172.72 86.36)
+		(uuid "3027aef4-f399-4457-9c4f-d093cf4d5ba9")
+	)
+	(no_connect
+		(at 172.72 101.6)
+		(uuid "562cdc83-01eb-4a5f-9409-e616bbdd0679")
+	)
+	(no_connect
+		(at 187.96 104.14)
+		(uuid "65c599fa-9422-41d4-ac0b-7cc112a32827")
+	)
+	(no_connect
+		(at 172.72 99.06)
+		(uuid "6a5642de-9d61-4b69-9eb8-7f0216b33ecd")
+	)
+	(no_connect
+		(at 172.72 104.14)
+		(uuid "8868b4f1-1224-4569-9bd0-baeb039c560c")
+	)
+	(no_connect
+		(at 187.96 88.9)
+		(uuid "907d8b9f-f49c-4bb6-a0b5-e3a69f86eb49")
+	)
+	(no_connect
+		(at 172.72 91.44)
+		(uuid "d82528ad-cfb7-45ed-a103-3a115afcac61")
+	)
+	(wire
+		(pts
+			(xy 193.04 93.98) (xy 193.04 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0422c142-1767-4ad3-9d37-b51d29cf52f5")
+	)
+	(wire
+		(pts
+			(xy 121.92 102.87) (xy 127 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0970186d-5556-40fc-984f-663d8472783e")
+	)
+	(wire
+		(pts
+			(xy 154.94 83.82) (xy 172.72 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16204358-d220-445a-9bbd-88c2b6228dfd")
+	)
+	(wire
+		(pts
+			(xy 127 116.84) (xy 127 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bf1b75f-fd70-481b-8c18-4369b768b285")
+	)
+	(wire
+		(pts
+			(xy 154.94 88.9) (xy 172.72 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d37458e-ad20-4ec2-af9e-c70b55ec82d8")
+	)
+	(wire
+		(pts
+			(xy 132.08 99.06) (xy 132.08 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30887693-2fc4-4813-8e1d-93e43a866878")
+	)
+	(wire
+		(pts
+			(xy 190.5 114.3) (xy 190.5 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3374af02-40fa-44a5-9b9a-202cba76b507")
+	)
+	(wire
+		(pts
+			(xy 134.62 99.06) (xy 132.08 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "400015e8-fd49-4ad0-be09-7c59d82d197d")
+	)
+	(bus
+		(pts
+			(xy 121.92 83.82) (xy 134.62 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5531d3ea-e97d-4b8d-9cb2-398de0d67d13")
+	)
+	(wire
+		(pts
+			(xy 190.5 99.06) (xy 187.96 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d0d15f2-d80b-4054-ad5d-cef092080022")
+	)
+	(wire
+		(pts
+			(xy 193.04 116.84) (xy 127 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "611fbe41-ad71-40cf-86bc-7d2f645ab620")
+	)
+	(wire
+		(pts
+			(xy 121.92 91.44) (xy 134.62 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6382cdb9-e5b7-4bac-bed8-962c1d67be57")
+	)
+	(wire
+		(pts
+			(xy 121.92 99.06) (xy 129.54 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72efabd1-294a-480c-a61d-12262469c451")
+	)
+	(bus
+		(pts
+			(xy 121.92 87.63) (xy 134.62 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "738bff74-71b0-44f4-b533-531d35922861")
+	)
+	(wire
+		(pts
+			(xy 154.94 93.98) (xy 172.72 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74ebd680-0a97-49dc-acea-12afa9d94683")
+	)
+	(wire
+		(pts
+			(xy 121.92 95.25) (xy 134.62 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "782e7cc9-061e-425d-8fa6-428a4321bb64")
+	)
+	(wire
+		(pts
+			(xy 187.96 93.98) (xy 193.04 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82b642b8-d9c2-4e18-9e9f-570f0baeb277")
+	)
+	(wire
+		(pts
+			(xy 129.54 99.06) (xy 129.54 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "946dc58e-aa5d-43a2-830e-d15538b8f078")
+	)
+	(wire
+		(pts
+			(xy 86.36 121.92) (xy 86.36 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99a4821c-3f49-4762-b2a6-a45a98db63d6")
+	)
+	(wire
+		(pts
+			(xy 129.54 114.3) (xy 190.5 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2909bd7-5f73-4fab-a224-acc18c792f8a")
+	)
+	(wire
+		(pts
+			(xy 83.82 91.44) (xy 91.44 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2467a34-8feb-4b16-8414-6673d6535bcb")
+	)
+	(wire
+		(pts
+			(xy 91.44 109.22) (xy 91.44 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3f74008-ebda-4a37-bc48-a939ad90de0d")
+	)
+	(wire
+		(pts
+			(xy 76.2 121.92) (xy 76.2 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e06ef17c-f85e-4330-97d5-37f21f459dd6")
+	)
+	(wire
+		(pts
+			(xy 132.08 109.22) (xy 91.44 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4135110-0b42-49e5-89d1-50a48c9931f3")
+	)
+	(wire
+		(pts
+			(xy 91.44 91.44) (xy 104.14 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f81ed772-fb9a-4be3-9f10-73acab962024")
+	)
+	(symbol
+		(lib_id "Connector:DE15_Socket_HighDensity")
+		(at 180.34 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ef67e16-5cd4-41dd-a3be-dbb9b6efd454")
+		(property "Reference" "J1"
+			(at 180.34 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DE15_Socket_HighDensity"
+			(at 180.34 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 156.21 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "15-pin D-SUB connector, socket (female), High density (3 columns), Triple Row, Generic, VGA-connector"
+			(at 180.34 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "757d9622-ce20-42d3-8973-cbbdee31dd8f")
+		)
+		(pin "8"
+			(uuid "94676f95-097a-49d1-b1f5-2381cec9afe8")
+		)
+		(pin "11"
+			(uuid "48ba3372-db8b-414f-95fb-f31c8ec6cb36")
+		)
+		(pin "13"
+			(uuid "d9059095-be52-482e-a0ff-066af4a95f0d")
+		)
+		(pin "15"
+			(uuid "020403bd-8433-451e-ae53-4246bcb0e7df")
+		)
+		(pin "4"
+			(uuid "2be57c4d-a9a1-4500-a2a3-45c7cc9b113c")
+		)
+		(pin "1"
+			(uuid "f9f5f5fe-fcba-4372-99a1-2bdeae357ccf")
+		)
+		(pin "10"
+			(uuid "1516d425-9176-449b-a7ae-2adc76d556b6")
+		)
+		(pin "5"
+			(uuid "b67d968e-218b-413b-bdac-29141c6a6742")
+		)
+		(pin "14"
+			(uuid "422ed59a-ed16-4e31-8221-050ae45f970e")
+		)
+		(pin "3"
+			(uuid "2496bb8a-9dff-4388-980e-590cb13b3b72")
+		)
+		(pin "12"
+			(uuid "31c1f66f-a003-442d-acac-049b5f4ad6ad")
+		)
+		(pin "9"
+			(uuid "07cd5aa9-be11-4f11-ac91-f6946b322777")
+		)
+		(pin "6"
+			(uuid "8e862ff9-5606-47bc-beaa-91fb701ce9b7")
+		)
+		(pin "7"
+			(uuid "1d50cd7d-807f-4dc3-b304-8402e5457734")
+		)
+		(instances
+			(project ""
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_1")
+		(lib_id "power:GND")
+		(at 76.2 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3aaf25ae-9c5d-4a16-bc98-34d3aa926f1a")
+		(property "Reference" "#PWR04"
+			(at 76.2 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0b176c7a-f3f6-45d4-8646-f9edb9b05d02")
+		)
+		(instances
+			(project ""
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "+5V_1")
+		(lib_id "power:+5V")
+		(at 86.36 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "768c60dd-eaff-4561-afa9-cf94b802c5fa")
+		(property "Reference" "#PWR03"
+			(at 86.36 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 86.36 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 86.36 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1609f035-b9c4-4304-a7b9-880276eba43a")
+		)
+		(instances
+			(project ""
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_1")
+		(lib_id "power:GND")
+		(at 72.39 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9bab5178-19a4-4397-86b9-e640832ec4f5")
+		(property "Reference" "#PWR02"
+			(at 72.39 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 72.39 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 72.39 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0c7b4a30-20b1-4c23-9522-e1be42744c12")
+		)
+		(instances
+			(project "SimpleVga"
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 86.36 124.46 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfd6c231-7cd2-472b-86af-a93e66f57326")
+		(property "Reference" "#FLG02"
+			(at 86.36 126.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 86.36 128.5955 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 86.36 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95fa9095-3134-4588-9155-6eb597682c9b")
+		)
+		(instances
+			(project "SimpleVga"
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 72.39 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c33c3eda-1634-476e-87e9-5983ce0273dd")
+		(property "Reference" "#PWR01"
+			(at 72.39 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 72.39 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 72.39 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a8dc37fc-90ec-438e-8548-2393c80c4444")
+		)
+		(instances
+			(project ""
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SimpleVga:ECS-100A-251.7_Oscillator")
+		(at 72.39 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e987fc7e-0932-4999-b9ed-f6eede79d694")
+		(property "Reference" "OSC1"
+			(at 81.28 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "25.175Mhz"
+			(at 83.82 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/ECS%20PDFs/ECS-100_Series.pdf"
+			(at 72.39 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.39 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c58b8c0-70e1-4f5a-85f4-bda6e30b620f")
+		)
+		(pin "14"
+			(uuid "1427e4b5-3ada-4d7c-86cf-fedc08ada930")
+		)
+		(pin "7"
+			(uuid "55680d91-a0a0-42d5-8ad6-e184f2a0d81d")
+		)
+		(pin "8"
+			(uuid "d7499e51-c6f6-4ee2-a4f9-e223f24bd60b")
+		)
+		(instances
+			(project "SimpleVga"
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(reference "OSC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 76.2 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec59cdaa-1dbb-4ccf-86f5-1cc3621df1be")
+		(property "Reference" "#FLG01"
+			(at 76.2 120.015 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 76.2 118.4181 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 76.2 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5c109e4-9915-4b69-bae8-4eb604d33d5f")
+		)
+		(instances
+			(project "SimpleVga"
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 81.28)
+		(size 17.78 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "a67d621a-8768-4c40-80f4-7ff9fcdf494c")
+		(property "Sheetname" "VGASync"
+			(at 104.14 80.5684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "VGASync.kicad_sch"
+			(at 104.14 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "Clk" input
+			(at 104.14 91.44 180)
+			(uuid "f90a5e5a-7e50-4c4d-bbc2-448d55754ad0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{HSYNC}" output
+			(at 121.92 102.87 0)
+			(uuid "e1ecafae-0baf-44fc-a18c-e00133785b27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{VSYNC}" output
+			(at 121.92 99.06 0)
+			(uuid "fb47f0d7-0b40-4a48-a9f8-5e35e9d3aa43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{BLANK}" output
+			(at 121.92 91.44 0)
+			(uuid "a0aa9838-6ea2-4d3d-a72b-41af90af0aad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Y[9..0]" output
+			(at 121.92 87.63 0)
+			(uuid "c14d64f7-e745-4ab5-8d63-1cb4b9e92366")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "X[9..0]" output
+			(at 121.92 83.82 0)
+			(uuid "008cb7e6-3992-4482-906f-7a5d9f9affc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{LOADCH}" output
+			(at 121.92 95.25 0)
+			(uuid "2321eb55-a068-4296-af4f-d2d0aad3e41f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "SimpleVga"
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 134.62 81.28)
+		(size 20.32 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "f9100820-5986-4bf2-9bc9-cacd49bd0dd7")
+		(property "Sheetname" "Pixel Generator"
+			(at 134.62 80.5684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PixelGenerator.kicad_sch"
+			(at 134.62 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "~{BLANK}" input
+			(at 134.62 91.44 180)
+			(uuid "1f49aa56-5794-4066-9971-510d098b8fe1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CLK" input
+			(at 134.62 99.06 180)
+			(uuid "341a412e-320a-4465-858a-1c076e28f6aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "R" output
+			(at 154.94 83.82 0)
+			(uuid "1485f162-051e-4b5b-8604-2d96fd67445a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G" output
+			(at 154.94 88.9 0)
+			(uuid "447d6981-bae6-4eb8-83b2-8284a44bb09b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B" output
+			(at 154.94 93.98 0)
+			(uuid "63d8c4e5-54d1-4049-aba2-2fa1e11f29db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "X[9..0]" input
+			(at 134.62 83.82 180)
+			(uuid "ef5c6417-de3a-4e91-8da1-00ca3eb553e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y[9..0]" input
+			(at 134.62 87.63 180)
+			(uuid "29f0a670-5b6f-4860-a65d-9cbc7d687377")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{LOADCH}" input
+			(at 134.62 95.25 180)
+			(uuid "233eca79-2405-4540-97df-9926e021c036")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SimpleVga"
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )
