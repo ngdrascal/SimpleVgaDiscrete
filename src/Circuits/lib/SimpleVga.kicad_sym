@@ -1447,6 +1447,387 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "74LS161"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -7.62 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LS161"
+			(at -7.62 -16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS161"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Synchronous 4-bit programmable binary Counter"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "TTL CNT CNT4"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "DIP?16*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "74LS161_1_0"
+			(pin input line
+				(at -12.7 12.7 0)
+				(length 5.08)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 10.16 0)
+				(length 5.08)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 7.62 0)
+				(length 5.08)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 5.08 0)
+				(length 5.08)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 0 0)
+				(length 5.08)
+				(name "~{LOAD}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -2.54 0)
+				(length 5.08)
+				(name "ENT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -5.08 0)
+				(length 5.08)
+				(name "CLK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -10.16 0)
+				(length 5.08)
+				(name "ENP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -12.7 0)
+				(length 5.08)
+				(name "~{CLR}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 20.32 270)
+				(length 5.08)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -20.32 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 12.7 180)
+				(length 5.08)
+				(name "Q_{A}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 10.16 180)
+				(length 5.08)
+				(name "Q_{B}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 7.62 180)
+				(length 5.08)
+				(name "Q_{C}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 5.08 180)
+				(length 5.08)
+				(name "Q_{D}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 -2.54 180)
+				(length 5.08)
+				(name "RCO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "74LS161_1_1"
+			(rectangle
+				(start -7.62 15.24)
+				(end 7.62 -15.24)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "ECS-100A-251.7_Oscillator"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1647,8 +2028,8 @@
 		)
 		(symbol "HSignals_1_1"
 			(pin input line
-				(at -10.16 11.43 0)
-				(length 2.54)
+				(at -11.43 11.43 0)
+				(length 3.81)
 				(name "X_{0}"
 					(effects
 						(font
@@ -1665,8 +2046,8 @@
 				)
 			)
 			(pin input line
-				(at -10.16 8.89 0)
-				(length 2.54)
+				(at -11.43 8.89 0)
+				(length 3.81)
 				(name "X_{1}"
 					(effects
 						(font
@@ -1683,8 +2064,8 @@
 				)
 			)
 			(pin input line
-				(at -10.16 6.35 0)
-				(length 2.54)
+				(at -11.43 6.35 0)
+				(length 3.81)
 				(name "X_{2}"
 					(effects
 						(font
@@ -1701,8 +2082,8 @@
 				)
 			)
 			(pin input line
-				(at -10.16 3.81 0)
-				(length 2.54)
+				(at -11.43 3.81 0)
+				(length 3.81)
 				(name "X_{3}"
 					(effects
 						(font
@@ -1719,8 +2100,8 @@
 				)
 			)
 			(pin input line
-				(at -10.16 1.27 0)
-				(length 2.54)
+				(at -11.43 1.27 0)
+				(length 3.81)
 				(name "X_{4}"
 					(effects
 						(font
@@ -1737,8 +2118,8 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -1.27 0)
-				(length 2.54)
+				(at -11.43 -1.27 0)
+				(length 3.81)
 				(name "X_{5}"
 					(effects
 						(font
@@ -1755,8 +2136,8 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -3.81 0)
-				(length 2.54)
+				(at -11.43 -3.81 0)
+				(length 3.81)
 				(name "X_{6}"
 					(effects
 						(font
@@ -1773,8 +2154,8 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -6.35 0)
-				(length 2.54)
+				(at -11.43 -6.35 0)
+				(length 3.81)
 				(name "X_{7}"
 					(effects
 						(font
@@ -1791,8 +2172,8 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -8.89 0)
-				(length 2.54)
+				(at -11.43 -8.89 0)
+				(length 3.81)
 				(name "X_{8}"
 					(effects
 						(font
@@ -1809,8 +2190,8 @@
 				)
 			)
 			(pin input line
-				(at -10.16 -11.43 0)
-				(length 2.54)
+				(at -11.43 -11.43 0)
+				(length 3.81)
 				(name "X_{9}"
 					(effects
 						(font
@@ -1827,8 +2208,8 @@
 				)
 			)
 			(pin power_in line
-				(at 0 16.51 270)
-				(length 2.54)
+				(at 0 17.78 270)
+				(length 3.81)
 				(name "VCC"
 					(effects
 						(font
@@ -1845,8 +2226,8 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -15.24 90)
-				(length 2.54)
+				(at 0 -16.51 90)
+				(length 3.81)
 				(name "GND"
 					(effects
 						(font
@@ -1863,8 +2244,8 @@
 				)
 			)
 			(pin output line
-				(at 10.16 11.43 180)
-				(length 2.54)
+				(at 11.43 11.43 180)
+				(length 3.81)
 				(name "~{HSync}"
 					(effects
 						(font
@@ -1881,8 +2262,8 @@
 				)
 			)
 			(pin output line
-				(at 10.16 8.89 180)
-				(length 2.54)
+				(at 11.43 8.89 180)
+				(length 3.81)
 				(name "~{HReset}"
 					(effects
 						(font
@@ -1899,8 +2280,8 @@
 				)
 			)
 			(pin output line
-				(at 10.16 6.35 180)
-				(length 2.54)
+				(at 11.43 6.35 180)
+				(length 3.81)
 				(name "~{HBlank}"
 					(effects
 						(font
@@ -1917,8 +2298,8 @@
 				)
 			)
 			(pin output line
-				(at 10.16 3.81 180)
-				(length 2.54)
+				(at 11.43 3.81 180)
+				(length 3.81)
 				(name "VClk"
 					(effects
 						(font
@@ -1935,8 +2316,8 @@
 				)
 			)
 			(pin output line
-				(at 10.16 1.27 180)
-				(length 2.54)
+				(at 11.43 1.27 180)
+				(length 3.81)
 				(name "~{LoadCh}"
 					(effects
 						(font
@@ -2017,8 +2398,8 @@
 		)
 		(symbol "VSignals_1_1"
 			(pin input line
-				(at -11.43 11.43 0)
-				(length 2.54)
+				(at -12.7 11.43 0)
+				(length 3.81)
 				(name "Y_{0}"
 					(effects
 						(font
@@ -2035,8 +2416,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 8.89 0)
-				(length 2.54)
+				(at -12.7 8.89 0)
+				(length 3.81)
 				(name "Y_{1}"
 					(effects
 						(font
@@ -2053,8 +2434,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 6.35 0)
-				(length 2.54)
+				(at -12.7 6.35 0)
+				(length 3.81)
 				(name "Y_{2}"
 					(effects
 						(font
@@ -2071,8 +2452,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 3.81 0)
-				(length 2.54)
+				(at -12.7 3.81 0)
+				(length 3.81)
 				(name "Y_{3}"
 					(effects
 						(font
@@ -2089,8 +2470,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 1.27 0)
-				(length 2.54)
+				(at -12.7 1.27 0)
+				(length 3.81)
 				(name "Y_{4}"
 					(effects
 						(font
@@ -2107,8 +2488,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 -1.27 0)
-				(length 2.54)
+				(at -12.7 -1.27 0)
+				(length 3.81)
 				(name "Y_{5}"
 					(effects
 						(font
@@ -2125,8 +2506,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 -3.81 0)
-				(length 2.54)
+				(at -12.7 -3.81 0)
+				(length 3.81)
 				(name "Y_{6}"
 					(effects
 						(font
@@ -2143,8 +2524,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 -6.35 0)
-				(length 2.54)
+				(at -12.7 -6.35 0)
+				(length 3.81)
 				(name "Y_{7}"
 					(effects
 						(font
@@ -2161,8 +2542,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 -8.89 0)
-				(length 2.54)
+				(at -12.7 -8.89 0)
+				(length 3.81)
 				(name "Y_{8}"
 					(effects
 						(font
@@ -2179,8 +2560,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 -11.43 0)
-				(length 2.54)
+				(at -12.7 -11.43 0)
+				(length 3.81)
 				(name "Y_{9}"
 					(effects
 						(font
@@ -2197,8 +2578,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 -16.51 0)
-				(length 2.54)
+				(at -12.7 -16.51 0)
+				(length 3.81)
 				(name "~{HBlank}"
 					(effects
 						(font
@@ -2215,8 +2596,8 @@
 				)
 			)
 			(pin power_in line
-				(at 0 16.51 270)
-				(length 2.54)
+				(at 0 17.78 270)
+				(length 3.81)
 				(name "VCC"
 					(effects
 						(font
@@ -2233,8 +2614,8 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -22.86 90)
-				(length 2.54)
+				(at 0 -24.13 90)
+				(length 3.81)
 				(name "GND"
 					(effects
 						(font
@@ -2251,8 +2632,8 @@
 				)
 			)
 			(pin output line
-				(at 11.43 11.43 180)
-				(length 2.54)
+				(at 12.7 11.43 180)
+				(length 3.81)
 				(name "~{VSync}"
 					(effects
 						(font
@@ -2269,8 +2650,8 @@
 				)
 			)
 			(pin output line
-				(at 11.43 8.89 180)
-				(length 2.54)
+				(at 12.7 8.89 180)
+				(length 3.81)
 				(name "~{VReset}"
 					(effects
 						(font
@@ -2287,8 +2668,8 @@
 				)
 			)
 			(pin output line
-				(at 11.43 6.35 180)
-				(length 2.54)
+				(at 12.7 6.35 180)
+				(length 3.81)
 				(name "~{Blank}"
 					(effects
 						(font
@@ -2306,5 +2687,69 @@
 			)
 		)
 		(embedded_fonts no)
+	)
+	(symbol "74LS163"
+		(extends "74LS161")
+		(property "Reference" "U"
+			(at -7.62 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LS163"
+			(at -7.62 -16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS163"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Synchronous 4-bit programmable binary Counter"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "TTL CNT CNT4"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "DIP?16*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 )
