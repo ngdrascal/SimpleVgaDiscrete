@@ -11,7 +11,7 @@
 		(company "Richard R. Dodd")
 	)
 	(lib_symbols
-		(symbol "74LS163_1"
+		(symbol "SimpleVga:74HCT163"
 			(pin_names
 				(offset 1.016)
 			)
@@ -26,7 +26,7 @@
 					)
 				)
 			)
-			(property "Value" "74LS163"
+			(property "Value" "74HCT163"
 				(at -7.62 -16.51 0)
 				(effects
 					(font
@@ -34,7 +34,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_DIP:DIP-16_W7.62mm_LongPads"
 				(at 0 0 0)
 				(effects
 					(font
@@ -43,7 +43,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS163"
+			(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/74ls763.pdf?raw=1"
 				(at 0 0 0)
 				(effects
 					(font
@@ -87,7 +87,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "74LS163_1_1_0"
+			(symbol "74HCT163_1_0"
 				(pin input line
 					(at -12.7 12.7 0)
 					(length 5.08)
@@ -377,769 +377,7 @@
 					)
 				)
 			)
-			(symbol "74LS163_1_1_1"
-				(rectangle
-					(start -7.62 15.24)
-					(end 7.62 -15.24)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "74LS163_2"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -7.62 16.51 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "74LS163"
-				(at -7.62 -16.51 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS163"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Synchronous 4-bit programmable binary Counter"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TTL CNT CNT4"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "DIP?16*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "74LS163_2_1_0"
-				(pin input line
-					(at -12.7 12.7 0)
-					(length 5.08)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 10.16 0)
-					(length 5.08)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 7.62 0)
-					(length 5.08)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 5.08 0)
-					(length 5.08)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name "~{LOAD}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -2.54 0)
-					(length 5.08)
-					(name "ENT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -5.08 0)
-					(length 5.08)
-					(name "CLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -10.16 0)
-					(length 5.08)
-					(name "ENP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -12.7 0)
-					(length 5.08)
-					(name "~{CLR}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 20.32 270)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -20.32 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 12.7 180)
-					(length 5.08)
-					(name "Q_{A}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 10.16 180)
-					(length 5.08)
-					(name "Q_{B}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 7.62 180)
-					(length 5.08)
-					(name "Q_{C}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 5.08 180)
-					(length 5.08)
-					(name "Q_{D}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 -2.54 180)
-					(length 5.08)
-					(name "RCO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "74LS163_2_1_1"
-				(rectangle
-					(start -7.62 15.24)
-					(end 7.62 -15.24)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "74LS163_3"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -7.62 16.51 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "74LS163"
-				(at -7.62 -16.51 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS163"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Synchronous 4-bit programmable binary Counter"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TTL CNT CNT4"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "DIP?16*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "74LS163_3_1_0"
-				(pin input line
-					(at -12.7 12.7 0)
-					(length 5.08)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 10.16 0)
-					(length 5.08)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 7.62 0)
-					(length 5.08)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 5.08 0)
-					(length 5.08)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name "~{LOAD}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -2.54 0)
-					(length 5.08)
-					(name "ENT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -5.08 0)
-					(length 5.08)
-					(name "CLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -10.16 0)
-					(length 5.08)
-					(name "ENP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -12.7 0)
-					(length 5.08)
-					(name "~{CLR}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 20.32 270)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -20.32 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 12.7 180)
-					(length 5.08)
-					(name "Q_{A}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 10.16 180)
-					(length 5.08)
-					(name "Q_{B}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 7.62 180)
-					(length 5.08)
-					(name "Q_{C}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 5.08 180)
-					(length 5.08)
-					(name "Q_{D}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 -2.54 180)
-					(length 5.08)
-					(name "RCO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "74LS163_3_1_1"
+			(symbol "74HCT163_1_1"
 				(rectangle
 					(start -7.62 15.24)
 					(end 7.62 -15.24)
@@ -1159,23 +397,23 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "U"
-				(at 0 17.78 0)
+				(at 8.255 15.24 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" ""
-				(at -1.27 -3.81 0)
+			(property "Value" "HSignals"
+				(at 5.715 -17.78 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at -1.27 -3.81 0)
+			(property "Footprint" "Package_DIP:DIP-24_W7.62mm_LongPads"
+				(at 0 -26.035 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1183,8 +421,8 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" ""
-				(at -1.27 -3.81 0)
+			(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/ATF22v10C.pdf?raw=1"
+				(at 0 -29.21 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1203,8 +441,8 @@
 			)
 			(symbol "HSignals_0_1"
 				(rectangle
-					(start -7.62 13.97)
-					(end 7.62 -12.7)
+					(start -8.89 13.97)
+					(end 8.89 -16.51)
 					(stroke
 						(width 0.25)
 						(type default)
@@ -1216,7 +454,7 @@
 			)
 			(symbol "HSignals_1_1"
 				(pin input line
-					(at -11.43 11.43 0)
+					(at -12.7 11.43 0)
 					(length 3.81)
 					(name "X_{0}"
 						(effects
@@ -1234,7 +472,7 @@
 					)
 				)
 				(pin input line
-					(at -11.43 8.89 0)
+					(at -12.7 8.89 0)
 					(length 3.81)
 					(name "X_{1}"
 						(effects
@@ -1252,7 +490,7 @@
 					)
 				)
 				(pin input line
-					(at -11.43 6.35 0)
+					(at -12.7 6.35 0)
 					(length 3.81)
 					(name "X_{2}"
 						(effects
@@ -1270,7 +508,7 @@
 					)
 				)
 				(pin input line
-					(at -11.43 3.81 0)
+					(at -12.7 3.81 0)
 					(length 3.81)
 					(name "X_{3}"
 						(effects
@@ -1288,7 +526,7 @@
 					)
 				)
 				(pin input line
-					(at -11.43 1.27 0)
+					(at -12.7 1.27 0)
 					(length 3.81)
 					(name "X_{4}"
 						(effects
@@ -1306,7 +544,7 @@
 					)
 				)
 				(pin input line
-					(at -11.43 -1.27 0)
+					(at -12.7 -1.27 0)
 					(length 3.81)
 					(name "X_{5}"
 						(effects
@@ -1324,7 +562,7 @@
 					)
 				)
 				(pin input line
-					(at -11.43 -3.81 0)
+					(at -12.7 -3.81 0)
 					(length 3.81)
 					(name "X_{6}"
 						(effects
@@ -1342,7 +580,7 @@
 					)
 				)
 				(pin input line
-					(at -11.43 -6.35 0)
+					(at -12.7 -6.35 0)
 					(length 3.81)
 					(name "X_{7}"
 						(effects
@@ -1360,7 +598,7 @@
 					)
 				)
 				(pin input line
-					(at -11.43 -8.89 0)
+					(at -12.7 -8.89 0)
 					(length 3.81)
 					(name "X_{8}"
 						(effects
@@ -1378,7 +616,7 @@
 					)
 				)
 				(pin input line
-					(at -11.43 -11.43 0)
+					(at -12.7 -11.43 0)
 					(length 3.81)
 					(name "X_{9}"
 						(effects
@@ -1388,6 +626,24 @@
 						)
 					)
 					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -12.7 -13.97 0)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1414,7 +670,7 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -16.51 90)
+					(at 0 -20.32 90)
 					(length 3.81)
 					(name "GND"
 						(effects
@@ -1432,7 +688,7 @@
 					)
 				)
 				(pin output line
-					(at 11.43 11.43 180)
+					(at 12.7 11.43 180)
 					(length 3.81)
 					(name "~{HSync}"
 						(effects
@@ -1450,7 +706,7 @@
 					)
 				)
 				(pin output line
-					(at 11.43 8.89 180)
+					(at 12.7 8.89 180)
 					(length 3.81)
 					(name "~{HReset}"
 						(effects
@@ -1468,7 +724,7 @@
 					)
 				)
 				(pin output line
-					(at 11.43 6.35 180)
+					(at 12.7 6.35 180)
 					(length 3.81)
 					(name "~{HBlank}"
 						(effects
@@ -1486,7 +742,7 @@
 					)
 				)
 				(pin output line
-					(at 11.43 3.81 180)
+					(at 12.7 3.81 180)
 					(length 3.81)
 					(name "VClk"
 						(effects
@@ -1504,7 +760,7 @@
 					)
 				)
 				(pin output line
-					(at 11.43 1.27 180)
+					(at 12.7 1.27 180)
 					(length 3.81)
 					(name "~{LoadCh}"
 						(effects
@@ -1514,6 +770,114 @@
 						)
 					)
 					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -1.27 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -3.81 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -6.35 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -8.89 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -11.43 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -13.97 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1544,8 +908,8 @@
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at -1.27 0 0)
+			(property "Footprint" "Package_DIP:DIP-24_W7.62mm_LongPads"
+				(at 0 -28.575 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1553,8 +917,8 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" ""
-				(at -1.27 0 0)
+			(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/ATF22v10C.pdf?raw=1"
+				(at 0 -31.115 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1866,6 +1230,150 @@
 						)
 					)
 					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 1.27 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -1.27 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -3.81 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -6.35 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -8.89 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -11.43 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -13.97 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -16.51 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2861,7 +2369,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 50.8) (xy 261.62 50.8)
+			(xy 247.65 50.8) (xy 264.16 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3131,7 +2639,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 55.88) (xy 252.73 55.88)
+			(xy 247.65 55.88) (xy 255.27 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3611,7 +3119,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 60.96) (xy 261.62 60.96)
+			(xy 247.65 60.96) (xy 264.16 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4351,7 +3859,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 58.42) (xy 252.73 58.42)
+			(xy 247.65 58.42) (xy 255.27 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4411,7 +3919,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 53.34) (xy 252.73 53.34)
+			(xy 247.65 53.34) (xy 255.27 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4740,7 +4248,7 @@
 		(uuid "5c172835-5bf6-4c8b-aad6-42fa1cc8f63b")
 	)
 	(label "~{HReset}"
-		(at 252.73 53.34 180)
+		(at 255.27 53.34 180)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -5010,7 +4518,7 @@
 		(uuid "e4e71fd0-cc72-4b0e-bdd5-797da363cc4b")
 	)
 	(label "VClk"
-		(at 252.73 58.42 180)
+		(at 255.27 58.42 180)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -5050,7 +4558,7 @@
 		(uuid "fa3d4627-4304-4688-9b80-81639c601195")
 	)
 	(label "~{HBlank}"
-		(at 252.73 55.88 180)
+		(at 255.27 55.88 180)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -5148,7 +4656,7 @@
 	)
 	(hierarchical_label "~{HSYNC}"
 		(shape output)
-		(at 261.62 50.8 0)
+		(at 264.16 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5181,7 +4689,7 @@
 	)
 	(hierarchical_label "~{LOADCH}"
 		(shape output)
-		(at 261.62 60.96 0)
+		(at 264.16 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5192,7 +4700,7 @@
 	)
 	(symbol
 		(lib_id "SimpleVga:HSignals")
-		(at 233.68 62.23 0)
+		(at 234.95 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5200,7 +4708,7 @@
 		(dnp no)
 		(uuid "0548f980-bbd7-4408-a8ac-8d0d0da597fc")
 		(property "Reference" "U4"
-			(at 238.76 46.99 0)
+			(at 240.03 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5209,15 +4717,15 @@
 			)
 		)
 		(property "Value" "HSignals"
-			(at 240.03 76.2 0)
+			(at 241.3 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 232.41 66.04 0)
+		(property "Footprint" "Package_DIP:DIP-24_W7.62mm_LongPads"
+			(at 233.68 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5225,8 +4733,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0735.pdf"
-			(at 232.41 66.04 0)
+		(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/ATF22v10C.pdf?raw=1"
+			(at 233.68 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5235,7 +4743,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 233.68 62.23 0)
+			(at 234.95 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5292,6 +4800,27 @@
 		)
 		(pin "9"
 			(uuid "c221e3f5-2a52-40b0-bbab-eab9a610a7f7")
+		)
+		(pin "11"
+			(uuid "67ed701e-a371-46f4-bbe4-ca72ee81b30d")
+		)
+		(pin "16"
+			(uuid "2ff50eee-a786-4afa-aaac-e901d948d794")
+		)
+		(pin "14"
+			(uuid "f7ea20dc-a006-43f8-80d8-6c7910ce5218")
+		)
+		(pin "15"
+			(uuid "a27afefe-2e15-4246-adf8-c5bfa42531a3")
+		)
+		(pin "13"
+			(uuid "c84f8e43-1dce-4136-aca8-552fcf469de6")
+		)
+		(pin "17"
+			(uuid "1e05afd7-4d7f-407d-aba8-a673dbb67f61")
+		)
+		(pin "18"
+			(uuid "617afa38-318d-47f2-b7a3-981cfd29252d")
 		)
 		(instances
 			(project "SimpleVga"
@@ -5368,120 +4897,8 @@
 		)
 	)
 	(symbol
-		(lib_name "74LS163_2")
-		(lib_id "SimpleVga:74LS163")
-		(at 180.34 130.81 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "11a2ea60-0096-4b7e-a68f-8304797f0977")
-		(property "Reference" "U7"
-			(at 185.42 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "74LS163"
-			(at 182.88 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS163"
-			(at 180.34 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Synchronous 4-bit programmable binary Counter"
-			(at 180.34 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "10"
-			(uuid "d425f67a-03ad-4d9f-8e9d-2ebdcbd21464")
-		)
-		(pin "5"
-			(uuid "9c3fafdf-b15f-43ba-afb4-584801e01262")
-		)
-		(pin "6"
-			(uuid "c171559c-5a20-45f7-9d14-c8dd2e4ac9a0")
-		)
-		(pin "3"
-			(uuid "ab31bc58-a40e-47b0-8bfb-7b4f120f9c7a")
-		)
-		(pin "4"
-			(uuid "e6667514-74a8-4b7d-bfcd-47e73bfa9466")
-		)
-		(pin "7"
-			(uuid "8820fc68-542b-4c49-92b0-701bf3201ebf")
-		)
-		(pin "9"
-			(uuid "90beb62c-b484-48e5-886e-1c49e8ce173a")
-		)
-		(pin "1"
-			(uuid "62f11391-af6d-4f64-9fee-23f167874fe9")
-		)
-		(pin "16"
-			(uuid "4281c513-9fc5-457d-86e4-fa3a789fc499")
-		)
-		(pin "14"
-			(uuid "896c4d3f-d88c-42e3-bf0e-02cb5cb0030e")
-		)
-		(pin "8"
-			(uuid "d3e25687-8e3f-44ec-87af-2daa069c1b6c")
-		)
-		(pin "2"
-			(uuid "7699fbe1-939f-4169-b202-bfde0e5782de")
-		)
-		(pin "13"
-			(uuid "8d806924-6aaf-4911-877a-3ffe8d092ff5")
-		)
-		(pin "12"
-			(uuid "a346419a-ce47-44b9-9060-cc71e9a3188b")
-		)
-		(pin "11"
-			(uuid "0228e20b-5b81-445d-ad7f-a4217247e299")
-		)
-		(pin "15"
-			(uuid "b5e925cd-d898-4b55-8fca-4930296de5e5")
-		)
-		(instances
-			(project "SimpleVga"
-				(path "/64087f31-5630-480b-b3e3-aa57106cf880/a67d621a-8768-4c40-80f4-7ff9fcdf494c"
-					(reference "U7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 233.68 78.74 0)
+		(at 234.95 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5489,7 +4906,7 @@
 		(dnp no)
 		(uuid "142d97b8-5b79-4f6f-8421-ea07e218ba29")
 		(property "Reference" "#PWR015"
-			(at 233.68 85.09 0)
+			(at 234.95 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5498,7 +4915,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 233.68 82.55 0)
+			(at 234.95 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5506,7 +4923,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 78.74 0)
+			(at 234.95 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5515,7 +4932,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 78.74 0)
+			(at 234.95 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5524,7 +4941,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 233.68 78.74 0)
+			(at 234.95 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5806,7 +5223,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 233.68 44.45 0)
+		(at 234.95 44.45 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5814,7 +5231,7 @@
 		(dnp no)
 		(uuid "23e5b9e3-26a2-482c-9633-dbdb484d1209")
 		(property "Reference" "#PWR08"
-			(at 233.68 48.26 0)
+			(at 234.95 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5823,7 +5240,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 233.68 40.64 0)
+			(at 234.95 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5831,7 +5248,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 44.45 0)
+			(at 234.95 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5840,7 +5257,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 44.45 0)
+			(at 234.95 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5849,7 +5266,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 233.68 44.45 0)
+			(at 234.95 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5864,118 +5281,6 @@
 			(project "SimpleVga"
 				(path "/64087f31-5630-480b-b3e3-aa57106cf880/a67d621a-8768-4c40-80f4-7ff9fcdf494c"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "74LS163_3")
-		(lib_id "SimpleVga:74LS163")
-		(at 180.34 63.5 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "26b0799f-98ae-49b6-a799-380cd6d14634")
-		(property "Reference" "U3"
-			(at 185.42 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "74LS163"
-			(at 182.88 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS163"
-			(at 180.34 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Synchronous 4-bit programmable binary Counter"
-			(at 180.34 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "4"
-			(uuid "df8f9600-42f6-434d-b63c-e1f569c6dae3")
-		)
-		(pin "6"
-			(uuid "01498210-e94d-4ac8-84fc-4a08722202fd")
-		)
-		(pin "9"
-			(uuid "762d182d-0b4e-43aa-b1ab-57c64b8ea939")
-		)
-		(pin "3"
-			(uuid "44124577-f910-41b3-9c24-4a8d0a39eff6")
-		)
-		(pin "5"
-			(uuid "d5dc0d71-9211-47af-99b9-4770eaa9ad66")
-		)
-		(pin "10"
-			(uuid "54d7d911-c3fc-42b8-ae3f-3acf3a2c3550")
-		)
-		(pin "16"
-			(uuid "1506c127-05d6-4bef-a232-ee7ff74cf8f4")
-		)
-		(pin "8"
-			(uuid "c91c2bed-de83-4ed2-aaec-8c8b54a6f15a")
-		)
-		(pin "14"
-			(uuid "9dd9db60-81b8-460c-b270-cc94509b4665")
-		)
-		(pin "13"
-			(uuid "f4573d11-4e91-42cf-a044-cff9917198f6")
-		)
-		(pin "12"
-			(uuid "3058d330-1ef8-43be-a876-e3b4e8f46d6f")
-		)
-		(pin "11"
-			(uuid "6f51bc44-ad39-4299-baf4-27e8c30016c8")
-		)
-		(pin "2"
-			(uuid "12ae7ccb-b142-45ec-ad71-a502acddc23b")
-		)
-		(pin "1"
-			(uuid "5ac3b22c-c914-4b5a-af13-47ea30c507cf")
-		)
-		(pin "7"
-			(uuid "c53941a8-399e-4fe5-9ce6-112e75a2d53d")
-		)
-		(pin "15"
-			(uuid "ee220158-b968-4f33-97f3-3d9c6dab1dc7")
-		)
-		(instances
-			(project ""
-				(path "/64087f31-5630-480b-b3e3-aa57106cf880/a67d621a-8768-4c40-80f4-7ff9fcdf494c"
-					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -6177,6 +5482,117 @@
 		)
 	)
 	(symbol
+		(lib_id "SimpleVga:74HCT163")
+		(at 180.34 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "390006e4-4dcc-4cdf-b6f4-cbc7b27cfe8d")
+		(property "Reference" "U3"
+			(at 185.42 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HCT163"
+			(at 181.61 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm_LongPads"
+			(at 180.34 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/74ls763.pdf?raw=1"
+			(at 180.34 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Synchronous 4-bit programmable binary Counter"
+			(at 180.34 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "14"
+			(uuid "85fbece9-a4e1-4946-9ff2-b4bb9ac83d4b")
+		)
+		(pin "10"
+			(uuid "f8f54738-105c-44a2-bc82-b4847db74fcb")
+		)
+		(pin "2"
+			(uuid "c19952ad-fad3-46ca-95c1-a747c194f18d")
+		)
+		(pin "11"
+			(uuid "a0705ac6-9c60-4f69-af38-3e0da198c169")
+		)
+		(pin "9"
+			(uuid "9ea59d50-b570-4b87-9fd7-42bbf2241fb1")
+		)
+		(pin "12"
+			(uuid "25aff789-3556-4f60-bfec-847624e5ba8b")
+		)
+		(pin "7"
+			(uuid "1b9c4e6c-bdca-4411-a17c-325fd4eb559c")
+		)
+		(pin "4"
+			(uuid "cb91a7df-f9ca-4a7a-953a-2751c5db8596")
+		)
+		(pin "8"
+			(uuid "e9d29080-ea4e-4228-babc-8f507b83ad6a")
+		)
+		(pin "5"
+			(uuid "b936cec7-209e-4d97-b954-6e70be77f662")
+		)
+		(pin "6"
+			(uuid "689de84b-e199-42a2-9b9a-760e6f2ae022")
+		)
+		(pin "16"
+			(uuid "f7e4a7fd-36a7-4c6f-9cd7-498891c39e86")
+		)
+		(pin "1"
+			(uuid "f22c5d43-7ee0-409d-af8c-23cd77e23b78")
+		)
+		(pin "3"
+			(uuid "d8662f59-3b8f-4319-88b9-daf8d6f06b32")
+		)
+		(pin "13"
+			(uuid "c912c190-688b-424d-beee-0be12d77b995")
+		)
+		(pin "15"
+			(uuid "6c52e6cf-05a8-4b4f-9380-c4bd20f1c062")
+		)
+		(instances
+			(project ""
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880/a67d621a-8768-4c40-80f4-7ff9fcdf494c"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 130.81 151.13 0)
 		(unit 1)
@@ -6307,17 +5723,16 @@
 		)
 	)
 	(symbol
-		(lib_name "74LS163_2")
-		(lib_id "SimpleVga:74LS163")
-		(at 130.81 130.81 0)
+		(lib_id "SimpleVga:74HCT163")
+		(at 81.28 63.5 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5554ea0e-1559-4a6b-9cd5-5b87a6e03b48")
-		(property "Reference" "U6"
-			(at 135.89 114.3 0)
+		(uuid "443973d0-e46f-440a-8a5f-e9603b6df86b")
+		(property "Reference" "U1"
+			(at 86.36 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6325,8 +5740,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS163"
-			(at 133.35 147.32 0)
+		(property "Value" "74HCT163"
+			(at 82.55 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6334,8 +5749,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 130.81 130.81 0)
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm_LongPads"
+			(at 81.28 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6343,8 +5758,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS163"
-			(at 130.81 130.81 0)
+		(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/74ls763.pdf?raw=1"
+			(at 81.28 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6353,7 +5768,7 @@
 			)
 		)
 		(property "Description" "Synchronous 4-bit programmable binary Counter"
-			(at 130.81 130.81 0)
+			(at 81.28 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6361,58 +5776,58 @@
 				(hide yes)
 			)
 		)
-		(pin "10"
-			(uuid "84051565-cea0-4e13-a12a-fd4eae411d5c")
-		)
 		(pin "5"
-			(uuid "a8494893-5287-4774-97a5-66511071237d")
-		)
-		(pin "6"
-			(uuid "fbd43c8f-315d-49fb-a52d-80d3e40ad57a")
-		)
-		(pin "3"
-			(uuid "cbb9d78d-01e5-405b-b7fb-fb76efe425ef")
-		)
-		(pin "4"
-			(uuid "f3bbf3cd-92fe-4564-b366-9f4555c91878")
-		)
-		(pin "7"
-			(uuid "b45e591f-a516-4c05-af3a-fb27b58aeb41")
-		)
-		(pin "9"
-			(uuid "f8b0b9f0-442e-4910-9007-3858ae90264c")
-		)
-		(pin "1"
-			(uuid "e21cf932-8022-491c-bb1b-b073716a9160")
-		)
-		(pin "16"
-			(uuid "002d4948-a9e6-4319-b2fd-6ccaf0a58e6d")
-		)
-		(pin "14"
-			(uuid "75d6f651-a7f0-4a0e-8545-79050c772048")
+			(uuid "cfa47089-5aab-4560-ac09-b7c8c948e042")
 		)
 		(pin "8"
-			(uuid "a02265c6-63c4-4ecb-b065-961e12bf8aa1")
+			(uuid "8f7b9791-a1ff-48d3-a8c9-45261296615e")
 		)
-		(pin "2"
-			(uuid "314e541f-7008-424a-acb6-12154b453bdc")
+		(pin "3"
+			(uuid "6229487e-272e-4f04-9b42-1b11f2870a25")
 		)
-		(pin "13"
-			(uuid "914b1469-817a-4f0d-980d-692d8a492369")
+		(pin "16"
+			(uuid "d73d0043-04da-4d2a-a02a-1b5c0bd96d6c")
 		)
-		(pin "12"
-			(uuid "dd4d5860-f689-4c89-badf-606353138a45")
-		)
-		(pin "11"
-			(uuid "5fa20ba8-a027-477b-9ac6-ee2e376e2f8a")
+		(pin "4"
+			(uuid "b6438b28-3117-466a-96f2-8838e8898a98")
 		)
 		(pin "15"
-			(uuid "5f1f48fe-1b0d-49fd-a12c-b496c147218b")
+			(uuid "91dd95d1-2df7-4f41-9aec-72c6f1fa555b")
+		)
+		(pin "6"
+			(uuid "3d1e1c07-44b6-4084-bc4c-c070f835e5eb")
+		)
+		(pin "9"
+			(uuid "eb4a91b8-4a36-45b0-aa66-9abf22e21d26")
+		)
+		(pin "10"
+			(uuid "395ef9cc-d710-4ea4-a7e7-857417993692")
+		)
+		(pin "7"
+			(uuid "8946285f-2cc0-43b9-872d-810dc7bdbe0a")
+		)
+		(pin "2"
+			(uuid "feb3aba0-7d12-43d2-95bf-f45635fa8d9a")
+		)
+		(pin "1"
+			(uuid "c2c06422-cc83-4fa9-9c20-d2e77d6ca3fd")
+		)
+		(pin "14"
+			(uuid "99359d0d-b797-48f8-88de-cd653e9c1a49")
+		)
+		(pin "13"
+			(uuid "b010d961-725c-41bf-a6b0-cd1fb04afbc2")
+		)
+		(pin "11"
+			(uuid "c905d738-ea0c-4bc1-a6be-f991e0319a52")
+		)
+		(pin "12"
+			(uuid "0ee2de29-0a7b-4baa-9a76-590101b2c5ea")
 		)
 		(instances
-			(project "SimpleVga"
+			(project ""
 				(path "/64087f31-5630-480b-b3e3-aa57106cf880/a67d621a-8768-4c40-80f4-7ff9fcdf494c"
-					(reference "U6")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -6874,17 +6289,16 @@
 		)
 	)
 	(symbol
-		(lib_name "74LS163_1")
-		(lib_id "SimpleVga:74LS163")
-		(at 81.28 63.5 0)
+		(lib_id "SimpleVga:74HCT163")
+		(at 130.81 130.81 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7fe31bd7-16df-48ea-8ec0-d738daf1aeb9")
-		(property "Reference" "U1"
-			(at 86.36 46.99 0)
+		(uuid "9bff4be1-a214-4f8c-a475-ae57e2075383")
+		(property "Reference" "U6"
+			(at 135.89 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6892,8 +6306,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS163"
-			(at 82.55 80.01 0)
+		(property "Value" "74HCT163"
+			(at 132.08 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6901,8 +6315,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 81.28 63.5 0)
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm_LongPads"
+			(at 130.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6910,8 +6324,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS163"
-			(at 81.28 63.5 0)
+		(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/74ls763.pdf?raw=1"
+			(at 130.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6920,7 +6334,7 @@
 			)
 		)
 		(property "Description" "Synchronous 4-bit programmable binary Counter"
-			(at 81.28 63.5 0)
+			(at 130.81 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6928,73 +6342,72 @@
 				(hide yes)
 			)
 		)
-		(pin "6"
-			(uuid "a49a7dc8-4ee5-4d0c-8d08-8bf43283e5fb")
-		)
-		(pin "2"
-			(uuid "8613d5c2-16b5-4078-a7aa-6abb61bebc11")
-		)
-		(pin "10"
-			(uuid "b51f7a87-86f3-47f7-af1c-6aefc46f0a0c")
-		)
-		(pin "8"
-			(uuid "e483f8b3-ce69-4bca-810c-026683c2797e")
-		)
-		(pin "4"
-			(uuid "3b44746a-b4a9-4172-90a0-5770c0ef21e8")
-		)
-		(pin "13"
-			(uuid "8e556202-c5d8-4856-997d-d169348e3423")
-		)
-		(pin "12"
-			(uuid "aa11471f-c723-41f3-be5e-12932aa99901")
-		)
-		(pin "3"
-			(uuid "fb5f2987-1b4f-4cb8-8cfd-d310cc7a9f94")
-		)
-		(pin "9"
-			(uuid "0dc1eb45-78cc-4818-822e-1455d17195dc")
-		)
-		(pin "5"
-			(uuid "17627c81-7204-4bea-b809-e7d3f38adf49")
-		)
-		(pin "7"
-			(uuid "b87b649a-51e0-4cba-8498-19b24d06fbba")
-		)
-		(pin "1"
-			(uuid "6b08fac4-0418-45fd-b419-1ce6ac32e70c")
-		)
-		(pin "16"
-			(uuid "3d9cbd01-1a91-42bb-b0bd-f767bae5a0af")
-		)
-		(pin "14"
-			(uuid "96b0f20d-d460-4a88-800f-1cab36c7451e")
+		(pin "11"
+			(uuid "be1da492-dfea-4fad-84cb-83155048e78e")
 		)
 		(pin "15"
-			(uuid "1062140b-0cdd-41e3-a0ed-fdc48f26bef1")
+			(uuid "1fa1fa7c-2aa7-463f-ba98-9960eab95685")
 		)
-		(pin "11"
-			(uuid "c2d32546-f034-414d-9a03-cf609850ae20")
+		(pin "13"
+			(uuid "33d65684-4266-45ee-bc58-ce31fcce48b2")
+		)
+		(pin "14"
+			(uuid "bc1b47c4-af94-42e8-b5b5-bedb219b5fa0")
+		)
+		(pin "1"
+			(uuid "e1ef5e17-8757-441f-b006-9e3042384b2a")
+		)
+		(pin "3"
+			(uuid "6467fa87-6058-474d-8a93-fc0faca1ba8f")
+		)
+		(pin "10"
+			(uuid "097817ad-d400-4d2e-b764-0cfbe7cfe816")
+		)
+		(pin "16"
+			(uuid "4e0d820d-82ca-407a-906d-9edac3969f1a")
+		)
+		(pin "9"
+			(uuid "125a1c2a-2a38-443e-a28b-1e5f0d4543df")
+		)
+		(pin "5"
+			(uuid "f928d9de-9a10-4fcc-b0fe-308fbd34cb56")
+		)
+		(pin "4"
+			(uuid "70d426a9-8d97-41ba-967d-876fe2795c2d")
+		)
+		(pin "6"
+			(uuid "59f35e18-f3ce-4229-bfdb-98fad55d2e3d")
+		)
+		(pin "2"
+			(uuid "d7a55ae6-6b04-4405-8cb9-bc39ff88fc5f")
+		)
+		(pin "7"
+			(uuid "34ff7a3a-5864-49fa-b02f-54a2cecc9f82")
+		)
+		(pin "8"
+			(uuid "786a63c4-373b-48b3-84aa-2ebb12cbd585")
+		)
+		(pin "12"
+			(uuid "b198ea5a-5d76-440f-9aa3-a23a76c030bd")
 		)
 		(instances
 			(project ""
 				(path "/64087f31-5630-480b-b3e3-aa57106cf880/a67d621a-8768-4c40-80f4-7ff9fcdf494c"
-					(reference "U1")
+					(reference "U6")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "74LS163_1")
-		(lib_id "SimpleVga:74LS163")
+		(lib_id "SimpleVga:74HCT163")
 		(at 81.28 130.81 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9151b59e-bffa-4002-902a-83189ed728cb")
+		(uuid "a3f190b9-0651-46a5-8568-be675637d45e")
 		(property "Reference" "U5"
 			(at 86.36 114.3 0)
 			(effects
@@ -7004,7 +6417,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS163"
+		(property "Value" "74HCT163"
 			(at 82.55 147.32 0)
 			(effects
 				(font
@@ -7013,7 +6426,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm_LongPads"
 			(at 81.28 130.81 0)
 			(effects
 				(font
@@ -7022,7 +6435,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS163"
+		(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/74ls763.pdf?raw=1"
 			(at 81.28 130.81 0)
 			(effects
 				(font
@@ -7041,55 +6454,55 @@
 			)
 		)
 		(pin "6"
-			(uuid "19bc2ef6-3621-436f-a39c-0cfc0be3bd81")
-		)
-		(pin "2"
-			(uuid "5f7b4ee3-99bd-4742-af44-0ca2c98b7d51")
-		)
-		(pin "10"
-			(uuid "47b39eb7-7cab-4c5e-a4de-c9d8b4b5728a")
-		)
-		(pin "8"
-			(uuid "bbfcd44d-b869-482e-84cd-a997bbe76958")
-		)
-		(pin "4"
-			(uuid "278b5827-425e-4481-8893-a74a2aa4095d")
-		)
-		(pin "13"
-			(uuid "2cb827f2-8967-400a-993d-150fcbaaf5fe")
-		)
-		(pin "12"
-			(uuid "00ddc1f1-1a75-438a-9a93-bdeff9e09754")
-		)
-		(pin "3"
-			(uuid "1a4f0f3a-eddb-4a67-8bd1-2435772e0db3")
-		)
-		(pin "9"
-			(uuid "bb23a8e2-c10d-48b6-aee0-eea83ab9493a")
-		)
-		(pin "5"
-			(uuid "bd7d6450-613c-491e-90b1-f87decd741f5")
+			(uuid "f9e96d67-cba3-4ce4-965c-7b8816446101")
 		)
 		(pin "7"
-			(uuid "084d5fbc-e792-4fef-a63b-f4b434bbe079")
+			(uuid "1f4287cc-3e27-4333-a0f4-a91d67e08f46")
+		)
+		(pin "4"
+			(uuid "2d65e109-eaf3-4712-a7be-0ffa98ec1853")
+		)
+		(pin "2"
+			(uuid "c271fccc-7b10-4704-b6ee-f28e13f8810e")
+		)
+		(pin "3"
+			(uuid "4f3df7c5-8076-4a4b-bb13-94da1192787f")
+		)
+		(pin "5"
+			(uuid "1c0026f6-6f8a-4b65-b5ab-dcf4880d6340")
+		)
+		(pin "9"
+			(uuid "4c75d733-3fd8-45b2-9788-fcc5ac820cc1")
+		)
+		(pin "10"
+			(uuid "80088183-d34c-4381-bf05-9cb69ab409c8")
 		)
 		(pin "1"
-			(uuid "d70c66c5-6115-4f46-8b09-c99f4b3ee5b6")
+			(uuid "b80093bc-2ef0-4857-abc2-78574be34563")
 		)
-		(pin "16"
-			(uuid "4d23e5db-1cbf-42f7-96ce-778e766d1715")
+		(pin "12"
+			(uuid "dedda3b9-2d21-486c-aa42-40712af4c00c")
 		)
 		(pin "14"
-			(uuid "cae6e184-d9ff-4b72-ab20-205c4eafad2a")
+			(uuid "568c04b7-6fb8-4631-b974-3dc56ba418d7")
 		)
-		(pin "15"
-			(uuid "00e71093-a9b0-49ea-842c-76ec908cc8f8")
+		(pin "13"
+			(uuid "4f65b95c-2b76-443f-a144-8a06bac59a6f")
+		)
+		(pin "16"
+			(uuid "ce3feab2-789d-4e38-a64b-84af5ddaa77a")
 		)
 		(pin "11"
-			(uuid "1b2f76c2-6aa8-4aeb-ac0c-cc3ce2b903be")
+			(uuid "ea3544ba-317f-4417-bac5-f420d631e14c")
+		)
+		(pin "8"
+			(uuid "103f3b4b-e4a0-42d8-8d48-68c8fec7fc7f")
+		)
+		(pin "15"
+			(uuid "370e8ac0-0f8c-4ec4-94a6-4a49a807cb55")
 		)
 		(instances
-			(project "SimpleVga"
+			(project ""
 				(path "/64087f31-5630-480b-b3e3-aa57106cf880/a67d621a-8768-4c40-80f4-7ff9fcdf494c"
 					(reference "U5")
 					(unit 1)
@@ -7163,15 +6576,14 @@
 		)
 	)
 	(symbol
-		(lib_name "74LS163_2")
-		(lib_id "SimpleVga:74LS163")
+		(lib_id "SimpleVga:74HCT163")
 		(at 130.81 63.5 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "afd53bc3-1fd5-4b65-955e-cf11c863ae87")
+		(uuid "ba98ef06-d15c-4359-b6eb-22378bc2a4e5")
 		(property "Reference" "U2"
 			(at 135.89 46.99 0)
 			(effects
@@ -7181,8 +6593,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS163"
-			(at 133.35 80.01 0)
+		(property "Value" "74HCT163"
+			(at 132.08 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7190,7 +6602,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm_LongPads"
 			(at 130.81 63.5 0)
 			(effects
 				(font
@@ -7199,7 +6611,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS163"
+		(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/74ls763.pdf?raw=1"
 			(at 130.81 63.5 0)
 			(effects
 				(font
@@ -7217,53 +6629,53 @@
 				(hide yes)
 			)
 		)
-		(pin "10"
-			(uuid "09d6cc15-dc22-44cd-98e2-e0b3afea736d")
-		)
-		(pin "5"
-			(uuid "c503530b-76f7-4388-b3f7-24d94c53f7da")
-		)
-		(pin "6"
-			(uuid "d1767676-15ff-49aa-b930-7462a0d8a827")
-		)
-		(pin "3"
-			(uuid "9f4c8abb-29c6-48ed-b676-2c75592b4da0")
-		)
 		(pin "4"
-			(uuid "4ef7ce57-15c9-4c59-b984-6b012703cf8f")
-		)
-		(pin "7"
-			(uuid "52e66de0-51d5-41c1-8d3c-a75ddd7930de")
-		)
-		(pin "9"
-			(uuid "0e63cb7d-bef6-4416-82bb-c128efebbbd3")
-		)
-		(pin "1"
-			(uuid "e2b94e48-4fb1-4a2d-8cc3-cca643d4729e")
-		)
-		(pin "16"
-			(uuid "f2075bab-af84-44af-b602-03b76633c365")
-		)
-		(pin "14"
-			(uuid "252020b7-7bb1-4670-b7b1-a77e91df36ee")
-		)
-		(pin "8"
-			(uuid "00f2a50e-8aef-4678-8203-9588d28355b1")
-		)
-		(pin "2"
-			(uuid "8f9990e7-4590-4f78-a36f-101c94cc0fd4")
-		)
-		(pin "13"
-			(uuid "7e290b6e-0ed0-4d3b-a8a4-4b98f35367c9")
+			(uuid "2d1196cb-f398-477a-8c37-ec69a957d422")
 		)
 		(pin "12"
-			(uuid "aa53248b-45dd-43dd-ace3-c05962d89d35")
+			(uuid "ecb0ce1d-f012-4ca8-9085-312f9bb720ff")
 		)
 		(pin "11"
-			(uuid "d3648e73-27bd-423d-b8f7-690efe1e79b0")
+			(uuid "a1e5a268-35ad-4796-aa5f-898357eac2ac")
 		)
 		(pin "15"
-			(uuid "3ed73205-6290-418a-bbf3-7f12f9e2811a")
+			(uuid "77bb8671-c0a1-4c25-9cbb-d7dacadf495b")
+		)
+		(pin "5"
+			(uuid "2c76c0fc-946c-46f3-b7e0-1de0fd181559")
+		)
+		(pin "9"
+			(uuid "31b383e6-4e6e-4be3-a7ea-f8cd177527c8")
+		)
+		(pin "10"
+			(uuid "febd3cf4-f141-47b3-b3af-07430cf1e169")
+		)
+		(pin "8"
+			(uuid "a1a184df-1fd5-4ade-8e51-f696de6bc7ca")
+		)
+		(pin "14"
+			(uuid "584e8313-797a-4dde-988c-2ca5992490c9")
+		)
+		(pin "13"
+			(uuid "9626562e-696d-4cf3-9aa5-e3c58bc9ac22")
+		)
+		(pin "16"
+			(uuid "f980c925-93ee-4f3c-80b3-b95ac17fa2ca")
+		)
+		(pin "2"
+			(uuid "3bc7b366-2099-49c7-a9fc-98055e77a090")
+		)
+		(pin "3"
+			(uuid "814f7680-f423-45e4-b73a-cb5f1a2b4d15")
+		)
+		(pin "6"
+			(uuid "ed466367-28e6-4e5d-9f9c-269ab6e78e72")
+		)
+		(pin "7"
+			(uuid "0f63e946-429e-423f-a020-f238d9087b6f")
+		)
+		(pin "1"
+			(uuid "bc7dbf02-ad2e-4735-893a-8ca0f7fe377f")
 		)
 		(instances
 			(project ""
@@ -7399,6 +6811,117 @@
 			(project "SimpleVga"
 				(path "/64087f31-5630-480b-b3e3-aa57106cf880/a67d621a-8768-4c40-80f4-7ff9fcdf494c"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SimpleVga:74HCT163")
+		(at 180.34 130.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d637480c-7daf-4807-83d3-01a65e9947a6")
+		(property "Reference" "U7"
+			(at 185.42 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HCT163"
+			(at 181.61 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm_LongPads"
+			(at 180.34 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/74ls763.pdf?raw=1"
+			(at 180.34 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Synchronous 4-bit programmable binary Counter"
+			(at 180.34 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "12"
+			(uuid "9691a35d-412b-4679-a7b2-5d6f5f95559b")
+		)
+		(pin "13"
+			(uuid "53badae5-bbbe-4581-af01-8a3004890049")
+		)
+		(pin "11"
+			(uuid "f48d41cf-3235-4d80-9d63-70ebd0f21aab")
+		)
+		(pin "15"
+			(uuid "737f0094-476a-4514-a02e-ba0e5c3073ef")
+		)
+		(pin "6"
+			(uuid "4989acc9-39f3-4b9e-bfcf-667f6b9bc839")
+		)
+		(pin "9"
+			(uuid "1b70202c-6a42-47fc-a0ee-557398b9efe9")
+		)
+		(pin "1"
+			(uuid "be3c2747-48f7-45ca-a13f-e11cf7811069")
+		)
+		(pin "16"
+			(uuid "b969b747-54e7-4263-85a7-5636457ea2b0")
+		)
+		(pin "4"
+			(uuid "f8078a7c-7dda-4039-8e6c-15a82a25e240")
+		)
+		(pin "3"
+			(uuid "239fe561-096f-4a08-8bf7-a0af8f0f30a6")
+		)
+		(pin "5"
+			(uuid "d6e044f2-4d64-4840-a0dc-bd00be6c122e")
+		)
+		(pin "10"
+			(uuid "731a96b0-0950-4f60-80f0-adebc0bd6748")
+		)
+		(pin "2"
+			(uuid "1dcdfe7e-877d-4bd6-a54b-bfd5914f9743")
+		)
+		(pin "7"
+			(uuid "83468ff8-f2bb-4953-9f5f-093e2667c2e2")
+		)
+		(pin "8"
+			(uuid "e95b5563-90ec-49bf-8627-35c0ada240df")
+		)
+		(pin "14"
+			(uuid "579239b5-e9c4-4579-9f76-305fd329edda")
+		)
+		(instances
+			(project ""
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880/a67d621a-8768-4c40-80f4-7ff9fcdf494c"
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -7690,7 +7213,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-24_W7.62mm_LongPads"
 			(at 233.68 129.54 0)
 			(effects
 				(font
@@ -7699,7 +7222,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0735.pdf"
+		(property "Datasheet" "https://github.com/ngdrascal/SimpleVgaDiscrete/blob/main/docs/datasheets/ATF22v10C.pdf?raw=1"
 			(at 233.68 129.54 0)
 			(effects
 				(font
@@ -7763,6 +7286,30 @@
 		)
 		(pin "9"
 			(uuid "ceb2b4cb-287b-41f6-b871-fa8c9aa314e4")
+		)
+		(pin "19"
+			(uuid "4ea8094c-1ccb-4aad-b7c0-5971aa507530")
+		)
+		(pin "18"
+			(uuid "d79b1c79-92f8-4d85-83e5-faba98ce2708")
+		)
+		(pin "13"
+			(uuid "c2b499a7-8a1b-432b-ad89-79fd88c1b858")
+		)
+		(pin "15"
+			(uuid "5228a866-de6a-4cfa-8b56-b510750fc1a4")
+		)
+		(pin "20"
+			(uuid "294881a4-13d8-491e-8a50-6b4c57a8ce92")
+		)
+		(pin "16"
+			(uuid "82467995-5fee-42f1-bd2b-bd31f0a9dd0d")
+		)
+		(pin "17"
+			(uuid "7910cf5e-07dc-4bf2-9d84-6494f8d6318c")
+		)
+		(pin "14"
+			(uuid "568a7e2e-c9f9-4f19-84b8-6f22f282d380")
 		)
 		(instances
 			(project "SimpleVga"

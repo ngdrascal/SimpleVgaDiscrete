@@ -593,27 +593,42 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SimpleVga:ECS-100A-251.7_Oscillator"
+		(symbol "SimpleVga:ECS-100A-251.7"
+			(pin_names
+				(offset 1.016)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "OSC"
-				(at 6.35 6.35 0)
+			(property "Reference" "Y"
+				(at -15.3343 5.1114 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left bottom)
 				)
 			)
-			(property "Value" "25.175Mhz"
-				(at 6.35 -6.35 0)
+			(property "Value" "25.175MHz"
+				(at -5.08 -8.255 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left bottom)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "ECS_100A_251_7:OSC_ECS-100A-251.7"
+				(at 0 -18.415 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -622,108 +637,78 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/ECS%20PDFs/ECS-100_Series.pdf"
-				(at 0 -10.16 0)
+			(property "Description" "TH Crystal Oscillator 64MHz 4-Pin DIP"
+				(at 0 -16.51 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 					(hide yes)
 				)
 			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "ECS-100A-251.7_Oscillator_0_1"
+			(symbol "ECS-100A-251.7_0_0"
 				(rectangle
-					(start -8.89 5.08)
-					(end 8.89 -5.08)
+					(start -6.985 1.27)
+					(end 6.985 -6.35)
 					(stroke
-						(width 0)
+						(width 0.127)
 						(type default)
 					)
 					(fill
-						(type color)
-						(color 255 255 194 1)
+						(type background)
 					)
 				)
-			)
-			(symbol "ECS-100A-251.7_Oscillator_1_1"
-				(pin no_connect line
-					(at -11.43 0 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
+				(pin input line
+					(at -12.065 0 0)
+					(length 5.08)
+					(name "+VDC"
 						(effects
 							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 7.62 270)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "14"
 						(effects
 							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin output line
-					(at 11.43 0 180)
-					(length 2.54)
+					(at 12.065 0 180)
+					(length 5.08)
 					(name "OUTPUT"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "8"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.065 -5.08 180)
+					(length 5.08)
+					(name "CASE_GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -1066,48 +1051,48 @@
 		(uuid "b804f468-d28c-49c4-9339-27d71e8ba3fd")
 	)
 	(no_connect
-		(at 172.72 96.52)
+		(at 194.31 96.52)
 		(uuid "05cb5b98-fc21-41fa-b8c5-45822f5b5e82")
 	)
 	(no_connect
-		(at 172.72 81.28)
+		(at 194.31 81.28)
 		(uuid "0733b743-db25-4f60-973f-49f8253c7800")
 	)
 	(no_connect
-		(at 187.96 83.82)
+		(at 209.55 83.82)
 		(uuid "17b37166-97d2-4821-88e3-1d9e1d6eacca")
 	)
 	(no_connect
-		(at 172.72 86.36)
+		(at 194.31 86.36)
 		(uuid "3027aef4-f399-4457-9c4f-d093cf4d5ba9")
 	)
 	(no_connect
-		(at 172.72 101.6)
+		(at 194.31 101.6)
 		(uuid "562cdc83-01eb-4a5f-9409-e616bbdd0679")
 	)
 	(no_connect
-		(at 187.96 104.14)
+		(at 209.55 104.14)
 		(uuid "65c599fa-9422-41d4-ac0b-7cc112a32827")
 	)
 	(no_connect
-		(at 172.72 99.06)
+		(at 194.31 99.06)
 		(uuid "6a5642de-9d61-4b69-9eb8-7f0216b33ecd")
 	)
 	(no_connect
-		(at 172.72 104.14)
+		(at 194.31 104.14)
 		(uuid "8868b4f1-1224-4569-9bd0-baeb039c560c")
 	)
 	(no_connect
-		(at 187.96 88.9)
+		(at 209.55 88.9)
 		(uuid "907d8b9f-f49c-4bb6-a0b5-e3a69f86eb49")
 	)
 	(no_connect
-		(at 172.72 91.44)
+		(at 194.31 91.44)
 		(uuid "d82528ad-cfb7-45ed-a103-3a115afcac61")
 	)
 	(wire
 		(pts
-			(xy 193.04 93.98) (xy 193.04 116.84)
+			(xy 214.63 93.98) (xy 214.63 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1127,13 +1112,13 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 83.82) (xy 172.72 83.82)
+			(xy 154.94 90.17) (xy 167.64 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "16204358-d220-445a-9bbd-88c2b6228dfd")
+		(uuid "1b1020ee-bb8c-455e-bbb9-d813d58851a7")
 	)
 	(wire
 		(pts
@@ -1147,13 +1132,23 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 88.9) (xy 172.72 88.9)
+			(xy 154.94 96.52) (xy 167.64 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1d37458e-ad20-4ec2-af9e-c70b55ec82d8")
+		(uuid "22ae6b33-1407-444a-9580-e13b95c8e8ae")
+	)
+	(wire
+		(pts
+			(xy 154.94 99.06) (xy 167.64 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d37fc7f-d6cb-421a-8a6f-9bfb32334614")
 	)
 	(wire
 		(pts
@@ -1167,7 +1162,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 114.3) (xy 190.5 99.06)
+			(xy 212.09 114.3) (xy 212.09 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1185,6 +1180,16 @@
 		)
 		(uuid "400015e8-fd49-4ad0-be09-7c59d82d197d")
 	)
+	(wire
+		(pts
+			(xy 180.34 88.9) (xy 194.31 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a69abff-612c-43b1-b3fe-57858034e88e")
+	)
 	(bus
 		(pts
 			(xy 121.92 83.82) (xy 134.62 83.82)
@@ -1197,7 +1202,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 99.06) (xy 187.96 99.06)
+			(xy 212.09 99.06) (xy 209.55 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1207,7 +1212,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 116.84) (xy 127 116.84)
+			(xy 214.63 116.84) (xy 127 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1247,16 +1252,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 93.98) (xy 172.72 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74ebd680-0a97-49dc-acea-12afa9d94683")
-	)
-	(wire
-		(pts
 			(xy 121.92 95.25) (xy 134.62 95.25)
 		)
 		(stroke
@@ -1267,13 +1262,23 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 93.98) (xy 193.04 93.98)
+			(xy 209.55 93.98) (xy 214.63 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "82b642b8-d9c2-4e18-9e9f-570f0baeb277")
+	)
+	(wire
+		(pts
+			(xy 154.94 92.71) (xy 167.64 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8df14004-f78c-4215-9205-de33ec2e6907")
 	)
 	(wire
 		(pts
@@ -1297,7 +1302,17 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 114.3) (xy 190.5 114.3)
+			(xy 180.34 93.98) (xy 194.31 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99db74d8-92f5-4d99-8a3c-a2ed093b9bb1")
+	)
+	(wire
+		(pts
+			(xy 129.54 114.3) (xy 212.09 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1337,6 +1352,26 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 86.36) (xy 167.64 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea59ad3f-b44a-4fc9-9886-ae46e0f9a9c3")
+	)
+	(wire
+		(pts
+			(xy 154.94 83.82) (xy 167.64 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eeb2c744-01a9-4d5b-a887-d3f458216597")
+	)
+	(wire
+		(pts
 			(xy 132.08 109.22) (xy 91.44 109.22)
 		)
 		(stroke
@@ -1355,9 +1390,19 @@
 		)
 		(uuid "f81ed772-fb9a-4be3-9f10-73acab962024")
 	)
+	(wire
+		(pts
+			(xy 180.34 83.82) (xy 194.31 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe8bcd7d-cf10-44a6-9104-4286f45b8c19")
+	)
 	(symbol
 		(lib_id "Connector:DE15_Socket_HighDensity")
-		(at 180.34 93.98 0)
+		(at 201.93 93.98 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1365,7 +1410,7 @@
 		(dnp no)
 		(uuid "1ef67e16-5cd4-41dd-a3be-dbb9b6efd454")
 		(property "Reference" "J1"
-			(at 180.34 74.93 0)
+			(at 201.93 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1373,7 +1418,7 @@
 			)
 		)
 		(property "Value" "DE15_Socket_HighDensity"
-			(at 180.34 73.66 0)
+			(at 201.93 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1381,8 +1426,8 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
-			(at 156.21 83.82 0)
+		(property "Footprint" "L77HDE15SD1CH4FVGA:AMPHENOL_L77HDE15SD1CH4FVGA"
+			(at 177.8 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1391,7 +1436,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 156.21 83.82 0)
+			(at 177.8 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1400,7 +1445,7 @@
 			)
 		)
 		(property "Description" "15-pin D-SUB connector, socket (female), High density (3 columns), Triple Row, Generic, VGA-connector"
-			(at 180.34 93.98 0)
+			(at 201.93 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1596,7 +1641,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 99.06 0)
+		(at 83.82 96.52 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1605,7 +1650,7 @@
 		(fields_autoplaced yes)
 		(uuid "9bab5178-19a4-4397-86b9-e640832ec4f5")
 		(property "Reference" "#PWR02"
-			(at 72.39 105.41 0)
+			(at 83.82 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1614,7 +1659,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 104.14 0)
+			(at 83.82 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1622,7 +1667,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 99.06 0)
+			(at 83.82 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1631,7 +1676,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 99.06 0)
+			(at 83.82 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1640,7 +1685,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 72.39 99.06 0)
+			(at 83.82 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1728,7 +1773,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 72.39 83.82 0)
+		(at 59.69 91.44 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1737,7 +1782,7 @@
 		(fields_autoplaced yes)
 		(uuid "c33c3eda-1634-476e-87e9-5983ce0273dd")
 		(property "Reference" "#PWR01"
-			(at 72.39 87.63 0)
+			(at 59.69 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1746,7 +1791,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 72.39 78.74 0)
+			(at 59.69 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1754,7 +1799,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 83.82 0)
+			(at 59.69 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1763,7 +1808,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 83.82 0)
+			(at 59.69 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1772,7 +1817,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 72.39 83.82 0)
+			(at 59.69 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1793,34 +1838,42 @@
 		)
 	)
 	(symbol
-		(lib_id "SimpleVga:ECS-100A-251.7_Oscillator")
-		(at 72.39 91.44 0)
+		(lib_id "SimpleVga:ECS-100A-251.7")
+		(at 71.755 91.44 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e987fc7e-0932-4999-b9ed-f6eede79d694")
+		(uuid "ea66cf03-2c1f-43b3-aa7c-edb82e90ef19")
 		(property "Reference" "OSC1"
-			(at 81.28 85.09 0)
+			(at 76.2 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "25.175Mhz"
-			(at 83.82 97.79 0)
+		(property "Value" "25.175MHz"
+			(at 72.39 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 72.39 91.44 0)
+		(property "Footprint" "ECS_100A_251_7:OSC_ECS-100A-251.7"
+			(at 71.755 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.755 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1828,37 +1881,77 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/ECS%20PDFs/ECS-100_Series.pdf"
-			(at 72.39 91.44 0)
+		(property "Description" "TH Crystal Oscillator 64MHz 4-Pin DIP"
+			(at 71.755 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 72.39 91.44 0)
+		(property "MF" "ECS International"
+			(at 71.755 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
+				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "9c58b8c0-70e1-4f5a-85f4-bda6e30b620f")
+		(property "PACKAGE" "DIP-4 ECS International"
+			(at 71.755 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
 		)
-		(pin "14"
-			(uuid "1427e4b5-3ada-4d7c-86cf-fedc08ada930")
+		(property "PRICE" "1.89 USD"
+			(at 71.755 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MP" "ECS-100AX-640"
+			(at 71.755 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "AVAILABILITY" "Warning"
+			(at 71.755 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
 		)
 		(pin "7"
-			(uuid "55680d91-a0a0-42d5-8ad6-e184f2a0d81d")
+			(uuid "14616e6f-d6b1-461b-bf1e-f2fd9cbefb59")
+		)
+		(pin "14"
+			(uuid "879a881f-58c8-43a0-83e0-026e02e9b63f")
 		)
 		(pin "8"
-			(uuid "d7499e51-c6f6-4ee2-a4f9-e223f24bd60b")
+			(uuid "72e213e1-d01a-48f0-821f-399a7ada8fc6")
 		)
 		(instances
-			(project "SimpleVga"
+			(project ""
 				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
 					(reference "OSC1")
 					(unit 1)
@@ -2045,6 +2138,139 @@
 		)
 	)
 	(sheet
+		(at 167.64 81.28)
+		(size 12.7 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "c081ea97-d3af-4624-990e-0ebd624719ff")
+		(property "Sheetname" "RGB DAC"
+			(at 167.64 80.5684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RGB_DAC.kicad_sch"
+			(at 167.64 104.7246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "B" output
+			(at 180.34 93.98 0)
+			(uuid "b6203ff9-90cf-48c4-8afd-14fdd9c7e933")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_{1}" input
+			(at 167.64 96.52 180)
+			(uuid "4731a27d-2b29-4439-a1a6-138b1edbf27f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B_{2}" input
+			(at 167.64 99.06 180)
+			(uuid "15c53e96-5963-46ca-9861-41417d2d6407")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G" output
+			(at 180.34 88.9 0)
+			(uuid "80701b51-65e0-4f3f-89e9-f3e860a6328d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_{1}" input
+			(at 167.64 90.17 180)
+			(uuid "37027ca6-22a9-49dc-a5ac-e6824eb4dd2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "G_{2}" input
+			(at 167.64 92.71 180)
+			(uuid "cc632176-64fb-43a3-ab38-a42dac84b5b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "R" output
+			(at 180.34 83.82 0)
+			(uuid "fa9dac28-4595-4ece-9b18-bafdbeb65abd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_{1}" input
+			(at 167.64 83.82 180)
+			(uuid "089e5adb-3dd4-4695-aba4-19c890dd32e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "R_{2}" input
+			(at 167.64 86.36 180)
+			(uuid "f97f7989-8fc9-49a9-b4d6-23efb7ed0747")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SimpleVga"
+				(path "/64087f31-5630-480b-b3e3-aa57106cf880"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 134.62 81.28)
 		(size 20.32 22.86)
 		(exclude_from_sim no)
@@ -2098,36 +2324,6 @@
 				(justify left)
 			)
 		)
-		(pin "R" output
-			(at 154.94 83.82 0)
-			(uuid "1485f162-051e-4b5b-8604-2d96fd67445a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "G" output
-			(at 154.94 88.9 0)
-			(uuid "447d6981-bae6-4eb8-83b2-8284a44bb09b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "B" output
-			(at 154.94 93.98 0)
-			(uuid "63d8c4e5-54d1-4049-aba2-2fa1e11f29db")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "X[9..0]" input
 			(at 134.62 83.82 180)
 			(uuid "ef5c6417-de3a-4e91-8da1-00ca3eb553e2")
@@ -2156,6 +2352,66 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "R_{1}" input
+			(at 154.94 83.82 0)
+			(uuid "80a560e3-85ce-470c-a4db-6484b8f1e5ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "R_{2}" input
+			(at 154.94 86.36 0)
+			(uuid "d0a5fdeb-f0ce-4ac1-8ca9-787a8d00aac8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_{1}" input
+			(at 154.94 90.17 0)
+			(uuid "1f2102ee-c180-46bd-b03f-49a6f1d609dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_{2}" input
+			(at 154.94 92.71 0)
+			(uuid "35d6f2d8-3b09-4bde-bedb-0f4bb1908e64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_{1}" input
+			(at 154.94 96.52 0)
+			(uuid "da297f43-4167-4521-ae9e-24951ad57fd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_{2}" input
+			(at 154.94 99.06 0)
+			(uuid "05de6292-3ed2-4f3b-81e8-fd68fa34bd29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
