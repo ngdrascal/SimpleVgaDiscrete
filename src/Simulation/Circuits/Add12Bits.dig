@@ -184,7 +184,7 @@
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>A B Result
+            <dataString>A B S
 
 loop(a, 2048)
    loop(b, 2048)

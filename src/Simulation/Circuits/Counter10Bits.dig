@@ -305,6 +305,10 @@
           <string>Label</string>
           <string>COUNT</string>
         </entry>
+        <entry>
+          <string>Bits</string>
+          <int>10</int>
+        </entry>
       </elementAttributes>
       <pos x="1240" y="40"/>
     </visualElement>
@@ -368,11 +372,11 @@
     </wire>
     <wire>
       <p1 x="420" y="200"/>
-      <p2 x="460" y="200"/>
+      <p2 x="480" y="200"/>
     </wire>
     <wire>
       <p1 x="760" y="200"/>
-      <p2 x="800" y="200"/>
+      <p2 x="820" y="200"/>
     </wire>
     <wire>
       <p1 x="1100" y="200"/>
@@ -407,7 +411,7 @@
       <p2 x="240" y="360"/>
     </wire>
     <wire>
-      <p1 x="460" y="40"/>
+      <p1 x="480" y="40"/>
       <p2 x="1180" y="40"/>
     </wire>
     <wire>
@@ -515,7 +519,7 @@
       <p2 x="60" y="60"/>
     </wire>
     <wire>
-      <p1 x="800" y="60"/>
+      <p1 x="820" y="60"/>
       <p2 x="1180" y="60"/>
     </wire>
     <wire>
@@ -551,8 +555,12 @@
       <p2 x="880" y="340"/>
     </wire>
     <wire>
-      <p1 x="800" y="60"/>
-      <p2 x="800" y="200"/>
+      <p1 x="480" y="40"/>
+      <p2 x="480" y="200"/>
+    </wire>
+    <wire>
+      <p1 x="820" y="60"/>
+      <p2 x="820" y="200"/>
     </wire>
     <wire>
       <p1 x="980" y="380"/>
@@ -625,10 +633,6 @@
     <wire>
       <p1 x="300" y="140"/>
       <p2 x="300" y="180"/>
-    </wire>
-    <wire>
-      <p1 x="460" y="40"/>
-      <p2 x="460" y="200"/>
     </wire>
   </wires>
   <measurementOrdering/>

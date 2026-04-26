@@ -79,7 +79,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~CLR</string>
+          <string>~MR</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -111,7 +111,7 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>CLK</string>
+          <string>CP</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -125,7 +125,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~LOAD</string>
+          <string>~PE</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -143,7 +143,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>RCO</string>
+          <string>TC</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -162,7 +162,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>ENT</string>
+          <string>CET</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -176,7 +176,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>ENP</string>
+          <string>CEP</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -229,7 +229,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>A</string>
+          <string>P_0</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -257,7 +257,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>B</string>
+          <string>P_1</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -271,7 +271,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>C</string>
+          <string>P_2</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -285,7 +285,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>D</string>
+          <string>P_3</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -313,7 +313,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Q_A</string>
+          <string>Q_0</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -327,7 +327,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Q_B</string>
+          <string>Q_1</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -341,7 +341,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Q_C</string>
+          <string>Q_2</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -355,7 +355,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Q_D</string>
+          <string>Q_3</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -370,7 +370,7 @@
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>CP ~SR ~PE CET CEP   P3 P2 P1 P0 Q3 Q2 Q1 Q0
+            <dataString>CP ~MR ~PE CET CEP   P_3 P_2 P_1 P_0 Q_3 Q_2 Q_1 Q_0
 
 # load
 loop(i,4)
@@ -449,6 +449,28 @@ end loop
         </entry>
       </elementAttributes>
       <pos x="-580" y="60"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>textFontSize</string>
+          <int>20</int>
+        </entry>
+        <entry>
+          <string>Description</string>
+          <string>PE	Parallel Enable (Active LOW)		Input
+P0-P3	Parallel			Inputs
+CEP	Count Enable Parallel		Input
+CET	Count Enable Trickle		Input
+CP	Clock (Active HIGH Going Edge)	Input
+MR	Master Reset (Active LOW)		Input
+SR	Synchronous Reset (Active LOW)	Input
+Q0-Q3	Parallel Outputs		Outputs
+TC	Terminal Count 		Output</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-240" y="-460"/>
     </visualElement>
   </visualElements>
   <wires>
