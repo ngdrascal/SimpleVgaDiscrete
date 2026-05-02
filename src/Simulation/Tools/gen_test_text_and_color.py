@@ -51,9 +51,9 @@ print_at("YELLOW" , 0, 15, YELLOW, BLACK)
 print_at("WHITE" , 0, 16, WHITE, BLACK)
 
 
-file = open("./src/digital/data/VRAM.bin", "wb")
-file.write(data)
-file.close()
+with open("./src/digital/data/VRAM.bin", "wb") as file:
+    file.write(data)
+    file.close()
 
 # file = open("./src/digital/data/RAM_color.bin", "wb")
 # file.write(colorData)
