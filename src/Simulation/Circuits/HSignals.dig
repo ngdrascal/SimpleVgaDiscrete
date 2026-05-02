@@ -39,7 +39,7 @@
 # bporch:	752 799 (48)
 
 
-I_9 I_8 I_7 I_6 I_5 I_4 I_3 I_2 I_1 I_0 ~HSYNC ~HRESET ~HBLANK ~LOADCH
+I_9 I_8 I_7 I_6 I_5 I_4 I_3 I_2 I_1 I_0 ~HSYNC ~HRESET ~HBLANK ~LDCH
 
 loop(x, 800)
    bits(10, x) (ite(x &lt; 656, 1, ite(x &gt; 751, 1, 0))) (ite(x &lt; 799, 1, 0)) (ite(x &lt; 640, 1, 0)) (ite(x%8=0, 0, 1))
@@ -519,7 +519,7 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~LOADCH</string>
+          <string>~LDCH</string>
         </entry>
         <entry>
           <string>Inputs</string>

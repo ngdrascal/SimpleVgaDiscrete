@@ -762,7 +762,7 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~LOADCH</string>
+          <string>~LDCH</string>
         </entry>
       </elementAttributes>
       <pos x="-220" y="-840"/>
@@ -918,7 +918,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~LOADCH</string>
+          <string>~LDCH</string>
         </entry>
       </elementAttributes>
       <pos x="-1620" y="-180"/>
@@ -928,7 +928,7 @@
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>~LOADCH</string>
+          <string>~LDCH</string>
         </entry>
       </elementAttributes>
       <pos x="-1580" y="-180"/>
@@ -1001,10 +1001,10 @@
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>      CLK BeamX BeamY ~BLANK ~LOADCH R G B FgOn
+            <dataString>      CLK BeamX BeamY ~BLANK ~LDCH R G B FgOn
 loop(y,16)
    loop(x,799)
-      c   (x)   (y)   1      0       x x x 0
+      c   (x)   (y)   1      0     x x x 0
    end loop
 end loop
 </dataString>

@@ -52,7 +52,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~LOADCH</string>
+          <string>~LDCH</string>
         </entry>
       </elementAttributes>
       <pos x="760" y="40"/>
@@ -96,7 +96,7 @@
 # hsync:	656 751 (96)
 # bporch:	752 799 (48)
 
-CLK BeamX ~HSYNC ~HBLANK VCLK ~LOADCH
+CLK BeamX ~HSYNC ~HBLANK VCLK ~LDCH
 
 0 0 1 1 0 0
 
