@@ -96,15 +96,15 @@
 # hsync:	656 751 (96)
 # bporch:	752 799 (48)
 
-CLK BeamX ~HSYNC ~HBLANK VCLK
+CLK BeamX ~HSYNC ~HBLANK VCLK ~LOADCH
 
-0 0 1 1 0
+0 0 1 1 0 0
 
 loop(cnt, 799)
-   c (cnt + 1) (ite(cnt + 1 &lt; 656, 1, ite(cnt + 1 &gt; 751, 1, 0))) (ite(cnt + 1 &lt; 640, 1, 0)) (ite(cnt + 1 = 799, 1, 0))
+   c (cnt + 1) (ite(cnt + 1 &lt; 656, 1, ite(cnt + 1 &gt; 751, 1, 0))) (ite(cnt + 1 &lt; 640, 1, 0)) (ite(cnt + 1 = 799, 1, 0)) (ite((cnt&amp;7)=7, 0, 1))
 end loop
 
-c 0 1 1 0
+c 0 1 1 0 0
 </dataString>
           </testData>
         </entry>

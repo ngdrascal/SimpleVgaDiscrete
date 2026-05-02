@@ -242,14 +242,14 @@
             <dataString>BeamX BeamY rowX80 
 
 loop(bY, 16)
-   loop(bX, 800)
+   loop(bX, 640)
       (bX) (bY) (((bY/16) * 80))
    end loop
 end loop</dataString>
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="440" y="-260"/>
+      <pos x="420" y="-220"/>
     </visualElement>
     <visualElement>
       <elementName>Probe</elementName>

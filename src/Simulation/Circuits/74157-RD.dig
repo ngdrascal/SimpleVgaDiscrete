@@ -50,7 +50,7 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>S</string>
+          <string>~A/B</string>
         </entry>
         <entry>
           <string>pinNumber</string>
@@ -208,7 +208,7 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>G</string>
+          <string>~G</string>
         </entry>
         <entry>
           <string>pinNumber</string>

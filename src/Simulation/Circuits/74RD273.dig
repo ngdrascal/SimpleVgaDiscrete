@@ -427,14 +427,14 @@
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>~MR CP D0 Q0
- 0  x  x  0
- 1  0  1  0
- 1  1  1  1
- 1  0  x  1
- 1  0  0  1
- 1  1  0  0
- 1  0  x  0
+            <dataString>~CLR CLK D0 Q0
+ 0   x   x  0
+ 1   0   1  0
+ 1   1   1  1
+ 1   0   x  1
+ 1   0   0  1
+ 1   1   0  0
+ 1   0   x  0
 </dataString>
           </testData>
         </entry>
