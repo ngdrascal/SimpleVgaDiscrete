@@ -1,4 +1,7 @@
 """Generate test text and color data for VRAM."""
+import os
+_SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+
 BLACK = 0
 BLUE = 1
 GREEN = 2
@@ -31,27 +34,27 @@ def print_at(text, x, y, fg_color, bg_color):
       data[addr] = (bg_color << 4) | fg_color
       x += 1
 
-print_at("Black text on white background", 0, 0, BLACK, WHITE)
-print_at("Red on black", 0, 1, RED, BLACK)
+print_at("ABCDEFGHIJKLMNOPQRSTUVWXYZ", 0, 0, WHITE, BLACK)
+print_at("Black text on white background", 0, 1, BLACK, WHITE)
+print_at("Red on black", 0, 2, RED, BLACK)
+print_at("BLUE", 0, 3, BLUE, BLACK)
+print_at("GREEN" , 0, 4, GREEN, BLACK)
+print_at("CYAN" , 0, 5, CYAN, BLACK)
+print_at("RED" , 0, 6, RED, BLACK)
+print_at("MAGENTA" , 0, 7, MAGENTA, BLACK)
+print_at("BROWN" , 0, 8, BROWN, BLACK)
+print_at("LIGHT_GRAY" , 0, 9, LIGHT_GRAY, BLACK)
+print_at("DARK_GRAY" , 0, 10, DARK_GRAY, BLACK)
+print_at("LIGHT_BLUE" , 0, 11, LIGHT_BLUE, BLACK)
+print_at("LIGHT_GREEN" , 0, 12, LIGHT_GREEN, BLACK)
+print_at("LIGHT_CYAN" , 0, 13, LIGHT_CYAN, BLACK)
+print_at("LIGHT_RED" , 0, 14, LIGHT_RED, BLACK)
+print_at("LIGHT_MAGENTA" , 0, 15, LIGHT_MAGENTA, BLACK)
+print_at("YELLOW" , 0, 16, YELLOW, BLACK)
+print_at("WHITE" , 0, 17, WHITE, BLACK)
 
-print_at("BLUE", 0, 2, BLUE, BLACK)
-print_at("GREEN" , 0, 3, GREEN, BLACK)
-print_at("CYAN" , 0, 4, CYAN, BLACK)
-print_at("RED" , 0, 5, RED, BLACK)
-print_at("MAGENTA" , 0, 6, MAGENTA, BLACK)
-print_at("BROWN" , 0, 7, BROWN, BLACK)
-print_at("LIGHT_GRAY" , 0, 8, LIGHT_GRAY, BLACK)
-print_at("DARK_GRAY" , 0, 9, DARK_GRAY, BLACK)
-print_at("LIGHT_BLUE" , 0, 10, LIGHT_BLUE, BLACK)
-print_at("LIGHT_GREEN" , 0, 11, LIGHT_GREEN, BLACK)
-print_at("LIGHT_CYAN" , 0, 12, LIGHT_CYAN, BLACK)
-print_at("LIGHT_RED" , 0, 13, LIGHT_RED, BLACK)
-print_at("LIGHT_MAGENTA" , 0, 14, LIGHT_MAGENTA, BLACK)
-print_at("YELLOW" , 0, 15, YELLOW, BLACK)
-print_at("WHITE" , 0, 16, WHITE, BLACK)
 
-
-with open("./src/digital/data/VRAM.bin", "wb") as file:
+with open(os.path.join(_SCRIPT_DIR, "..", "Data", "VRAM.bin"), "wb") as file:
     file.write(data)
     file.close()
 
