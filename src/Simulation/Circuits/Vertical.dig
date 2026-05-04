@@ -89,6 +89,10 @@
       <elementName>Testcase</elementName>
       <elementAttributes>
         <entry>
+          <string>Label</string>
+          <string>Vertical</string>
+        </entry>
+        <entry>
           <string>Testdata</string>
           <testData>
             <dataString># visible:	  0 479 (480)
