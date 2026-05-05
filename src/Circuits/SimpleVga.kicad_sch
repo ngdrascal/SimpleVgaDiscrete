@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "64087f31-5630-480b-b3e3-aa57106cf880")
-	(paper "USLegal")
+	(paper "USLetter")
 	(title_block
 		(title "Simple Text based (80x30) VGA (640x480) Driver")
 		(date "2023-05-14")

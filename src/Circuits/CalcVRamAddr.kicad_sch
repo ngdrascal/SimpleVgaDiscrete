@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "bd16843a-47b8-4e39-a794-91075cab48ef")
-	(paper "USLegal")
+	(paper "USLetter")
 	(lib_symbols
 		(symbol "74xx:74LS283"
 			(pin_names
@@ -615,7 +615,7 @@
 	)
 	(text "Formulas\n--------\nscreenY = BeamY DIV 16\n        = BeamY SHR 4\n\nrowStart = screenY MUL 80 \n         = (screenY MUL 64) + (screenY MUL 16)\n         = (screenY SHL  6) + (screenY SHL  4)\n\nscreenX = BeamX DIV 8 \n        = BeamX SHR 3\n\naddr = rowStart + screenX\n\nDetails\n-------\nBeamY = 9876543210 (bit position)\n        yyyyyyyyyy\n\nStep 1: screenY = BeamY DIV 16\n	screenY = 9876543210 SHR 4 = 0000987654\n\nStep 2: rs64 = screenY MUL 64\n	rs64 = 0000987654 SHL 6 = 987654000000\n\nStep 3: screenY MUL 16\n	rs16 = 0000987654 SHL 4 = 9876540000\n\nStep 4: rowStart = rs64 + rs16\n\nBeamX = 9876543210 (bit position)\n        xxxxxxxxxx\n\nSetp 5: screenX = BearmX DIV 8\n	screenX = 9876543210 SHR 3 = 0009876543\n\nStep 5: addr = rowStart + screenX\n\nBeamY: ba9876543210\nDIV16:       987654\nMUL64: 987654000000 --> A.ADDER\nMUL16: 009876540000 --> B.ADDER"
 		(exclude_from_sim no)
-		(at 194.31 170.18 0)
+		(at 191.77 170.18 0)
 		(effects
 			(font
 				(face "Cascadia Code")
@@ -627,7 +627,7 @@
 	)
 	(text "Overall Operation\n-----------------\nAddr = ((BeamY/16) * 80) + (BeamY/8)\n"
 		(exclude_from_sim no)
-		(at 194.31 33.02 0)
+		(at 191.77 33.02 0)
 		(effects
 			(font
 				(face "Cascadia Code")
