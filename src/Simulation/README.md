@@ -2,12 +2,23 @@
   - Main
     - VgaSync
       - Horizontal
+        - Counter10Bits
         - HSignals
       - Vertical
+        - Counter10Bits
         - VSignals
+    - CPSignals
+      - CPHorizontal
+        - CPCounterH
+        - CPSignalsH
+      - CPVertical
+        - CPCounterV
+        - CPSignalsV
     - PixelGenerator
       - CalcVRamAddr
         - Add12Bits
+      - Mult2x12
+      - ColorMapROM
 
 ## Main
 <img src="../../images/simulation/Main.png" alt="Top level circuit">
