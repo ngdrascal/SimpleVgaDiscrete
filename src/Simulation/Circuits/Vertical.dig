@@ -19,7 +19,7 @@
     </entry>
     <entry>
       <string>Width</string>
-      <int>7</int>
+      <int>8</int>
     </entry>
   </attributes>
   <visualElements>
@@ -38,52 +38,32 @@
       <pos x="440" y="-80"/>
     </visualElement>
     <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>NetName</string>
-          <string>~VRESET</string>
-        </entry>
-      </elementAttributes>
-      <pos x="640" y="-60"/>
-    </visualElement>
-    <visualElement>
       <elementName>Out</elementName>
       <elementAttributes>
+        <entry>
+          <string>small</string>
+          <boolean>true</boolean>
+        </entry>
         <entry>
           <string>Label</string>
           <string>~VBLANK</string>
         </entry>
       </elementAttributes>
-      <pos x="740" y="-40"/>
+      <pos x="740" y="-60"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>BeamY</string>
+          <string>small</string>
+          <boolean>true</boolean>
         </entry>
-        <entry>
-          <string>Bits</string>
-          <int>10</int>
-        </entry>
-        <entry>
-          <string>intFormat</string>
-          <intFormat>dec</intFormat>
-        </entry>
-      </elementAttributes>
-      <pos x="740" y="-200"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Out</elementName>
-      <elementAttributes>
         <entry>
           <string>Label</string>
           <string>~VSYNC</string>
         </entry>
       </elementAttributes>
-      <pos x="740" y="-80"/>
+      <pos x="740" y="-100"/>
     </visualElement>
     <visualElement>
       <elementName>Testcase</elementName>
@@ -100,19 +80,19 @@
 # vsync:	490 491 (2)
 # bporch:	492 524 (33)
 
-CLK BeamY ~VSYNC ~VBLANK
+   VCLK CNT_Y   ~VSYNC                                        ~VBLANK                  ~VRESET
 
-0 0 1 1
+   0    0       1                                             1                        1
 
 loop(y, 524)
-   c (y + 1) (ite(y + 1 &lt; 490, 1, ite(y + 1 &gt; 491, 1, 0))) (ite(y + 1 &lt; 480, 1, 0))
+   c    (y + 1) (ite(y + 1 &lt; 490, 1, ite(y + 1 &gt; 491, 1, 0))) (ite(y + 1 &lt; 480, 1, 0)) (ite(y+1=524, 0, 1))
 end loop
 
-c 0 1 1</dataString>
+   c    0       1                                             1                        1</dataString>
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="680" y="200"/>
+      <pos x="140" y="-200"/>
     </visualElement>
     <visualElement>
       <elementName>VSignals.dig</elementName>
@@ -128,7 +108,7 @@ c 0 1 1</dataString>
         </entry>
         <entry>
           <string>Label</string>
-          <string>CLK</string>
+          <string>VCLK</string>
         </entry>
         <entry>
           <string>Frequency</string>
@@ -148,24 +128,86 @@ c 0 1 1</dataString>
       <pos x="140" y="-100"/>
     </visualElement>
     <visualElement>
-      <elementName>Tunnel</elementName>
+      <elementName>Probe</elementName>
       <elementAttributes>
         <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
+          <string>Label</string>
+          <string>CNT_Y</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="-140"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>small</string>
+          <boolean>true</boolean>
         </entry>
         <entry>
-          <string>NetName</string>
+          <string>Label</string>
           <string>~VRESET</string>
         </entry>
       </elementAttributes>
-      <pos x="80" y="-40"/>
+      <pos x="740" y="-20"/>
     </visualElement>
   </visualElements>
   <wires>
     <wire>
       <p1 x="460" y="0"/>
       <p2 x="480" y="0"/>
+    </wire>
+    <wire>
+      <p1 x="100" y="160"/>
+      <p2 x="660" y="160"/>
+    </wire>
+    <wire>
+      <p1 x="680" y="-100"/>
+      <p2 x="740" y="-100"/>
+    </wire>
+    <wire>
+      <p1 x="460" y="100"/>
+      <p2 x="480" y="100"/>
+    </wire>
+    <wire>
+      <p1 x="460" y="-40"/>
+      <p2 x="480" y="-40"/>
+    </wire>
+    <wire>
+      <p1 x="640" y="-40"/>
+      <p2 x="660" y="-40"/>
+    </wire>
+    <wire>
+      <p1 x="660" y="-40"/>
+      <p2 x="680" y="-40"/>
+    </wire>
+    <wire>
+      <p1 x="460" y="40"/>
+      <p2 x="480" y="40"/>
+    </wire>
+    <wire>
+      <p1 x="320" y="-140"/>
+      <p2 x="340" y="-140"/>
+    </wire>
+    <wire>
+      <p1 x="460" y="-80"/>
+      <p2 x="480" y="-80"/>
+    </wire>
+    <wire>
+      <p1 x="280" y="-80"/>
+      <p2 x="320" y="-80"/>
+    </wire>
+    <wire>
+      <p1 x="80" y="-80"/>
+      <p2 x="140" y="-80"/>
+    </wire>
+    <wire>
+      <p1 x="640" y="-80"/>
+      <p2 x="680" y="-80"/>
+    </wire>
+    <wire>
+      <p1 x="320" y="-80"/>
+      <p2 x="440" y="-80"/>
     </wire>
     <wire>
       <p1 x="460" y="80"/>
@@ -176,76 +218,48 @@ c 0 1 1</dataString>
       <p2 x="480" y="-20"/>
     </wire>
     <wire>
-      <p1 x="460" y="100"/>
-      <p2 x="480" y="100"/>
+      <p1 x="680" y="-20"/>
+      <p2 x="740" y="-20"/>
     </wire>
     <wire>
       <p1 x="460" y="20"/>
       <p2 x="480" y="20"/>
     </wire>
     <wire>
-      <p1 x="460" y="-40"/>
-      <p2 x="480" y="-40"/>
-    </wire>
-    <wire>
-      <p1 x="600" y="-40"/>
-      <p2 x="740" y="-40"/>
-    </wire>
-    <wire>
-      <p1 x="80" y="-40"/>
-      <p2 x="100" y="-40"/>
-    </wire>
-    <wire>
-      <p1 x="300" y="-200"/>
-      <p2 x="740" y="-200"/>
-    </wire>
-    <wire>
-      <p1 x="460" y="40"/>
-      <p2 x="480" y="40"/>
-    </wire>
-    <wire>
       <p1 x="460" y="-60"/>
       <p2 x="480" y="-60"/>
-    </wire>
-    <wire>
-      <p1 x="600" y="-60"/>
-      <p2 x="640" y="-60"/>
     </wire>
     <wire>
       <p1 x="100" y="-60"/>
       <p2 x="140" y="-60"/>
     </wire>
     <wire>
+      <p1 x="640" y="-60"/>
+      <p2 x="740" y="-60"/>
+    </wire>
+    <wire>
       <p1 x="460" y="60"/>
       <p2 x="480" y="60"/>
     </wire>
     <wire>
-      <p1 x="460" y="-80"/>
-      <p2 x="480" y="-80"/>
-    </wire>
-    <wire>
-      <p1 x="600" y="-80"/>
-      <p2 x="740" y="-80"/>
-    </wire>
-    <wire>
-      <p1 x="280" y="-80"/>
-      <p2 x="300" y="-80"/>
-    </wire>
-    <wire>
-      <p1 x="80" y="-80"/>
-      <p2 x="140" y="-80"/>
-    </wire>
-    <wire>
-      <p1 x="300" y="-80"/>
-      <p2 x="440" y="-80"/>
+      <p1 x="320" y="-140"/>
+      <p2 x="320" y="-80"/>
     </wire>
     <wire>
       <p1 x="100" y="-60"/>
-      <p2 x="100" y="-40"/>
+      <p2 x="100" y="160"/>
     </wire>
     <wire>
-      <p1 x="300" y="-200"/>
-      <p2 x="300" y="-80"/>
+      <p1 x="660" y="-40"/>
+      <p2 x="660" y="160"/>
+    </wire>
+    <wire>
+      <p1 x="680" y="-100"/>
+      <p2 x="680" y="-80"/>
+    </wire>
+    <wire>
+      <p1 x="680" y="-40"/>
+      <p2 x="680" y="-20"/>
     </wire>
   </wires>
   <measurementOrdering/>

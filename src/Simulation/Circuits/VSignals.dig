@@ -19,7 +19,7 @@
     </entry>
     <entry>
       <string>Width</string>
-      <int>6</int>
+      <int>8</int>
     </entry>
   </attributes>
   <visualElements>
@@ -40,8 +40,8 @@
 
 I_9 I_8 I_7 I_6 I_5 I_4 I_3 I_2 I_1 I_0 ~VSync ~VReset ~VBlank
 
-loop(y, 525)
-   bits(10, y) (ite(y &lt; 490, 1, ite(y &gt; 491, 1, 0))) (ite(y &lt; 524, 1, 0)) (ite(y &lt; 480, 1, 0))
+loop(by, 525)
+   bits(10, by) (ite(by &lt; 490, 1, ite(by &gt; 491, 1, 0))) (ite(by &lt; 524, 1, 0)) (ite(by &lt; 480, 1, 0))
 end loop</dataString>
           </testData>
         </entry>
@@ -67,20 +67,6 @@ end loop</dataString>
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~VReset</string>
-        </entry>
-        <entry>
-          <string>Inputs</string>
-          <int>1</int>
-        </entry>
-      </elementAttributes>
-      <pos x="280" y="-1260"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Out</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
           <string>~VBlank</string>
         </entry>
         <entry>
@@ -89,6 +75,20 @@ end loop</dataString>
         </entry>
       </elementAttributes>
       <pos x="280" y="-700"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>~VReset</string>
+        </entry>
+        <entry>
+          <string>Inputs</string>
+          <int>1</int>
+        </entry>
+      </elementAttributes>
+      <pos x="280" y="-1260"/>
     </visualElement>
     <visualElement>
       <elementName>Not</elementName>
@@ -442,6 +442,27 @@ end loop</dataString>
         </entry>
       </elementAttributes>
       <pos x="-120" y="-1620"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>__10 0000 1100 (524)</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-60" y="-1320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>10 0100 1110 (590)
+10 0100 1111 (591)</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-40" y="-1580"/>
     </visualElement>
   </visualElements>
   <wires>
