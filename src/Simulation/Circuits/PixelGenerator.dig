@@ -328,7 +328,7 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>CLK</string>
+          <string>PXLCLK</string>
         </entry>
       </elementAttributes>
       <pos x="80" y="-640"/>
@@ -934,7 +934,7 @@
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>CLK</string>
+          <string>PXLCLK</string>
         </entry>
       </elementAttributes>
       <pos x="-1560" y="-420"/>
@@ -950,48 +950,42 @@
       <pos x="-260" y="-280"/>
     </visualElement>
     <visualElement>
-      <elementName>Mux2x12.dig</elementName>
-      <elementAttributes/>
-      <pos x="-1380" y="-540"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Ground</elementName>
-      <elementAttributes/>
-      <pos x="-1400" y="-420"/>
-    </visualElement>
-    <visualElement>
       <elementName>Testcase</elementName>
       <elementAttributes>
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>      CLK BeamX BeamY ~BLANK ~RD_RAM ~RD_ROM ~LDCH FONTROW ADDR  FgOn CIDX R G B
-      c   0x000 2      1      1       1       0    0x10    x     0    x    x x x
-      c   0x001 2      1      0       0       1    0x10    x     0    x    x x x
-      c   0x002 2      1      1       1       1    0x10    x     0    x    x x x
-      c   0x003 2      1      1       1       1    0x10    x     1    x    x x x
-      c   0x004 2      1      1       1       1    0x10    x     0    x    x x x
-      c   0x005 2      1      1       1       1    0x10    x     0    x    x x x
-      c   0x006 2      1      1       1       1    0x10    x     0    x    x x x
-      c   0x007 2      1      1       1       1    0x10    x     0    x    x x x
+            <dataString># This test is dependent on the letter &quot;A&quot; being at address 0 in the video RAM.
+# It is also expect the color stored at the same addres to reflect a white font
+# on a black background.
+
+   PXLCLK BeamX BeamY ~BLANK ~RD_RAM ~RD_ROM ~LDCH GLYPHROW ADDR  FgOn CIDX R G B
+      c   0x000 2      1      1       1       0    0x10     x     0    x    x x x
+      c   0x001 2      1      0       0       1    0x10     x     0    x    x x x
+      c   0x002 2      1      1       1       1    0x10     x     0    x    x x x
+      c   0x003 2      1      1       1       1    0x10     x     1    x    3 3 3
+      c   0x004 2      1      1       1       1    0x10     x     0    x    x x x
+      c   0x005 2      1      1       1       1    0x10     x     0    x    x x x
+      c   0x006 2      1      1       1       1    0x10     x     0    x    x x x
+      c   0x007 2      1      1       1       1    0x10     x     0    x    x x x
                                                                    
-      c   0x000 3      1      1       1       0    0x38    x     0    0    0 0 0
-      c   0x001 3      1      0       0       1    0x38    x     0    0    0 0 0
-      c   0x002 3      1      1       1       1    0x38    x     1    0xF  3 3 3
-      c   0x003 3      1      1       1       1    0x38    x     1    0xF  3 3 3
-      c   0x004 3      1      1       1       1    0x38    x     1    0xF  3 3 3
-      c   0x005 3      1      1       1       1    0x38    x     0    0    0 0 0
-      c   0x006 3      1      1       1       1    0x38    x     0    0    0 0 0
-      c   0x007 3      1      1       1       1    0x38    x     0    0    0 0 0
+      c   0x000 3      1      1       1       0    0x38     x     0    0    0 0 0
+      c   0x001 3      1      0       0       1    0x38     x     0    0    0 0 0
+      c   0x002 3      1      1       1       1    0x38     x     1    0xF  3 3 3
+      c   0x003 3      1      1       1       1    0x38     x     1    0xF  3 3 3
+      c   0x004 3      1      1       1       1    0x38     x     1    0xF  3 3 3
+      c   0x005 3      1      1       1       1    0x38     x     0    0    0 0 0
+      c   0x006 3      1      1       1       1    0x38     x     0    0    0 0 0
+      c   0x007 3      1      1       1       1    0x38     x     0    0    0 0 0
                                                                    
-      c   0x000 4      1      1       1       0    0x6c    x     0    0    0 0 0
-      c   0x001 4      1      0       0       1    0x6c    x     1    0xF  3 3 3
-      c   0x002 4      1      1       1       1    0x6c    x     1    0xF  3 3 3
-      c   0x003 4      1      1       1       1    0x6c    x     0    0    0 0 0
-      c   0x004 4      1      1       1       1    0x6c    x     1    0xF  3 3 3
-      c   0x005 4      1      1       1       1    0x6c    x     1    0xF  3 3 3
-      c   0x006 4      1      1       1       1    0x6c    x     0    0    0 0 0
-      c   0x007 4      1      1       1       1    0x6c    x     0    0    0 0 0</dataString>
+      c   0x000 4      1      1       1       0    0x6c     x     0    0    0 0 0
+      c   0x001 4      1      0       0       1    0x6c     x     1    0xF  3 3 3
+      c   0x002 4      1      1       1       1    0x6c     x     1    0xF  3 3 3
+      c   0x003 4      1      1       1       1    0x6c     x     0    0    0 0 0
+      c   0x004 4      1      1       1       1    0x6c     x     1    0xF  3 3 3
+      c   0x005 4      1      1       1       1    0x6c     x     1    0xF  3 3 3
+      c   0x006 4      1      1       1       1    0x6c     x     0    0    0 0 0
+      c   0x007 4      1      1       1       1    0x6c     x     0    0    0 0 0</dataString>
           </testData>
         </entry>
       </elementAttributes>
@@ -1006,20 +1000,6 @@
         </entry>
       </elementAttributes>
       <pos x="300" y="-840"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Const</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Value</string>
-          <long>0</long>
-        </entry>
-        <entry>
-          <string>Bits</string>
-          <int>12</int>
-        </entry>
-      </elementAttributes>
-      <pos x="-1420" y="-520"/>
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
@@ -1064,15 +1044,10 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>FONTROW</string>
+          <string>GLYPHROW</string>
         </entry>
       </elementAttributes>
       <pos x="-180" y="-940"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Ground</elementName>
-      <elementAttributes/>
-      <pos x="-1440" y="-460"/>
     </visualElement>
     <visualElement>
       <elementName>Probe</elementName>
@@ -1163,7 +1138,7 @@
         </entry>
         <entry>
           <string>Label</string>
-          <string>CLK</string>
+          <string>PXLCLK</string>
         </entry>
         <entry>
           <string>Frequency</string>
@@ -1251,10 +1226,6 @@
     <wire>
       <p1 x="-1700" y="-520"/>
       <p2 x="-1660" y="-520"/>
-    </wire>
-    <wire>
-      <p1 x="-1420" y="-520"/>
-      <p2 x="-1380" y="-520"/>
     </wire>
     <wire>
       <p1 x="-1080" y="-520"/>
@@ -1673,10 +1644,6 @@
       <p2 x="-580" y="-200"/>
     </wire>
     <wire>
-      <p1 x="-1400" y="-460"/>
-      <p2 x="-1380" y="-460"/>
-    </wire>
-    <wire>
       <p1 x="100" y="-460"/>
       <p2 x="120" y="-460"/>
     </wire>
@@ -1763,10 +1730,6 @@
     <wire>
       <p1 x="-1100" y="-480"/>
       <p2 x="-1060" y="-480"/>
-    </wire>
-    <wire>
-      <p1 x="-1440" y="-480"/>
-      <p2 x="-1380" y="-480"/>
     </wire>
     <wire>
       <p1 x="-900" y="-740"/>
@@ -1889,7 +1852,7 @@
       <p2 x="-1060" y="-500"/>
     </wire>
     <wire>
-      <p1 x="-1260" y="-500"/>
+      <p1 x="-1380" y="-500"/>
       <p2 x="-1220" y="-500"/>
     </wire>
     <wire>
@@ -1989,6 +1952,10 @@
       <p2 x="-1220" y="-500"/>
     </wire>
     <wire>
+      <p1 x="-1380" y="-540"/>
+      <p2 x="-1380" y="-500"/>
+    </wire>
+    <wire>
       <p1 x="100" y="-660"/>
       <p2 x="100" y="-600"/>
     </wire>
@@ -2065,12 +2032,12 @@
       <p2 x="-980" y="-820"/>
     </wire>
     <wire>
-      <p1 x="-980" y="-440"/>
-      <p2 x="-980" y="-420"/>
-    </wire>
-    <wire>
       <p1 x="-980" y="80"/>
       <p2 x="-980" y="100"/>
+    </wire>
+    <wire>
+      <p1 x="-980" y="-440"/>
+      <p2 x="-980" y="-420"/>
     </wire>
     <wire>
       <p1 x="-340" y="-380"/>
@@ -2105,10 +2072,6 @@
       <p2 x="180" y="-920"/>
     </wire>
     <wire>
-      <p1 x="180" y="-240"/>
-      <p2 x="180" y="-220"/>
-    </wire>
-    <wire>
       <p1 x="180" y="100"/>
       <p2 x="180" y="120"/>
     </wire>
@@ -2117,12 +2080,12 @@
       <p2 x="180" y="-900"/>
     </wire>
     <wire>
-      <p1 x="180" y="-600"/>
-      <p2 x="180" y="-580"/>
+      <p1 x="180" y="-240"/>
+      <p2 x="180" y="-220"/>
     </wire>
     <wire>
-      <p1 x="-1400" y="-460"/>
-      <p2 x="-1400" y="-420"/>
+      <p1 x="180" y="-600"/>
+      <p2 x="180" y="-580"/>
     </wire>
     <wire>
       <p1 x="-1080" y="-540"/>
@@ -2179,10 +2142,6 @@
     <wire>
       <p1 x="-800" y="-280"/>
       <p2 x="-800" y="-100"/>
-    </wire>
-    <wire>
-      <p1 x="-1440" y="-480"/>
-      <p2 x="-1440" y="-460"/>
     </wire>
   </wires>
   <measurementOrdering/>

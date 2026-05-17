@@ -165,6 +165,57 @@ end loop
       </elementAttributes>
       <pos x="720" y="460"/>
     </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Resets</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString># visible:	  0 639 (640)
+# fporch:	640 655 (16)
+# hsync:	656 751 (96)
+# bporch:	752 799 (48)
+
+      PXLCLK ~HRESET
+      0      1     
+loop(by, 524)
+   loop(bx, 799)
+      c      (ite((bx+1)=799, 0, 1))
+   end loop
+end loop
+#     PXLCLK ~HRESET
+      0      x
+</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="520" y="120"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>      PXLCLK ~HSYNC ~HRESET
+      0      x      x
+loop(by, 524)
+   loop(bx, 799)
+      c      x      x
+   end loop
+end loop
+#     PXLCLK ~HSYNC ~HRESET
+      c      x      x
+</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="660" y="120"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>

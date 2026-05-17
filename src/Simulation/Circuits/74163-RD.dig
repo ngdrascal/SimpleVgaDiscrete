@@ -169,7 +169,7 @@
           <string>10</string>
         </entry>
       </elementAttributes>
-      <pos x="-240" y="220"/>
+      <pos x="-300" y="220"/>
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
@@ -183,7 +183,7 @@
           <string>7</string>
         </entry>
       </elementAttributes>
-      <pos x="-240" y="140"/>
+      <pos x="-300" y="140"/>
     </visualElement>
     <visualElement>
       <elementName>And</elementName>
@@ -531,7 +531,7 @@ TC	Terminal Count 		Output</string>
       <p2 x="200" y="-140"/>
     </wire>
     <wire>
-      <p1 x="-240" y="140"/>
+      <p1 x="-300" y="140"/>
       <p2 x="-200" y="140"/>
     </wire>
     <wire>
@@ -607,7 +607,7 @@ TC	Terminal Count 		Output</string>
       <p2 x="-560" y="60"/>
     </wire>
     <wire>
-      <p1 x="-240" y="220"/>
+      <p1 x="-300" y="220"/>
       <p2 x="-220" y="220"/>
     </wire>
     <wire>

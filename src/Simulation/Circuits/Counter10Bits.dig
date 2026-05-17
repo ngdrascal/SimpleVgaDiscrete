@@ -234,7 +234,7 @@
           <string>Testdata</string>
           <testData>
             <dataString>             CLK  ~RESET  COUNT
-             c    0       x
+             c    0       0
 loop(n, 799) 
              c    1       (n+1)
 end loop

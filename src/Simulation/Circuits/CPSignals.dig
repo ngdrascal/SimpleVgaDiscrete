@@ -39,7 +39,7 @@
           <intFormat>dec</intFormat>
         </entry>
       </elementAttributes>
-      <pos x="820" y="120"/>
+      <pos x="820" y="100"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
@@ -210,16 +210,16 @@ end loop
       <p2 x="560" y="340"/>
     </wire>
     <wire>
+      <p1 x="760" y="100"/>
+      <p2 x="820" y="100"/>
+    </wire>
+    <wire>
       <p1 x="720" y="360"/>
       <p2 x="760" y="360"/>
     </wire>
     <wire>
       <p1 x="720" y="200"/>
       <p2 x="820" y="200"/>
-    </wire>
-    <wire>
-      <p1 x="760" y="120"/>
-      <p2 x="820" y="120"/>
     </wire>
     <wire>
       <p1 x="760" y="300"/>
@@ -246,7 +246,7 @@ end loop
       <p2 x="740" y="300"/>
     </wire>
     <wire>
-      <p1 x="760" y="120"/>
+      <p1 x="760" y="100"/>
       <p2 x="760" y="160"/>
     </wire>
     <wire>
