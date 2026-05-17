@@ -34,9 +34,17 @@ def print_at(text, x, y, fg_color, bg_color):
       data[addr] = (bg_color << 4) | fg_color
       x += 1
 
-print_at("ABCDEFGHIJKLMNOPQRSTUVWXYZ", 0, 0, WHITE, BLACK)
-print_at("Black text on white background", 0, 1, BLACK, WHITE)
-print_at("Red on black", 0, 2, RED, BLACK)
+# print "A" at position 0 and 79 on 30 lines, with different colors
+# for y in range(SCREEN_SIZE_Y):
+#     print_at("AB", 0, y, WHITE, BLACK)
+#     print_at("BA", SCREEN_SIZE_X - 2, y, RED, BLACK)
+
+print_at("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz...........................A",
+          0, 0, WHITE, BLACK)
+print_at("AA                                                                            AA",
+          0, 1, RED, BLACK)
+# print_at("Red on black", 0, 1, RED, BLACK)
+print_at("Black text on white background", 0, 2, BLACK, WHITE)
 print_at("BLUE", 0, 3, BLUE, BLACK)
 print_at("GREEN" , 0, 4, GREEN, BLACK)
 print_at("CYAN" , 0, 5, CYAN, BLACK)
