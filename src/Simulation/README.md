@@ -1,24 +1,14 @@
 ## Component Hierarchy for Simulation
-  - Main
-    - VgaSync
-      - Horizontal
-        - Counter10Bits
-        - HSignals
-      - Vertical
-        - Counter10Bits
-        - VSignals
-    - CPSignals
-      - CPHorizontal
-        - CPCounterH
-        - CPSignalsH
-      - CPVertical
-        - CPCounterV
-        - CPSignalsV
-    - PixelGenerator
-      - CalcVRamAddr
-        - Add12Bits
-      - Mult2x12
-      - ColorMapROM
+- Top
+  - PGSignals
+    - PGHorizontal (ATF22V10)
+    - PGVertical (ATF22V10)
+  - VGASignals
+    - VSHorizontal (ATF22V10)
+    - VSVertical (ATF22V10)
+  - PixelGenerator
+    - PGAdder12
+    - ColorMapROM (ATF22V10)
 
 ## Main
 <img src="../../images/simulation/Main.png" alt="Top level circuit">
