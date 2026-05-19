@@ -162,6 +162,10 @@
           <string>Label</string>
           <string>CNT</string>
         </entry>
+        <entry>
+          <string>Bits</string>
+          <int>10</int>
+        </entry>
       </elementAttributes>
       <pos x="-280" y="-160"/>
     </visualElement>
@@ -188,6 +192,22 @@
         </entry>
       </elementAttributes>
       <pos x="400" y="40"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>   CNT ~VRST
+loop(v, 524)
+   (v) (ite(v=524, 0, 1))
+end loop
+</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="-260" y="-240"/>
     </visualElement>
   </visualElements>
   <wires>

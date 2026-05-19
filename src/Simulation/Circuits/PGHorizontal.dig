@@ -184,8 +184,7 @@
       <elementAttributes>
         <entry>
           <string>Description</string>
-          <string>000 (0)
-010 (2)</string>
+          <string>000 (0) : 010 (2)</string>
         </entry>
       </elementAttributes>
       <pos x="680" y="-520"/>
@@ -316,6 +315,22 @@
         </entry>
       </elementAttributes>
       <pos x="840" y="-140"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>   CNT   ~RD_RAM                                         ~LDCH                    ~HRSTVS
+loop(h,  799)
+   (h)   (ite((h&amp;8)&gt;=0, ite((h%8)&lt;=2, 0, 1), 1)) (ite((h%8)=2, 0, 1)) (ite(h=2, 0, 1))
+end loop
+</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="-300" y="-800"/>
     </visualElement>
   </visualElements>
   <wires>
