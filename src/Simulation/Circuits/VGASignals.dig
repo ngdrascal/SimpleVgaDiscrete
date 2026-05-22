@@ -6,8 +6,8 @@
       <string>backgroundColor</string>
       <awt-color>
         <red>204</red>
-        <green>255</green>
-        <blue>204</blue>
+        <green>204</green>
+        <blue>255</blue>
         <alpha>255</alpha>
       </awt-color>
     </entry>
@@ -26,10 +26,6 @@
     <visualElement>
       <elementName>Testcase</elementName>
       <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>BLANK</string>
-        </entry>
         <entry>
           <string>Testdata</string>
           <testData>
@@ -58,38 +54,7 @@ end loop
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="-40" y="360"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Testcase</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>Horizontal</string>
-        </entry>
-        <entry>
-          <string>Testdata</string>
-          <testData>
-            <dataString># visible:	  0 639 (640)
-# fporch:	640 655 (16)
-# hsync:	656 751 (96)
-# bporch:	752 799 (48)
-
-   PXLCLK ~HRST                ~HSYNC                                ~HBLANK               VCLK
-   0      0                    1                                     1                     0
-loop(n, 799) 
-   c      (ite(n+1=799, 1, 0)) (ite(n+1&lt;656, 1, ite(n+1&gt;751, 1, 0))) (ite(n+1&lt;640, 1, 0))  (ite(n+1=799, 1, 0))
-end loop
-   c      0                    1                                     1                     0
- </dataString>
-          </testData>
-        </entry>
-        <entry>
-          <string>enabled</string>
-          <boolean>false</boolean>
-        </entry>
-      </elementAttributes>
-      <pos x="-280" y="360"/>
+      <pos x="-360" y="540"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
@@ -383,37 +348,6 @@ end loop
         </entry>
       </elementAttributes>
       <pos x="-600" y="820"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Testcase</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>Vertical</string>
-        </entry>
-        <entry>
-          <string>Testdata</string>
-          <testData>
-            <dataString># visible:	  0 479 (480)
-# fporch:	480 489 (10)
-# vsync:	490 491 (2)
-# bporch:	492 524 (33)
-
-   VCLK ~VRST CNT_Y
-   0    0     0
-loop(y, 524)
-   c    1     (y + 1)
-end loop
-
-   c    1     0</dataString>
-          </testData>
-        </entry>
-        <entry>
-          <string>enabled</string>
-          <boolean>false</boolean>
-        </entry>
-      </elementAttributes>
-      <pos x="-160" y="360"/>
     </visualElement>
     <visualElement>
       <elementName>74163-RD.dig</elementName>
@@ -710,30 +644,6 @@ end loop
       <pos x="1020" y="800"/>
     </visualElement>
     <visualElement>
-      <elementName>Probe</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>~VRST</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-500" y="360"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>~VRST</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-520" y="360"/>
-    </visualElement>
-    <visualElement>
       <elementName>Tunnel</elementName>
       <elementAttributes>
         <entry>
@@ -747,83 +657,11 @@ end loop
       <elementName>Tunnel</elementName>
       <elementAttributes>
         <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>~VBLANK</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-520" y="480"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Probe</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>~VBLANK</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-500" y="480"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>~HBLANK</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-520" y="420"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Probe</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>~HBLANK</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-500" y="420"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
           <string>NetName</string>
           <string>~VBLANK</string>
         </entry>
       </elementAttributes>
       <pos x="940" y="1040"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>VCLK</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-520" y="300"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Probe</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>VCLK</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-500" y="300"/>
     </visualElement>
     <visualElement>
       <elementName>Probe</elementName>
@@ -1088,10 +926,6 @@ end loop
       <p2 x="-380" y="860"/>
     </wire>
     <wire>
-      <p1 x="-520" y="480"/>
-      <p2 x="-500" y="480"/>
-    </wire>
-    <wire>
       <p1 x="-420" y="800"/>
       <p2 x="-380" y="800"/>
     </wire>
@@ -1106,10 +940,6 @@ end loop
     <wire>
       <p1 x="1000" y="800"/>
       <p2 x="1020" y="800"/>
-    </wire>
-    <wire>
-      <p1 x="-520" y="420"/>
-      <p2 x="-500" y="420"/>
     </wire>
     <wire>
       <p1 x="-400" y="740"/>
@@ -1146,10 +976,6 @@ end loop
     <wire>
       <p1 x="860" y="1060"/>
       <p2 x="940" y="1060"/>
-    </wire>
-    <wire>
-      <p1 x="-520" y="360"/>
-      <p2 x="-500" y="360"/>
     </wire>
     <wire>
       <p1 x="-240" y="1320"/>
@@ -1198,10 +1024,6 @@ end loop
     <wire>
       <p1 x="280" y="1260"/>
       <p2 x="300" y="1260"/>
-    </wire>
-    <wire>
-      <p1 x="-520" y="300"/>
-      <p2 x="-500" y="300"/>
     </wire>
     <wire>
       <p1 x="880" y="560"/>
