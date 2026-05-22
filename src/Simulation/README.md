@@ -7,6 +7,7 @@
     - VSHorizontal (ATF22V10)
     - VSVertical (ATF22V10)
   - PixelGenerator
+    - Mux2x12
     - PGAdder12
     - ColorMapROM (ATF22V10)
 
