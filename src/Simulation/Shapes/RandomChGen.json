@@ -1,0 +1,44 @@
+{
+    "size": {
+        "width": 8,
+        "height": 6
+    },
+    "pins": [
+        {
+            "name": "~BLANK",
+            "direction": "in",
+            "side": "left",
+            "position": 2
+        },
+        {
+            "name": "PXLCLK",
+            "direction": "in",
+            "side": "left",
+            "position": 3
+        },
+        {
+            "name": "~WR",
+            "direction": "out",
+            "side": "bottom",
+            "position": 1
+        },
+        {
+            "name": "ADDR",
+            "direction": "out",
+            "side": "bottom",
+            "position": 3
+        },
+        {
+            "name": "DATA",
+            "direction": "out",
+            "side": "bottom",
+            "position": 5
+        },
+        {
+            "name": "~WAIT",
+            "direction": "out",
+            "side": "bottom",
+            "position": 7
+        }
+    ]
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="-60 -60 280 240" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <defs/>
+  <rect stroke="black" stroke-width="4"
+    fill="#CCCCFF" fill-opacity="0.78431374"
+    x="0" y="0" width="160" height="120" id="rect1"/>
+  <text id="label" fill="#000000" font-size="24"
+    text-anchor="middle" x="80" y="-10">label</text>
+  <g id="g1">
+    <circle fill="#0000b2" id="pin:~BLANK" cx="0" cy="20" r="3"/>
+    <text fill="#808080" font-size="18"
+      text-anchor="start" x="4" y="26" id="text1">~BLANK</text>
+  </g>
+  <g id="g2">
+    <circle fill="#0000b2" id="pin:PXLCLK" cx="0" cy="40" r="3"/>
+    <text fill="#808080" font-size="18"
+      text-anchor="start" x="4" y="46" id="text2">PXLCLK</text>
+  </g>
+  <g id="g3" transform="rotate(-90)">
+    <circle fill="#b20000" id="pin:~WR" cx="-120" cy="20" r="3"/>
+    <text fill="#808080" font-size="18"
+      x="-116" y="26" id="text3">~WR</text>
+  </g>
+  <g id="g4" transform="rotate(-90)">
+    <circle fill="#b20000" id="pin:ADDR" cx="-120" cy="60" r="3"/>
+    <text fill="#808080" font-size="18"
+      x="-116" y="66" id="text4">ADDR</text>
+  </g>
+  <g id="g5" transform="rotate(-90)">
+    <circle fill="#b20000" id="pin:DATA" cx="-120" cy="100" r="3"/>
+    <text fill="#808080" font-size="18"
+      x="-116" y="106" id="text5">DATA</text>
+  </g>
+  <g id="g6" transform="rotate(-90)">
+    <circle fill="#b20000" id="pin:~WAIT" cx="-120" cy="140" r="3"/>
+    <text fill="#808080" font-size="18"
+      x="-116" y="146" id="text6">~WAIT</text>
+  </g>
+</svg>
