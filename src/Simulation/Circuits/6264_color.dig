@@ -88,6 +88,10 @@
           <int>13</int>
         </entry>
         <entry>
+          <string>Label</string>
+          <string>COLOR</string>
+        </entry>
+        <entry>
           <string>Bits</string>
           <int>8</int>
         </entry>

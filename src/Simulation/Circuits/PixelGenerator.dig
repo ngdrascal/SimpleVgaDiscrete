@@ -2220,11 +2220,6 @@
       <pos x="-1500" y="160"/>
     </visualElement>
     <visualElement>
-      <elementName>Const</elementName>
-      <elementAttributes/>
-      <pos x="-1500" y="-340"/>
-    </visualElement>
-    <visualElement>
       <elementName>Probe</elementName>
       <elementAttributes/>
       <pos x="-1140" y="-260"/>
@@ -2298,6 +2293,20 @@
         </entry>
       </elementAttributes>
       <pos x="540" y="-140"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~WRD</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-1500" y="-340"/>
     </visualElement>
   </visualElements>
   <wires>
