@@ -263,6 +263,10 @@
           <string>Bits</string>
           <int>10</int>
         </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
       </elementAttributes>
       <pos x="-260" y="-680"/>
     </visualElement>

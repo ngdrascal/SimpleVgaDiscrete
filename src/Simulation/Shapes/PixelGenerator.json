@@ -1,0 +1,87 @@
+{
+    "size": {
+        "width": 10,
+        "height": 10
+    },
+    "pins": [
+        {
+            "name": "~WR",
+            "direction": "out",
+            "side": "top",
+            "position": 2
+        },
+        {
+            "name": "VADDR",
+            "direction": "in",
+            "side": "top",
+            "position": 4
+        },
+        {
+            "name": "VDATA",
+            "direction": "in",
+            "side": "top",
+            "position": 6
+        },
+        {
+            "name": "~WAIT",
+            "direction": "out",
+            "side": "top",
+            "position": 8
+        },
+        {
+            "name": "R",
+            "direction": "out",
+            "side": "right",
+            "position": 5
+        },
+        {
+            "name": "G",
+            "direction": "out",
+            "side": "right",
+            "position": 6
+        },
+        {
+            "name": "B",
+            "direction": "out",
+            "side": "right",
+            "position": 7
+        },
+        {
+            "name": "~BLANK",
+            "direction": "in",
+            "side": "left",
+            "position": 5
+        },
+        {
+            "name": "BEAM_X",
+            "direction": "in",
+            "side": "left",
+            "position": 6
+        },
+        {
+            "name": "BEAM_Y",
+            "direction": "in",
+            "side": "left",
+            "position": 7
+        }
+        ,
+        {
+            "name": "~RD_RAM",
+            "direction": "in",
+            "side": "left",
+            "position": 8
+        },
+        {
+            "name": "~LDCH",
+            "direction": "in",
+            "side": "left",
+            "position": 9
+        },
+        {
+            "name": "PXLCLK",
+            "direction": "in",
+            "side": "left",
+            "position": 10
+        }
+    ]
+}

@@ -4,3 +4,5 @@ src/Circuits/~SimpleVga.kicad_sch.lck
 src/Circuits/fp-lib-table
 src/Circuits/~SimpleVga.kicad_pcb.lck
 *.~vsdx
+src/Simulation/Circuits/AllBackup.zip
+src/Simulation/Circuits/All-In-One.dig

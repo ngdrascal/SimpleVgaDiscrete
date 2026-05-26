@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<truthTable>
+  <variables>
+    <variable name="~BLANK"/>
+    <variable name="~RD_VID"/>
+    <variable name="~WR_CPU"/>
+    <variable name="D/C"/>
+  </variables>
+  <results>
+    <result>
+      <name>~RDV</name>
+      <values class="BoolTable">1111111100001111</values>
+    </result>
+    <result>
+      <name>~WRD</name>
+      <values class="BoolTable">0111011111111111</values>
+    </result>
+    <result>
+      <name>~WRC</name>
+      <values class="BoolTable">1011101111111111</values>
+    </result>
+    <result>
+      <name>~WAIT</name>
+      <values class="BoolTable">1111111100110011</values>
+    </result>
+  </results>
+</truthTable>
