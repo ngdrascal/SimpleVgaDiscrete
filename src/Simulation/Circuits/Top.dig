@@ -42,13 +42,8 @@
       <pos x="1280" y="580"/>
     </visualElement>
     <visualElement>
-      <elementName>RandomChGen.dig</elementName>
-      <elementAttributes>
-        <entry>
-          <string>shapeType</string>
-          <shapeType>CUSTOM</shapeType>
-        </entry>
-      </elementAttributes>
+      <elementName>KbTestFixture.dig</elementName>
+      <elementAttributes/>
       <pos x="980" y="360"/>
     </visualElement>
   </visualElements>
