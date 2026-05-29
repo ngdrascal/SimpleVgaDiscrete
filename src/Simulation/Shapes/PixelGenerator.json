@@ -1,7 +1,7 @@
 {
     "size": {
         "width": 10,
-        "height": 10
+        "height": 11
     },
     "pins": [
         {
@@ -32,19 +32,25 @@
             "name": "R",
             "direction": "out",
             "side": "right",
-            "position": 5
+            "position": 6
         },
         {
             "name": "G",
             "direction": "out",
             "side": "right",
-            "position": 6
+            "position": 7
         },
         {
             "name": "B",
             "direction": "out",
             "side": "right",
-            "position": 7
+            "position": 8
+        },
+        {
+            "name": "~CPU/VID",
+            "direction": "in",
+            "side": "left",
+            "position": 6
         },
         {
             "name": "~BLANK",
@@ -56,32 +62,31 @@
             "name": "BEAM_X",
             "direction": "in",
             "side": "left",
-            "position": 6
+            "position": 7
         },
         {
             "name": "BEAM_Y",
             "direction": "in",
             "side": "left",
-            "position": 7
-        }
-        ,
-        {
-            "name": "~RD_RAM",
-            "direction": "in",
-            "side": "left",
             "position": 8
         },
         {
-            "name": "~LDCH",
+            "name": "~RD_RAM",
             "direction": "in",
             "side": "left",
             "position": 9
         },
         {
-            "name": "PXLCLK",
+            "name": "~LDCH",
             "direction": "in",
             "side": "left",
             "position": 10
+        },
+        {
+            "name": "PXLCLK",
+            "direction": "in",
+            "side": "left",
+            "position": 11
         }
     ]
 }

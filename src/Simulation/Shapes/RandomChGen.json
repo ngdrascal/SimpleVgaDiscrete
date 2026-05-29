@@ -1,20 +1,37 @@
 {
     "size": {
         "width": 8,
-        "height": 6
+        "height": 8
     },
     "pins": [
         {
-            "name": "~BLANK",
+            "name": "RDY",
+            "direction": "in",
+            "side": "top",
+            "position": 6
+        },
+        {
+            "name": "CLK",
+            "direction": "out",
+            "side": "top",
+            "position": 1
+        },        {
+            "name": "DIN",
+            "direction": "in",
+            "side": "top",
+            "position": 7
+        },
+        {
+            "name": "~C/V",
             "direction": "in",
             "side": "left",
-            "position": 2
+            "position": 5
         },
         {
             "name": "PXLCLK",
             "direction": "in",
             "side": "left",
-            "position": 3
+            "position": 4
         },
         {
             "name": "~WR",
@@ -29,7 +46,7 @@
             "position": 3
         },
         {
-            "name": "DATA",
+            "name": "DOUT",
             "direction": "out",
             "side": "bottom",
             "position": 5
