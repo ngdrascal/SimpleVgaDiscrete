@@ -606,7 +606,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~RD_RAM</string>
+          <string>~RD_VID</string>
         </entry>
       </elementAttributes>
       <pos x="1120" y="180"/>

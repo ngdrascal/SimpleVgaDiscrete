@@ -71,7 +71,7 @@
             "position": 8
         },
         {
-            "name": "~RD_RAM",
+            "name": "~RD_VID",
             "direction": "in",
             "side": "left",
             "position": 9

@@ -62,9 +62,9 @@
       text-anchor="start" x="4" y="146" id="text11">BEAM_Y</text>
   </g>
   <g id="g12">
-    <circle fill="#0000b2" id="pin:~RD_RAM" cx="0" cy="160" r="3"/>
+    <circle fill="#0000b2" id="pin:~RD_VID" cx="0" cy="160" r="3"/>
     <text fill="#808080" font-size="18"
-      text-anchor="start" x="4" y="166" id="text12">~RD_RAM</text>
+      text-anchor="start" x="4" y="166" id="text12">~RD_VID</text>
   </g>
   <g id="g13">
     <circle fill="#0000b2" id="pin:~LDCH" cx="0" cy="180" r="3"/>
