@@ -39,7 +39,7 @@
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>   CNT ~VRST              ~VBLANK
+            <dataString>   CNT ~VRST              ~VCPU
 loop(v, 525)
    (v) (ite(v=524, 0, 1)) (ite(v&gt;=480, 0, 1))
 end loop
@@ -218,7 +218,7 @@ end loop
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~VBLANK</string>
+          <string>~VCPU</string>
         </entry>
         <entry>
           <string>Inputs</string>

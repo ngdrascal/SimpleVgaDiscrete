@@ -828,7 +828,7 @@
 # on a black background.
 
 
-PXLCLK	BEAM_X	BEAM_Y	~BLANK	~CPU/VID ~RD_RAM ~LDCH	~WR	VADDR	VDATA	GLYPH	ADDR	FgOn	BGIDX	FGIDX	R	G	B	
+PXLCLK	BEAM_X	BEAM_Y	~BLANK	~CPU/VID ~RD_VID ~LDCH	~WR	VADDR	VDATA	GLYPH	ADDR	FgOn	BGIDX	FGIDX	R	G	B	
       memory DATA(0)=0x41;                   
       memory COLOR(1)=0x1F;
 c	0	2	1	1	0	1	1	0	0	0x10	0	0	x	x	x	x	x	

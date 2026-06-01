@@ -41,15 +41,17 @@
 # vsync:		490 491 (2)
 # bporch:	492 524 (33)
 
-      PXLCLK ~HRST                 ~HSYNC                               ~VSYNC                                ~BLANK
-      0      0                     1                                    1                                     1
-      c      0                     1                                    1                                     1
+      PXLCLK ~HRST                 ~HSYNC                                ~VSYNC                                    ~BLANK
+      0      0                     1                                     1                                         1
+      c      0                     1                                     1                                         1
 loop(v, 524)
    loop(h, 799)
-      c      (ite(h+1=799, 0, 1)) (ite(h+1&lt;656, 1, ite(h+1&gt;751, 1, 0))) x x #(ite(v+1&lt;490, 1, ite(v+1&gt;491, 1, 0))) x #(!(ite(h&gt;=639, 1, 0) | ite(by&gt;=479, 1, 0)) )
+      c      (ite(h+1=799, 0, 1)) (ite(h+1&lt;656, 1, ite(h+1&gt;751, 1, 0)))  (ite(v+1&lt;490, 1, ite(v+1&gt;491, 1, 0)))                                         x
+#      c      (ite(h+1=799, 0, 1)) (ite(h+1&lt;656, 1, ite(h+1&gt;751, 1, 0)))  ite((v+1)&lt;490, 1, ite((v+1)&gt;491, 1, 0))) x #(!(ite(h&gt;=639, 1, 0) | ite(by&gt;=479, 1, 0)) )
    end loop
+      c      0                     1                                     1                                         1
 end loop
-      c      0                     1                                    1                                     1
+      c      0                     1                                     1                                         1
 </dataString>
           </testData>
         </entry>
@@ -60,8 +62,8 @@ end loop
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>small</string>
-          <boolean>true</boolean>
+          <string>addValueToGraph</string>
+          <boolean>false</boolean>
         </entry>
         <entry>
           <string>Label</string>
@@ -575,8 +577,8 @@ end loop
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>small</string>
-          <boolean>true</boolean>
+          <string>addValueToGraph</string>
+          <boolean>false</boolean>
         </entry>
         <entry>
           <string>Label</string>
@@ -632,10 +634,6 @@ end loop
     <visualElement>
       <elementName>Out</elementName>
       <elementAttributes>
-        <entry>
-          <string>small</string>
-          <boolean>true</boolean>
-        </entry>
         <entry>
           <string>Label</string>
           <string>~BLANK</string>
@@ -707,6 +705,69 @@ end loop
       <elementAttributes/>
       <pos x="700" y="1040"/>
     </visualElement>
+    <visualElement>
+      <elementName>Comparator</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>10</int>
+        </entry>
+      </elementAttributes>
+      <pos x="960" y="1260"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>CNT_X</string>
+        </entry>
+      </elementAttributes>
+      <pos x="640" y="480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>CNT_Y</string>
+        </entry>
+      </elementAttributes>
+      <pos x="660" y="940"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>CNT_X</string>
+        </entry>
+      </elementAttributes>
+      <pos x="940" y="1260"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>512</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>10</int>
+        </entry>
+      </elementAttributes>
+      <pos x="920" y="1280"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Break</elementName>
+      <elementAttributes/>
+      <pos x="1040" y="1280"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
@@ -728,6 +789,14 @@ end loop
     <wire>
       <p1 x="260" y="1280"/>
       <p2 x="300" y="1280"/>
+    </wire>
+    <wire>
+      <p1 x="920" y="1280"/>
+      <p2 x="960" y="1280"/>
+    </wire>
+    <wire>
+      <p1 x="1020" y="1280"/>
+      <p2 x="1040" y="1280"/>
     </wire>
     <wire>
       <p1 x="-140" y="580"/>
@@ -942,6 +1011,10 @@ end loop
       <p2 x="1020" y="800"/>
     </wire>
     <wire>
+      <p1 x="620" y="480"/>
+      <p2 x="640" y="480"/>
+    </wire>
+    <wire>
       <p1 x="-400" y="740"/>
       <p2 x="-380" y="740"/>
     </wire>
@@ -1024,6 +1097,14 @@ end loop
     <wire>
       <p1 x="280" y="1260"/>
       <p2 x="300" y="1260"/>
+    </wire>
+    <wire>
+      <p1 x="940" y="1260"/>
+      <p2 x="960" y="1260"/>
+    </wire>
+    <wire>
+      <p1 x="640" y="940"/>
+      <p2 x="660" y="940"/>
     </wire>
     <wire>
       <p1 x="880" y="560"/>
@@ -1198,6 +1279,10 @@ end loop
       <p2 x="-380" y="1340"/>
     </wire>
     <wire>
+      <p1 x="640" y="940"/>
+      <p2 x="640" y="980"/>
+    </wire>
+    <wire>
       <p1 x="640" y="980"/>
       <p2 x="640" y="1040"/>
     </wire>
@@ -1272,6 +1357,10 @@ end loop
     <wire>
       <p1 x="-140" y="1040"/>
       <p2 x="-140" y="1200"/>
+    </wire>
+    <wire>
+      <p1 x="620" y="480"/>
+      <p2 x="620" y="520"/>
     </wire>
     <wire>
       <p1 x="620" y="520"/>

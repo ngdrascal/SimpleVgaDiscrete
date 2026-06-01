@@ -387,20 +387,6 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~VRST</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-160" y="980"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
           <string>VCLK</string>
         </entry>
       </elementAttributes>
@@ -442,12 +428,7 @@
           <string>~VRST</string>
         </entry>
       </elementAttributes>
-      <pos x="-500" y="980"/>
-    </visualElement>
-    <visualElement>
-      <elementName>VDD</elementName>
-      <elementAttributes/>
-      <pos x="-160" y="1040"/>
+      <pos x="-500" y="960"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -461,7 +442,7 @@
           <string>~VRST</string>
         </entry>
       </elementAttributes>
-      <pos x="180" y="980"/>
+      <pos x="180" y="960"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -476,16 +457,6 @@
         </entry>
       </elementAttributes>
       <pos x="180" y="940"/>
-    </visualElement>
-    <visualElement>
-      <elementName>VDD</elementName>
-      <elementAttributes/>
-      <pos x="180" y="1040"/>
-    </visualElement>
-    <visualElement>
-      <elementName>VDD</elementName>
-      <elementAttributes/>
-      <pos x="-500" y="1040"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -520,6 +491,10 @@
     <visualElement>
       <elementName>Out</elementName>
       <elementAttributes>
+        <entry>
+          <string>addValueToGraph</string>
+          <boolean>false</boolean>
+        </entry>
         <entry>
           <string>Label</string>
           <string>~HRSTVS</string>
@@ -617,7 +592,7 @@
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>      PXLCLK ~RD_RAM                                         ~LDCH                    ~HRSTVS              ~CPU/VID
+            <dataString>      PXLCLK ~RD_VID                                         ~LDCH                    ~HRSTVS              ~CPU/VID
       0      0                                               1                        1                    x
 loop(v, 524)
    loop(h, 799)
@@ -637,7 +612,7 @@ end loop
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>~VBLANK</string>
+          <string>~VCPU</string>
         </entry>
       </elementAttributes>
       <pos x="980" y="740"/>
@@ -647,7 +622,7 @@ end loop
       <elementAttributes>
         <entry>
           <string>NetName</string>
-          <string>~HBLANK</string>
+          <string>~HCPU</string>
         </entry>
       </elementAttributes>
       <pos x="1000" y="360"/>
@@ -655,6 +630,10 @@ end loop
     <visualElement>
       <elementName>Out</elementName>
       <elementAttributes>
+        <entry>
+          <string>addValueToGraph</string>
+          <boolean>false</boolean>
+        </entry>
         <entry>
           <string>Label</string>
           <string>~LDCH</string>
@@ -681,7 +660,7 @@ end loop
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~HBLANK</string>
+          <string>~HCPU</string>
         </entry>
       </elementAttributes>
       <pos x="980" y="580"/>
@@ -695,23 +674,73 @@ end loop
         </entry>
         <entry>
           <string>NetName</string>
-          <string>~VBLANK</string>
+          <string>~VCPU</string>
         </entry>
       </elementAttributes>
       <pos x="980" y="620"/>
     </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>      PXLCLK ~CPU/VID
+      0      x
+loop(v, 524)
+   loop(h, 799)
+      c      (ite((h+1)&lt;640, ite((v+1)&lt;480, 1, 0), 0))
+   end loop
+      c      x
+end loop 
+      c      x
+</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="80"/>
+    </visualElement>
+    <visualElement>
+      <elementName>VDD</elementName>
+      <elementAttributes/>
+      <pos x="-500" y="980"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~VRST</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="960"/>
+    </visualElement>
+    <visualElement>
+      <elementName>VDD</elementName>
+      <elementAttributes/>
+      <pos x="180" y="980"/>
+    </visualElement>
+    <visualElement>
+      <elementName>VDD</elementName>
+      <elementAttributes/>
+      <pos x="-160" y="980"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
-      <p1 x="-480" y="960"/>
+      <p1 x="-500" y="960"/>
       <p2 x="-460" y="960"/>
     </wire>
     <wire>
-      <p1 x="-140" y="960"/>
+      <p1 x="-160" y="960"/>
       <p2 x="-120" y="960"/>
     </wire>
     <wire>
-      <p1 x="200" y="960"/>
+      <p1 x="180" y="960"/>
       <p2 x="220" y="960"/>
     </wire>
     <wire>
@@ -843,16 +872,16 @@ end loop
       <p2 x="40" y="980"/>
     </wire>
     <wire>
-      <p1 x="-500" y="980"/>
+      <p1 x="-480" y="980"/>
       <p2 x="-460" y="980"/>
     </wire>
     <wire>
-      <p1 x="-160" y="980"/>
-      <p2 x="-120" y="980"/>
+      <p1 x="200" y="980"/>
+      <p2 x="220" y="980"/>
     </wire>
     <wire>
-      <p1 x="180" y="980"/>
-      <p2 x="220" y="980"/>
+      <p1 x="-140" y="980"/>
+      <p2 x="-120" y="980"/>
     </wire>
     <wire>
       <p1 x="-480" y="920"/>
@@ -975,18 +1004,6 @@ end loop
       <p2 x="980" y="740"/>
     </wire>
     <wire>
-      <p1 x="-160" y="1060"/>
-      <p2 x="-140" y="1060"/>
-    </wire>
-    <wire>
-      <p1 x="180" y="1060"/>
-      <p2 x="200" y="1060"/>
-    </wire>
-    <wire>
-      <p1 x="-500" y="1060"/>
-      <p2 x="-480" y="1060"/>
-    </wire>
-    <wire>
       <p1 x="-320" y="360"/>
       <p2 x="-300" y="360"/>
     </wire>
@@ -1039,8 +1056,16 @@ end loop
       <p2 x="-460" y="360"/>
     </wire>
     <wire>
-      <p1 x="-480" y="1000"/>
-      <p2 x="-460" y="1000"/>
+      <p1 x="-500" y="1000"/>
+      <p2 x="-480" y="1000"/>
+    </wire>
+    <wire>
+      <p1 x="180" y="1000"/>
+      <p2 x="200" y="1000"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="1000"/>
+      <p2 x="-140" y="1000"/>
     </wire>
     <wire>
       <p1 x="-140" y="1000"/>
@@ -1049,6 +1074,10 @@ end loop
     <wire>
       <p1 x="200" y="1000"/>
       <p2 x="220" y="1000"/>
+    </wire>
+    <wire>
+      <p1 x="-480" y="1000"/>
+      <p2 x="-460" y="1000"/>
     </wire>
     <wire>
       <p1 x="-680" y="680"/>
@@ -1207,12 +1236,8 @@ end loop
       <p2 x="200" y="880"/>
     </wire>
     <wire>
-      <p1 x="200" y="960"/>
+      <p1 x="200" y="980"/>
       <p2 x="200" y="1000"/>
-    </wire>
-    <wire>
-      <p1 x="200" y="1000"/>
-      <p2 x="200" y="1060"/>
     </wire>
     <wire>
       <p1 x="200" y="880"/>
@@ -1235,7 +1260,7 @@ end loop
       <p2 x="-140" y="500"/>
     </wire>
     <wire>
-      <p1 x="-140" y="960"/>
+      <p1 x="-140" y="980"/>
       <p2 x="-140" y="1000"/>
     </wire>
     <wire>
@@ -1245,10 +1270,6 @@ end loop
     <wire>
       <p1 x="-140" y="860"/>
       <p2 x="-140" y="880"/>
-    </wire>
-    <wire>
-      <p1 x="-140" y="1000"/>
-      <p2 x="-140" y="1060"/>
     </wire>
     <wire>
       <p1 x="-140" y="400"/>
@@ -1299,8 +1320,8 @@ end loop
       <p2 x="-500" y="880"/>
     </wire>
     <wire>
-      <p1 x="-500" y="1040"/>
-      <p2 x="-500" y="1060"/>
+      <p1 x="-500" y="980"/>
+      <p2 x="-500" y="1000"/>
     </wire>
     <wire>
       <p1 x="980" y="180"/>
@@ -1323,8 +1344,8 @@ end loop
       <p2 x="180" y="880"/>
     </wire>
     <wire>
-      <p1 x="180" y="1040"/>
-      <p2 x="180" y="1060"/>
+      <p1 x="180" y="980"/>
+      <p2 x="180" y="1000"/>
     </wire>
     <wire>
       <p1 x="280" y="540"/>
@@ -1391,19 +1412,19 @@ end loop
       <p2 x="-60" y="840"/>
     </wire>
     <wire>
-      <p1 x="700" y="140"/>
-      <p2 x="700" y="200"/>
-    </wire>
-    <wire>
       <p1 x="700" y="460"/>
       <p2 x="700" y="700"/>
+    </wire>
+    <wire>
+      <p1 x="700" y="140"/>
+      <p2 x="700" y="200"/>
     </wire>
     <wire>
       <p1 x="-480" y="480"/>
       <p2 x="-480" y="500"/>
     </wire>
     <wire>
-      <p1 x="-480" y="960"/>
+      <p1 x="-480" y="980"/>
       <p2 x="-480" y="1000"/>
     </wire>
     <wire>
@@ -1413,10 +1434,6 @@ end loop
     <wire>
       <p1 x="-480" y="860"/>
       <p2 x="-480" y="880"/>
-    </wire>
-    <wire>
-      <p1 x="-480" y="1020"/>
-      <p2 x="-480" y="1060"/>
     </wire>
     <wire>
       <p1 x="-480" y="500"/>
@@ -1455,8 +1472,8 @@ end loop
       <p2 x="-160" y="880"/>
     </wire>
     <wire>
-      <p1 x="-160" y="1040"/>
-      <p2 x="-160" y="1060"/>
+      <p1 x="-160" y="980"/>
+      <p2 x="-160" y="1000"/>
     </wire>
   </wires>
   <measurementOrdering/>

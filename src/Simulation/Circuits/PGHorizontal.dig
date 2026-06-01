@@ -326,7 +326,7 @@
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>   CNT   ~RD_VID                                 ~LDCH                ~HRST              ~HRSTVS          ~HBLANK
+            <dataString>   CNT   ~RD_VID                                 ~LDCH                ~HRST              ~HRSTVS          ~HCPU
 loop(h,  800)
    (h)   (ite((h&amp;8)&gt;=0, ite((h%8)&lt;=2, 0, 1), 1)) (ite((h%8)=2, 0, 1)) (ite(h=799, 0, 1)) (ite(h=2, 0, 1)) (ite((h)&gt;=640, ite((h)&lt;=799, 0, 1), 1))
 end loop
@@ -361,7 +361,7 @@ end loop
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>~HBLANK</string>
+          <string>~HCPU</string>
         </entry>
       </elementAttributes>
       <pos x="820" y="340"/>
