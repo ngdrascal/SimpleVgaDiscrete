@@ -1,0 +1,720 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+  <version>2</version>
+  <attributes>
+    <entry>
+      <string>shapeType</string>
+      <shapeType>LAYOUT</shapeType>
+    </entry>
+    <entry>
+      <string>backgroundColor</string>
+      <awt-color>
+        <red>204</red>
+        <green>204</green>
+        <blue>255</blue>
+        <alpha>255</alpha>
+      </awt-color>
+    </entry>
+    <entry>
+      <string>Description</string>
+      <string>6264: 8K x 8 Static RAM</string>
+    </entry>
+    <entry>
+      <string>Label</string>
+      <string>6264</string>
+    </entry>
+    <entry>
+      <string>romContent</string>
+      <romList>
+        <roms/>
+      </romList>
+    </entry>
+    <entry>
+      <string>Width</string>
+      <int>8</int>
+    </entry>
+  </attributes>
+  <visualElements>
+    <visualElement>
+      <elementName>PowerSupply</elementName>
+      <elementAttributes/>
+      <pos x="-400" y="-300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>VCC</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>28</string>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
+      </elementAttributes>
+      <pos x="-440" y="-320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>GND</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>14</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-440" y="-260"/>
+    </visualElement>
+    <visualElement>
+      <elementName>EEPROM</elementName>
+      <elementAttributes>
+        <entry>
+          <string>AddrBits</string>
+          <int>13</int>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>COLOR</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>8</int>
+        </entry>
+        <entry>
+          <string>Data</string>
+          <data>41,f,42,f,43,f,44,f,45,f,46,f,47,f,48,f,49,f,4a,f,4b,f,4c,f,4d
+,f,4e,f,4f,f,50,f,51,f,52,f,53,f,54,f,55,f,56,f,57,f,58,f,59,f
+,5a,f,61,f,62,f,63,f,64,f,65,f,66,f,67,f,68,f,69,f,6a,f,6b,f,6c
+,f,6d,f,6e,f,6f,f,70,f,71,f,72,f,73,f,74,f,75,f,76,f,77,f,78,f
+,79,f,7a,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e
+,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f
+,2e,f,2e,f,2e,f,2e,f,41,f,52,4,65,4,64,4,20,4,6f,4,6e,4,20,4,62
+,4,6c,4,61,4,63,4,6b,4,136*0,42,f0,6c,f0,61,f0,63,f0,6b,f0,20
+,f0,74,f0,65,f0,78,f0,74,f0,20,f0,6f,f0,6e,f0,20,f0,77,f0,68,f0
+,69,f0,74,f0,65,f0,20,f0,62,f0,61,f0,63,f0,6b,f0,67,f0,72,f0,6f
+,f0,75,f0,6e,f0,64,f0,100*0,42,1,4c,1,55,1,45,1,152*0,47,2,52
+,2,45,2,45,2,4e,2,150*0,43,3,59,3,41,3,4e,3,152*0,52,4,45,4,44
+,4,154*0,4d,5,41,5,47,5,45,5,4e,5,54,5,41,5,146*0,42,6,52,6,4f
+,6,57,6,4e,6,150*0,4c,7,49,7,47,7,48,7,54,7,5f,7,47,7,52,7,41
+,7,59,7,140*0,44,8,41,8,52,8,4b,8,5f,8,47,8,52,8,41,8,59,8,142*0
+,4c,9,49,9,47,9,48,9,54,9,5f,9,42,9,4c,9,55,9,45,9,140*0,4c,a
+,49,a,47,a,48,a,54,a,5f,a,47,a,52,a,45,a,45,a,4e,a,138*0,4c,b
+,49,b,47,b,48,b,54,b,5f,b,43,b,59,b,41,b,4e,b,140*0,4c,c,49,c
+,47,c,48,c,54,c,5f,c,52,c,45,c,44,c,142*0,4c,d,49,d,47,d,48,d
+,54,d,5f,d,4d,d,41,d,47,d,45,d,4e,d,54,d,41,d,134*0,59,e,45,e
+,4c,e,4c,e,4f,e,57,e,148*0,57,f,48,f,49,f,54,f,45,f,1910*0,41
+,f,42,f,43,f,44,f,45,f,46,f,47,f,48,f,49,f,4a,f,4b,f,4c,f,4d,f
+,4e,f,4f,f,50,f,51,f,52,f,53,f,54,f,55,f,56,f,57,f,58,f,59,f,5a
+,f,61,f,62,f,63,f,64,f,65,f,66,f,67,f,68,f,69,f,6a,f,6b,f,6c,f
+,6d,f,6e,f,6f,f,70,f,71,f,72,f,73,f,74,f,75,f,76,f,77,f,78,f,79
+,f,7a,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f
+,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e,f,2e
+,f,2e,f,2e,f,2e,f,41,f</data>
+        </entry>
+        <entry>
+          <string>inverterConfig</string>
+          <inverterConfig>
+            <string>CS</string>
+            <string>OE</string>
+            <string>WE</string>
+          </inverterConfig>
+        </entry>
+      </elementAttributes>
+      <pos x="120" y="-600"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>splitterSpreading</string>
+          <int>2</int>
+        </entry>
+        <entry>
+          <string>Input Splitting</string>
+          <string>1*13</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>13</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-120" y="-600"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A0</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>10</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-600"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A1</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>9</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A2</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>8</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A3</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>7</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A4</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>6</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A5</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>5</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A6</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>4</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-360"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A7</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>3</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A8</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>25</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-280"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A9</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>24</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-240"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A10</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>21</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A11</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>23</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-160"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>A12</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>2</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-120"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>~CE</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>20</string>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-60"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>~OE</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>22</string>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="-20"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>~WE</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>27</string>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
+      </elementAttributes>
+      <pos x="-160" y="20"/>
+    </visualElement>
+    <visualElement>
+      <elementName>BusSplitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>splitterSpreading</string>
+          <int>3</int>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>8</int>
+        </entry>
+      </elementAttributes>
+      <pos x="280" y="-560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>D0</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>11</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="-560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>D1</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>12</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="-500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>D2</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>13</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="-440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>D3</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>15</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="-380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>D4</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>16</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="-320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>D5</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>17</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="-260"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>D6</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>18</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="-200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>D7</string>
+        </entry>
+        <entry>
+          <string>pinNumber</string>
+          <string>19</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="-140"/>
+    </visualElement>
+    <visualElement>
+      <elementName>NOr</elementName>
+      <elementAttributes>
+        <entry>
+          <string>inverterConfig</string>
+          <inverterConfig>
+            <string>In_2</string>
+          </inverterConfig>
+        </entry>
+        <entry>
+          <string>Inputs</string>
+          <int>3</int>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="-380"/>
+    </visualElement>
+  </visualElements>
+  <wires>
+    <wire>
+      <p1 x="20" y="-580"/>
+      <p2 x="100" y="-580"/>
+    </wire>
+    <wire>
+      <p1 x="300" y="-260"/>
+      <p2 x="340" y="-260"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-520"/>
+      <p2 x="-120" y="-520"/>
+    </wire>
+    <wire>
+      <p1 x="40" y="-520"/>
+      <p2 x="100" y="-520"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-200"/>
+      <p2 x="-120" y="-200"/>
+    </wire>
+    <wire>
+      <p1 x="300" y="-200"/>
+      <p2 x="340" y="-200"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-360"/>
+      <p2 x="-120" y="-360"/>
+    </wire>
+    <wire>
+      <p1 x="180" y="-360"/>
+      <p2 x="220" y="-360"/>
+    </wire>
+    <wire>
+      <p1 x="60" y="-360"/>
+      <p2 x="80" y="-360"/>
+    </wire>
+    <wire>
+      <p1 x="-440" y="-300"/>
+      <p2 x="-400" y="-300"/>
+    </wire>
+    <wire>
+      <p1 x="300" y="-140"/>
+      <p2 x="340" y="-140"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-400"/>
+      <p2 x="-120" y="-400"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-560"/>
+      <p2 x="-120" y="-560"/>
+    </wire>
+    <wire>
+      <p1 x="180" y="-560"/>
+      <p2 x="280" y="-560"/>
+    </wire>
+    <wire>
+      <p1 x="300" y="-560"/>
+      <p2 x="340" y="-560"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-240"/>
+      <p2 x="-120" y="-240"/>
+    </wire>
+    <wire>
+      <p1 x="40" y="-340"/>
+      <p2 x="100" y="-340"/>
+    </wire>
+    <wire>
+      <p1 x="300" y="-500"/>
+      <p2 x="340" y="-500"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-20"/>
+      <p2 x="40" y="-20"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="20"/>
+      <p2 x="60" y="20"/>
+    </wire>
+    <wire>
+      <p1 x="-440" y="-280"/>
+      <p2 x="-400" y="-280"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-280"/>
+      <p2 x="-120" y="-280"/>
+    </wire>
+    <wire>
+      <p1 x="-100" y="-600"/>
+      <p2 x="120" y="-600"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-600"/>
+      <p2 x="-120" y="-600"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-440"/>
+      <p2 x="-120" y="-440"/>
+    </wire>
+    <wire>
+      <p1 x="300" y="-440"/>
+      <p2 x="340" y="-440"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-120"/>
+      <p2 x="-120" y="-120"/>
+    </wire>
+    <wire>
+      <p1 x="220" y="-540"/>
+      <p2 x="280" y="-540"/>
+    </wire>
+    <wire>
+      <p1 x="60" y="-540"/>
+      <p2 x="100" y="-540"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-60"/>
+      <p2 x="20" y="-60"/>
+    </wire>
+    <wire>
+      <p1 x="300" y="-380"/>
+      <p2 x="340" y="-380"/>
+    </wire>
+    <wire>
+      <p1 x="20" y="-380"/>
+      <p2 x="100" y="-380"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-320"/>
+      <p2 x="-120" y="-320"/>
+    </wire>
+    <wire>
+      <p1 x="300" y="-320"/>
+      <p2 x="340" y="-320"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-480"/>
+      <p2 x="-120" y="-480"/>
+    </wire>
+    <wire>
+      <p1 x="-160" y="-160"/>
+      <p2 x="-120" y="-160"/>
+    </wire>
+    <wire>
+      <p1 x="20" y="-580"/>
+      <p2 x="20" y="-380"/>
+    </wire>
+    <wire>
+      <p1 x="20" y="-380"/>
+      <p2 x="20" y="-60"/>
+    </wire>
+    <wire>
+      <p1 x="-440" y="-280"/>
+      <p2 x="-440" y="-260"/>
+    </wire>
+    <wire>
+      <p1 x="-440" y="-320"/>
+      <p2 x="-440" y="-300"/>
+    </wire>
+    <wire>
+      <p1 x="40" y="-520"/>
+      <p2 x="40" y="-340"/>
+    </wire>
+    <wire>
+      <p1 x="40" y="-340"/>
+      <p2 x="40" y="-20"/>
+    </wire>
+    <wire>
+      <p1 x="60" y="-540"/>
+      <p2 x="60" y="-360"/>
+    </wire>
+    <wire>
+      <p1 x="60" y="-360"/>
+      <p2 x="60" y="20"/>
+    </wire>
+    <wire>
+      <p1 x="220" y="-540"/>
+      <p2 x="220" y="-360"/>
+    </wire>
+  </wires>
+  <measurementOrdering/>
+</circuit>
