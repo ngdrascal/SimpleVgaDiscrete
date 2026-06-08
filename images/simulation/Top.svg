@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Digital by H.Neemann -->
+<!-- created: Sun Jun 07 11:23:56 CDT 2026 -->
+
+<svg
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   width="192.0mm"
+   height="90.3mm"
+   viewBox="161 204 1280 602">
+<g stroke-linecap="square">
+<path d="M 1160,640 L 1280,640" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 540,480 L 640,480 L 640,640 L 920,640 L 960,640" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 860,260 L 880,260 L 880,620 L 960,620" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 1080,260 L 1120,260 L 1120,340" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 920,800 L 920,740 L 960,740" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 920,640 L 920,420 L 980,420" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 1160,680 L 1280,680" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 540,520 L 600,520 L 600,680 L 960,680" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 300,460 L 340,460 L 380,460" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 540,460 L 640,460 L 640,240 L 700,240" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 660,220 L 660,400 L 980,400" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 860,240 L 1220,240 L 1220,620 L 1280,620" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 540,560 L 560,560 L 560,720 L 960,720" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 1160,660 L 1280,660" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 540,500 L 620,500 L 620,660 L 960,660" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 1080,280 L 1100,280 L 1100,340" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 980,300 L 980,280 L 1000,280" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 540,540 L 580,540 L 580,700 L 960,700" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 860,220 L 1240,220 L 1240,600 L 1280,600" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 1120,500 L 1120,540" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 1000,340 L 1000,320 L 960,320 L 960,260 L 1020,260" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 1000,500 L 1000,540" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 1040,500 L 1040,540" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 1280,700 L 1240,700 L 1240,800 L 920,800 L 340,800 L 340,460 L 340,220 L 660,220 L 700,220" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 1080,500 L 1080,540" stroke="#0000b2" stroke-width="4.0" fill="none"/>
+<path d="M 970,300 L 990,300" stroke="#000000" stroke-width="6.0" fill="none"/>
+<g>
+<circle cx="920.0" cy="640.0" r="4.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="920.0" cy="800.0" r="4.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="340.0" cy="460.0" r="4.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="660.0" cy="220.0" r="4.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+</g>
+<g>
+<path d="M 701,206 L 859,206 L 859,274 L 701,274 Z" stroke="#ccccff" stroke-width="0.0" fill="#ccccff" fill-opacity="1.0"/>
+<path d="M 701,206 L 859,206 L 859,274 L 701,274 Z" stroke="#000000" stroke-width="4.0" fill="none"/>
+<path d="M 701,227 L 708,220 L 701,213" stroke="#000000" stroke-width="2.0" fill="none"/>
+<text text-anchor="start" x="711.0" y="226.75" fill="#808080" style="font-size:18px">PXLCLK</text>
+<text text-anchor="start" x="704.0" y="246.75" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">HRST</tspan></text>
+<text text-anchor="end" x="856.0" y="226.75" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">HSYNC</tspan></text>
+<text text-anchor="end" x="856.0" y="246.75" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">VSYNC</tspan></text>
+<text text-anchor="end" x="856.0" y="266.75" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">BLANK</tspan></text>
+<text text-anchor="middle" x="780.0" y="291.5" fill="#808080" style="font-size:18px">VGASignals</text>
+<circle cx="700.0" cy="220.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="700.0" cy="240.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="860.0" cy="220.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="860.0" cy="240.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="860.0" cy="260.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+</g>
+<g>
+<path d="M 381,446 L 539,446 L 539,574 L 381,574 Z" stroke="#ccccff" stroke-width="0.0" fill="#ccccff" fill-opacity="1.0"/>
+<path d="M 381,446 L 539,446 L 539,574 L 381,574 Z" stroke="#000000" stroke-width="4.0" fill="none"/>
+<path d="M 381,467 L 388,460 L 381,453" stroke="#000000" stroke-width="2.0" fill="none"/>
+<text text-anchor="start" x="391.0" y="466.75" fill="#808080" style="font-size:18px">PXLCLK</text>
+<text text-anchor="end" x="536.0" y="466.75" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">HRSTVS</tspan></text>
+<text text-anchor="end" x="536.0" y="486.75" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">CPU</tspan>/VID</text>
+<text text-anchor="end" x="536.0" y="506.75" fill="#808080" style="font-size:18px">BEAM<tspan style="font-size:80%;baseline-shift:sub;">X</tspan></text>
+<text text-anchor="end" x="536.0" y="526.75" fill="#808080" style="font-size:18px">BEAM<tspan style="font-size:80%;baseline-shift:sub;">Y</tspan></text>
+<text text-anchor="end" x="536.0" y="546.75" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">RD</tspan><tspan style="font-size:80%;baseline-shift:sub;">VID</tspan></text>
+<text text-anchor="end" x="536.0" y="566.75" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">LDCH</tspan></text>
+<text text-anchor="middle" x="460.0" y="591.5" fill="#808080" style="font-size:18px">PGSignals</text>
+<circle cx="380.0" cy="460.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="540.0" cy="460.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="540.0" cy="480.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="540.0" cy="500.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="540.0" cy="520.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="540.0" cy="540.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="540.0" cy="560.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+</g>
+<g>
+<path d="M 269,445 L 299,445 L 299,475 L 269,475 Z" stroke="#000000" stroke-width="4.0" fill="none"/>
+<text text-anchor="end" x="255.0" y="469.0" fill="#000000" style="font-size:24px"><tspan style="font-style:italic;">PXLCLK</tspan></text>
+<path d="M 275,465 L 280,465 L 280,455 L 285,455 L 285,465 L 290,465 L 290,455 L 295,455" stroke="#000000" stroke-width="2.0" fill="none"/>
+<circle cx="300.0" cy="460.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+</g>
+<g>
+<path d="M 1281,586 L 1439,586 L 1439,714 L 1281,714 Z" stroke="#ccccff" stroke-width="0.0" fill="#ccccff" fill-opacity="1.0"/>
+<path d="M 1281,586 L 1439,586 L 1439,714 L 1281,714 Z" stroke="#000000" stroke-width="4.0" fill="none"/>
+<text text-anchor="start" x="1284.0" y="606.75" fill="#808080" style="font-size:18px">HSYNC</text>
+<text text-anchor="start" x="1284.0" y="626.75" fill="#808080" style="font-size:18px">VSYNC</text>
+<text text-anchor="start" x="1284.0" y="646.75" fill="#808080" style="font-size:18px">R</text>
+<text text-anchor="start" x="1284.0" y="666.75" fill="#808080" style="font-size:18px">G</text>
+<text text-anchor="start" x="1284.0" y="686.75" fill="#808080" style="font-size:18px">B</text>
+<path d="M 1281,707 L 1288,700 L 1281,693" stroke="#000000" stroke-width="2.0" fill="none"/>
+<text text-anchor="start" x="1291.0" y="706.75" fill="#808080" style="font-size:18px">PXLCLK</text>
+<text text-anchor="middle" x="1360.0" y="731.5" fill="#808080" style="font-size:18px">VGAMonitor</text>
+<circle cx="1280.0" cy="600.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1280.0" cy="620.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1280.0" cy="640.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1280.0" cy="660.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1280.0" cy="680.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1280.0" cy="700.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+</g>
+<g>
+<path d="M 1021,250 L 1079,250 L 1079,290 L 1021,290 Z" stroke="#000000" stroke-width="4.0" fill="none"/>
+<path d="M 1021,267 L 1028,260 L 1021,253" stroke="#000000" stroke-width="2.0" fill="none"/>
+<text text-anchor="start" x="1031.0" y="266.75" fill="#808080" style="font-size:18px">C</text>
+<text text-anchor="start" x="1024.0" y="286.75" fill="#808080" style="font-size:18px">en</text>
+<text text-anchor="end" x="1076.0" y="266.75" fill="#808080" style="font-size:18px">D</text>
+<text text-anchor="end" x="1076.0" y="286.75" fill="#808080" style="font-size:18px">av</text>
+<text text-anchor="middle" x="1050.0" y="307.5" fill="#808080" style="font-size:18px">Keyboard</text>
+<circle cx="1010.0" cy="280.0" r="8.0" stroke="#000000" stroke-width="4.0" fill="none" />
+<circle cx="1020.0" cy="260.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1000.0" cy="280.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1080.0" cy="260.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="1080.0" cy="280.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+</g>
+<g>
+<circle cx="980.0" cy="300.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+</g>
+<g>
+<path d="M 980,340 L 1140,340 L 1140,500 L 980,500 Z" stroke="#ccccff" stroke-width="4.0" fill="#ccccff" fill-opacity="0.7843137254901961"/>
+<path d="M 980,340 L 1140,340 L 1140,500 L 980,500 Z" stroke="#000000" stroke-width="4.0" fill="none"/>
+<text text-anchor="end" x="1106.0" y="344.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1106.0,344.0)" >RDY</text>
+<text text-anchor="end" x="1006.0" y="344.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1006.0,344.0)" >CLK</text>
+<text text-anchor="end" x="1126.0" y="344.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1126.0,344.0)" >DIN</text>
+<text text-anchor="start" x="984.0" y="426.0" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">C</tspan>/V</text>
+<text text-anchor="start" x="984.0" y="406.0" fill="#808080" style="font-size:18px">PXLCLK</text>
+<text text-anchor="start" x="1006.0" y="496.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1006.0,496.0)" ><tspan style="text-decoration:overline;">WR</tspan></text>
+<text text-anchor="start" x="1046.0" y="496.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1046.0,496.0)" >ADDR</text>
+<text text-anchor="start" x="1086.0" y="496.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1086.0,496.0)" >DOUT</text>
+<text text-anchor="start" x="1126.0" y="496.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1126.0,496.0)" ><tspan style="text-decoration:overline;">WAIT</tspan></text>
+<circle cx="1000.0" cy="500.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="1040.0" cy="500.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="1080.0" cy="500.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="1000.0" cy="340.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="980.0" cy="420.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="980.0" cy="400.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1120.0" cy="500.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1100.0" cy="340.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1120.0" cy="340.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+</g>
+<g>
+<path d="M 960,540 L 1160,540 L 1160,760 L 960,760 Z" stroke="#ccccff" stroke-width="4.0" fill="#ccccff" fill-opacity="0.7843137254901961"/>
+<path d="M 960,540 L 1160,540 L 1160,760 L 960,760 Z" stroke="#000000" stroke-width="4.0" fill="none"/>
+<text text-anchor="end" x="1006.0" y="544.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1006.0,544.0)" ><tspan style="text-decoration:overline;">WR</tspan></text>
+<text text-anchor="end" x="1046.0" y="544.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1046.0,544.0)" >VADDR</text>
+<text text-anchor="end" x="1086.0" y="544.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1086.0,544.0)" >VDATA</text>
+<text text-anchor="end" x="1126.0" y="544.0" fill="#808080" style="font-size:18px" transform="rotate(-90,1126.0,544.0)" ><tspan style="text-decoration:overline;">WAIT</tspan></text>
+<text text-anchor="end" x="1156.0" y="646.0" fill="#808080" style="font-size:18px">R</text>
+<text text-anchor="end" x="1156.0" y="666.0" fill="#808080" style="font-size:18px">G</text>
+<text text-anchor="end" x="1156.0" y="686.0" fill="#808080" style="font-size:18px">B</text>
+<text text-anchor="start" x="964.0" y="646.0" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">CPU</tspan>/VID</text>
+<text text-anchor="start" x="964.0" y="626.0" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">BLANK</tspan></text>
+<text text-anchor="start" x="964.0" y="666.0" fill="#808080" style="font-size:18px">BEAM<tspan style="font-size:80%;baseline-shift:sub;">X</tspan></text>
+<text text-anchor="start" x="964.0" y="686.0" fill="#808080" style="font-size:18px">BEAM<tspan style="font-size:80%;baseline-shift:sub;">Y</tspan></text>
+<text text-anchor="start" x="964.0" y="706.0" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">RD</tspan><tspan style="font-size:80%;baseline-shift:sub;">VID</tspan></text>
+<text text-anchor="start" x="964.0" y="726.0" fill="#808080" style="font-size:18px"><tspan style="text-decoration:overline;">LDCH</tspan></text>
+<text text-anchor="start" x="964.0" y="746.0" fill="#808080" style="font-size:18px">PXLCLK</text>
+<circle cx="1120.0" cy="540.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="1160.0" cy="640.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="1160.0" cy="660.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="1160.0" cy="680.0" r="2.0" stroke="#b20000" stroke-width="4.0" fill="#b20000" />
+<circle cx="960.0" cy="620.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="960.0" cy="660.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="960.0" cy="680.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="960.0" cy="700.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="960.0" cy="720.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="960.0" cy="740.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1040.0" cy="540.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1080.0" cy="540.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="1000.0" cy="540.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+<circle cx="960.0" cy="640.0" r="2.0" stroke="#0000b2" stroke-width="4.0" fill="#0000b2" />
+</g>
+<g>
+<text text-anchor="start" x="997.0" y="780.0" fill="#000000" style="font-size:20px">PixelGenerator</text>
+</g>
+<g>
+<text text-anchor="start" x="1148.0" y="502.0" fill="#000000" style="font-size:20px" transform="rotate(-90,1148.0,487.0)" >KbTestFixture</text>
+</g>
+</g>
+</svg>
