@@ -1,5 +1,5 @@
 (fp_lib_table
   (version 7)
-  (lib (name "ECS_100A_251_7")(type "KiCad")(uri "C:/Users/rickd/Downloads/ECS_100A_251_7")(options "")(descr ""))
-  (lib (name "L77HDE15SD1CH4FVGA")(type "KiCad")(uri "C:/Users/rickd/Downloads/L77HDE15SD1CH4FVGA")(options "")(descr ""))
+  (lib (name "ECS_100A_251_7")(type "KiCad")(uri "${KIPRJMOD}/parts/ECS_100A_251_7")(options "")(descr ""))
+  (lib (name "L77HDE15SD1CH4FVGA")(type "KiCad")(uri "${KIPRJMOD}/parts/L77HDE15SD1CH4FVGA")(options "")(descr ""))
 )
