@@ -2123,20 +2123,6 @@ c	7	4	1	1	1	1	1	0	0	x	0	1	0x1	0xF	3	3	3	#bit2
       <pos x="-1260" y="-160"/>
     </visualElement>
     <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>~RDV</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-1240" y="-220"/>
-    </visualElement>
-    <visualElement>
       <elementName>BusSplitter</elementName>
       <elementAttributes>
         <entry>
@@ -2157,16 +2143,6 @@ c	7	4	1	1	1	1	1	0	0	x	0	1	0x1	0xF	3	3	3	#bit2
         </entry>
       </elementAttributes>
       <pos x="-1260" y="-660"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>NetName</string>
-          <string>~RDV</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-1200" y="-620"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -2382,6 +2358,34 @@ c	7	4	1	1	1	1	1	0	0	x	0	1	0x1	0xF	3	3	3	#bit2
       </elementAttributes>
       <pos x="-820" y="-260"/>
     </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~RDV</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-1240" y="-620"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~RDV</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-1240" y="-120"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
@@ -2489,12 +2493,12 @@ c	7	4	1	1	1	1	1	0	0	x	0	1	0x1	0xF	3	3	3	#bit2
       <p2 x="-1080" y="-140"/>
     </wire>
     <wire>
-      <p1 x="-1260" y="-140"/>
-      <p2 x="-1220" y="-140"/>
-    </wire>
-    <wire>
       <p1 x="-920" y="-140"/>
       <p2 x="-800" y="-140"/>
+    </wire>
+    <wire>
+      <p1 x="-1260" y="-140"/>
+      <p2 x="-1240" y="-140"/>
     </wire>
     <wire>
       <p1 x="-1600" y="-140"/>
@@ -3257,10 +3261,6 @@ c	7	4	1	1	1	1	1	0	0	x	0	1	0x1	0xF	3	3	3	#bit2
       <p2 x="-1140" y="-220"/>
     </wire>
     <wire>
-      <p1 x="-1240" y="-220"/>
-      <p2 x="-1220" y="-220"/>
-    </wire>
-    <wire>
       <p1 x="-2060" y="-220"/>
       <p2 x="-2040" y="-220"/>
     </wire>
@@ -3391,10 +3391,6 @@ c	7	4	1	1	1	1	1	0	0	x	0	1	0x1	0xF	3	3	3	#bit2
     <wire>
       <p1 x="-1300" y="-620"/>
       <p2 x="-1280" y="-620"/>
-    </wire>
-    <wire>
-      <p1 x="-1240" y="-620"/>
-      <p2 x="-1200" y="-620"/>
     </wire>
     <wire>
       <p1 x="280" y="-240"/>
@@ -3589,10 +3585,6 @@ c	7	4	1	1	1	1	1	0	0	x	0	1	0x1	0xF	3	3	3	#bit2
       <p2 x="-1540" y="100"/>
     </wire>
     <wire>
-      <p1 x="-1220" y="-220"/>
-      <p2 x="-1220" y="-140"/>
-    </wire>
-    <wire>
       <p1 x="260" y="-120"/>
       <p2 x="260" y="80"/>
     </wire>
@@ -3675,6 +3667,10 @@ c	7	4	1	1	1	1	1	0	0	x	0	1	0x1	0xF	3	3	3	#bit2
     <wire>
       <p1 x="-1240" y="-640"/>
       <p2 x="-1240" y="-620"/>
+    </wire>
+    <wire>
+      <p1 x="-1240" y="-140"/>
+      <p2 x="-1240" y="-120"/>
     </wire>
     <wire>
       <p1 x="280" y="-260"/>
