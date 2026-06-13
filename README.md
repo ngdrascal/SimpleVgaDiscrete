@@ -1,56 +1,88 @@
 # SimpleVgaDiscrete
-A simple 640x480 pixel 80x30 text mode only VGA adapter implemented using discrete components.
+A simple 640x480 pixel 80x30 character text mode only VGA adapter implemented using discrete components.
 
-### [Simulation](src/Simulation/Circuits)
-<img src="docs/images/SimulatorRunning.png" width="75%" height="75%">
+# Simulation
 
-<br></br>
+## 0. Overview
+The circuit is a **discrete-logic VGA video controller** — a text-mode video circuit built entirely from TTL chips and PAL devices, no microprocessor. It generates a standard **640×480 @ 60 Hz VGA signal** and outputs an **80-column × 30-row character display** with 4-bit color.
 
-### [Circuit Design](src/Circuits)
-<img src="docs/images/CircuitTop.png" width="75%" height="75%">
+<Figure>
+    <img src="images/simulation/BlockDiagram.png">
+    <figcaption>Figure 1: Block Diagram</figcaption>
+</figure>
 
-## Overview
+A big challenged faced when designing this circuit was having the characters in video RAM latched and ready to serialize just before they are needed.  This means reading the ASCII character value from video RAM, using that value to retrive one scan line of the character's glyph from the ROM, then latching that value in the parallel-to-serial shifter.
 
-The circuit is a **discrete-logic VGA video controller** — a text-mode video card built entirely from TTL chips and PAL devices, with no microprocessor. It generates a standard **640×480 @ 60 Hz VGA signal** and outputs an **80-column × 30-row character display** with 4-bit color.
+This is accomplished by having two different sub-circuits for counting pixel locations.  The first sub-circuit (PGSignals) lead the second sub-circuit (VgaSignals) on by three clock cycles.  That offest give enough time to move one row of the character's glyph (8 bits) through the pipeline.
 
----
-
-## Component Hierarchy
-
+### Component Hierarchy
 ```
-Main
-├── VgaSync
-│   ├── Horizontal  (10-bit counter + HSignals combinational logic)
-│   └── Vertical    (10-bit counter + VSignals combinational logic)
+Top
+├── PGSignals
+│   ├── PGHorizontal
+│   ├── PGVertical
+├── VgaSignals
+│   ├── VSHorizontal
+│   └── VSVertical
 └── PixelGenerator
-    └── CalcVRamAddr
-        └── Add12Bits  (12-bit ripple adder using 74283 chips)
+    └── Add12Bits
 ```
 
----
+## 1. Top
 
-## 1. Main (top-level)
+Clocked by **PIXELCLK** (25.175 MHz in hardware, max-rate in simulation). The `PGSignals`, `VgaSignals`, and `PixelGenerator` modules are driven by this single clock. The Digital simulator's built-in `VGA` element receives the output signals and renders the display.
 
-Clocked by **PIXELCLK** (25.175 MHz in hardware, max-rate in simulation). The `VgaSync` and `PixelGenerator` blocks are driven by this single clock. The Digital simulator's built-in `VGA` element receives the output signals and renders the display.
+The `KbTestFixture` module is used to simulate a CPU writing to the video memory.
 
----
+<figure>
+<img src="images/simulation/Top.svg">
+    <figcaption>Figure 2: Top level component connections</figcaption>
+</figure>
 
-## 2. VgaSync — VGA Timing Generator
+## 2. PGSignals
+Timing signals used by the Pixel Generator block in order to display the extended ASCII character on a VGA monitor.
 
-Produces the timing signals needed by the monitor and pixel generator.
+**Inputs**
+| Signal | Width | Description |
+|--------|-------|-------------|
+| PXLCLK | 1-bit | Square wave clocking signal. |
 
 **Outputs:**
 | Signal | Width | Description |
 |--------|-------|-------------|
-| `BeamX` | 10-bit | Horizontal pixel position (0–799) |
-| `BeamY` | 10-bit | Vertical line position (0–524) |
-| `~HSYNC` | 1-bit | Active-low horizontal sync pulse |
-| `~VSYNC` | 1-bit | Active-low vertical sync pulse |
-| `~BLANK` | 1-bit | Active-low during blanking (non-visible) regions |
-| `LOADCH` | 1-bit | Strobes every 8 pixels to load next character |
-| `VCLK` | 1-bit | Pulses once per complete horizontal line (at HReset) |
+| BEAM<sub>X</sub> | 10-bit | Horizontal pixel position (0–799) |
+| BEAM<sub>Y</sub> | 10-bit | Vertical line position (0–524) |
+| RD<sub>VID</sub> | 1-bit  | Indicates the video system is reading the video RAM |
+| LDCH             | 1-bit  | Strobed once every 8 pixels to load next character |
+| HRSTVS           | 1-bit  | Pulses once per complete horizontal line |
+| CPU/VID          | 1-bit  | High when the video circuit has control of the video RAM |
 
-### Horizontal timing (800 pixels/line):
+### 3.1 Horizontal sub-circuit
+A three cascaded 4-bit synchronous counters (**74163**) increments BEAM<sub>X</sub> on every clock edge. It resets to 0 when it hits 799. The **PGHorizontal** sub-circuit is a combinational PAL-style logic network (targeting an **ATF22v10** in hardware) that decodes the 10-bit count into RD<sub>VID</sub>, LDCH, HRSTVS and CPU/VID using the boolean equations from the README.
+
+LDCH is active when `x % 8 == 2` (i.e., the start of each character cell column), which is used to latch the next character from VRAM.
+
+### 3.2 Vertical sub-circuit
+Identical structure: a 10-bit counter increments BeamY each time VCLK pulses (once per line). **VSignals** is the PAL combinational block that generates VSYNC, VBLANK, and VRESET from the 10-bit line count.
+
+<figure>
+<img src="images/simulation/PGSignals.svg">
+    <figcaption>Figure 3: Pixel Generator Signals</figcaption>
+</figure>
+
+## 3. VgaSignals
+
+Produces the VGA timing signals HSYNC and VSYNC which are sent to the monitor.
+
+**Outputs:**
+| Signal | Width | Description |
+|--------|-------|-------------|
+| ~HSYNC | 1-bit | Active-low horizontal sync pulse |
+| ~VSYNC | 1-bit | Active-low vertical sync pulse |
+| ~BLANK | 1-bit | Active-low during blanking (non-visible) regions |
+
+### VGA Timing References for 640 x 480 mode
+#### Horizontal timing (800 pixels/line):
 | Region | Pixels | Range |
 |--------|--------|-------|
 | Visible | 640 | 0–639 |
@@ -58,7 +90,7 @@ Produces the timing signals needed by the monitor and pixel generator.
 | HSYNC | 96 | 656–751 |
 | Back porch | 48 | 752–799 |
 
-### Vertical timing (525 lines/frame):
+#### Vertical timing (525 lines/frame):
 | Region | Lines | Range |
 |--------|-------|-------|
 | Visible | 480 | 0–479 |
@@ -66,13 +98,7 @@ Produces the timing signals needed by the monitor and pixel generator.
 | VSYNC | 2 | 490–491 |
 | Back porch | 33 | 492–524 |
 
-### Horizontal sub-circuit
-A **Counter10Bits** (three cascaded **74163** 4-bit synchronous counters) increments BeamX on every clock edge. It resets to 0 when it hits 799. The **HSignals** sub-block is a combinational PAL-style logic network (targeting an **ATF22v10** in hardware) that decodes the 10-bit count into HSYNC, HBLANK, HRESET, VCLK, and LOADCH using the Boolean equations from the README.
-
-`LOADCH` is active when `x % 8 == 0` (i.e., the start of each character cell column), which is used to latch the next character from VRAM.
-
-### Vertical sub-circuit
-Identical structure: a 10-bit counter increments BeamY each time VCLK pulses (once per line). **VSignals** is the PAL combinational block that generates VSYNC, VBLANK, and VRESET from the 10-bit line count.
+<img src="images/simulation/VgaSignals.svg">
 
 ---
 
@@ -80,7 +106,7 @@ Identical structure: a 10-bit counter increments BeamY each time VCLK pulses (on
 
 Responsible for looking up character and color data from VRAM and serializing it into per-pixel R/G/B output.
 
-### CalcVRamAddr — VRAM Address Calculation
+#### CalcVRamAddr — VRAM Address Calculation
 
 Given BeamX and BeamY, computes the 12-bit VRAM byte address:
 
@@ -93,7 +119,7 @@ $$\text{ADDR} = \left\lfloor \frac{\text{BeamY}}{16} \right\rfloor \times 80 + \
 
 This gives an **80×30 text grid**, with each character cell 8 pixels wide × 16 pixels tall.
 
-### VRAM and Font ROM
+#### VRAM and Font ROM
 
 Two parallel **2864** (8K×8) ROMs/EEPROMs serve as video RAM:
 - **Character VRAM**: stores the ASCII character code at each cell address
@@ -101,12 +127,12 @@ Two parallel **2864** (8K×8) ROMs/EEPROMs serve as video RAM:
 
 A **Font ROM** (another 2864) is addressed by the 8-bit character code combined with `BeamY mod 16` (the pixel row within the character cell), outputting 8 bits — one pixel-column per bit of the character glyph.
 
-### Serialization and Muxing
+#### Serialization and Muxing
 
 - A **74166** (8-bit parallel-to-serial shift register) latches the 8-bit font row on `LOADCH` and shifts one bit out per pixel clock, producing a single-bit "foreground/background" pixel signal.
 - Two **74157** (quad 2:1 multiplexers) select either the foreground color nibble or background color nibble based on that serialized pixel bit.
 
-### Color Map ROM (ColorMapROM)
+#### Color Map ROM (ColorMapROM)
 
 An **ATF22v10** programmed as a 16-entry LUT maps a 4-bit CGA-style color index to an 8-bit RGB value using:
 
@@ -116,9 +142,9 @@ The 8-bit output is split into **2-bit R, 2-bit G, 2-bit B** channels.
 
 During blanking (`~BLANK` low), all color outputs are gated to zero (black).
 
----
+<img src="images/simulation/PixelGenerator.svg">
 
-## Summary
+## 5. Summary
 
 The circuit is a **discrete TTL/PAL implementation of a VGA text-mode display controller**:
 
